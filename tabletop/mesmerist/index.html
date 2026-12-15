@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mesmerist • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. The Mesmerist.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/mesmerist/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="The Mesmerist • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. The Mesmerist.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/mesmerist/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#mesmerist">Mesmerist</a></li><li><a href="#hypnotic-stare-and-painful-stare">Hypnotic stare and painful stare</a></li><li><a href="#bold-stares">Bold stares</a></li><li><a href="#mesmerist-tricks">Mesmerist tricks</a></li><li><a href="#cult-master">Cult Master</a></li><li><a href="#dreamstalker">Dreamstalker</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>The Mesmerist</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../classes/">Classes</a></li></ul></aside>
+<p class="lede">A review sheet. For the Mesmerist class of batch 6 (the class, its psychic spells and knacks, consummate liar,
+hypnotic stare and painful stare, towering ego, the six bold stares built, touch treatment and piercing gaze), for
+the two foundations it proves (POOL, class resource shells, and PSYBOOK, psychic spellcasting), and for batch 13 (the
+trick system with seven tricks and four masterful tricks, and the Cult Master and Dreamstalker archetypes), it lists
+each place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way. The batch 21
+archetypes are in docs/mesmerist-archetypes-tabletop-differences.md.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Mesmerist, the code in src/KitchenSink/Occult (working tree,
+2026-12-13), the design notes docs/superpowers/specs/2026-12-13-batch06-mesmerist-design.md and
+docs/superpowers/specs/2026-12-13-batch13-mesmerist-tricks-design.md, and the AoN pages linked in each section.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Painful stare is automatic. On tabletop the mesmerist chooses, as a free action, to add the damage when an attack
+      hits the stared foe. Here it is added to the first qualifying hit each round, whoever made it (an ally or the
+      mesmerist), so the mesmerist's own d6s are only added when his hit is the first one that round. A hit counts only
+      if the added damage gets through: when the target is immune to it or soaks all of it (the precision part takes the
+      type of the hit's first damage part, so a fire immune foe hit with fire takes none), the round's use stays for the
+      next hit. On his own hit the mesmerist always gets the larger of the two tabletop amounts (half level plus the d6s).</li>
+<li>Touch treatment picks the condition. On tabletop the mesmerist chooses which condition to remove. Here each use
+      removes the most severe condition he can treat (stunned, cowering, nauseated, confused, frightened, dazed,
+      sickened, shaken, fascinated, in that order), and the ability cannot target a creature with nothing he can treat,
+      so a use is never wasted.</li>
+<li>Tricks trigger on their own. On tabletop the mesmerist chooses, as a free action, whether to trigger an implanted
+      trick when its condition happens. Here a trick fires the first time its condition is met while the mesmerist can
+      act and the subject is in range, and only when it would do something: never against a creature immune to its
+      effect, never when the subject already has what it gives (images, evasion, flat-footed target), so a use is not
+      wasted. The player cannot hold a trick back for a later, better trigger.</li>
+<li>The oldest trick goes. When the mesmerist implants one more trick than he may keep, his oldest implanted trick is
+      dismissed. On tabletop he picks which one ends; the game has no prompt for that choice.</li>
+<li>Piercing gaze is the capstone. It is an alternate capstone on tabletop; rule minds (a permanent thrall) needs a
+      permanent recruited unit, which Wrath has no rule for, and is not built.</li>
+<li>All five knacks are known. Tabletop gives 4 to 6 knacks known from the list; Wrath's list has five (daze, flare,
+      light, lullaby, touch of fatigue) and the mod gives them all, as the game does for the bard's cantrips.</li>
+<li>The emotion component blocks only the psychic spell book. A mesmerist under fear or a hostile emotion effect can
+      still use scrolls, wands and spell-like abilities; on tabletop a scroll of a psychic spell also needs the
+      component. Scrolls are not marked psychic in Wrath. Whether an emotion effect came from an enemy is judged when a
+      buff comes or goes, so an ally who turns hostile (confused or dominated) while his emotion buff is on the mesmerist
+      does not block the book until the next buff change.</li>
+<li>Mental Fallback suppresses the effect. On tabletop the mesmerist takes control of the charmed or compelled subject.
+      Wrath has no way for one player character to direct another under an enemy's control, so the trick suppresses the
+      charm or compulsion instead, for rounds equal to the mesmerist level or until the effect ends. Only the buff that
+      triggered it is suppressed: another buff of the same kind on her (an ally's, or one that replaces the enemy's) is
+      left alone.</li>
+<li>Cult Master keeps the 7th level bold stare and the 10th and 14th level touch treatments. False healing replaces the
+      3rd and 6th level touch treatments. On tabletop fanatical devotion replaces the 10th and 14th and faithful followers
+      the 7th level bold stare, but the cohort and follower features (cult tricks, faithful followers, fanatical
+      devotion, masterful cult tricks, reborn) are not built (Wrath has no cohorts, followers or Leadership), and since
+      batch 21 an archetype removes only what a built feature replaces. A cult master made before batch 21 lacks those
+      features for the levels he had already reached (the game does not hand out past levels' features on load) until he
+      is respecced. False healing's 6th level option to remove 1d4 points of ability damage is built.</li>
+<li>Dreamstalker keeps more of the base class. Her painful stare stays lethal (dreams of pain is rejected: nonlethal
+      damage does nothing useful in Wrath), she keeps touch treatment (touch of night is not built), and the Traumatic
+      Spell feat is not built (the feat is judged with the occult feats). Dreamwalker, which replaces manifold tricks at
+      5th, only works in dreamscapes, which Wrath does not have, so it is not built and she keeps manifold tricks (since
+      batch 21 an archetype removes only what a built feature replaces; a dreamstalker made before then who was already
+      5th level or higher gets them on a respec). Somnomancer's option to learn witch hexes in place of tricks is not built.</li>
+<li>Not built, each its own SRD row: mental potency, glib lie (rejected: social), rule minds, the bold stares the
+      SRD shards judged maybe or reject (allure, disquiet, distracted, infiltration, lethality, nightblindness,
+      nightmare, oscillation, restriction, sabotage, sensed, susceptibility, unaided, and the other devilbane gazes), and
+      the tricks judged maybe or reject in tricks.tsv.</li>
+</ol>
+<h2 id="mesmerist">Mesmerist<a class="anchor" href="#mesmerist" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Mesmerist" rel="noopener">Mesmerist</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hit die, skills, BAB, saves</td>
+<td>d8, 6 + Int skill points, medium BAB, good Ref and Will</td>
+<td>Same</td>
+<td>SRD</td>
+<td>A test checks the BAB and save tables at every level.</td>
+</tr>
+<tr>
+<td>Class skills</td>
+<td>Appraise, Bluff, Craft, Diplomacy, Disguise, Escape Artist, Intimidate, Knowledge (all), Linguistics, Perception, Perform, Profession, Sense Motive, Sleight of Hand, Spellcraft, Stealth, Use Magic Device</td>
+<td>Knowledge Arcana, Knowledge World, Lore Nature, Lore Religion, Mobility, Perception, Persuasion, Stealth, Trickery, Use Magic Device</td>
+<td>Game</td>
+<td>Wrath's merged skills; Knowledge (all) maps to Wrath's two knowledge and two lore skills.</td>
+</tr>
+<tr>
+<td>Proficiencies</td>
+<td>Simple weapons, hand crossbow, rapier, sap, sword cane, whip; light armor; no shields</td>
+<td>Simple weapons, hand crossbow, rapier, light armor</td>
+<td>Game</td>
+<td>Wrath has no sap, sword cane or whip. The rapier is granted by itself, as the game's bard proficiencies do.</td>
+</tr>
+<tr>
+<td>Starting gear</td>
+<td>Not a class rule (starting wealth 2d6 x 10 gp)</td>
+<td>The game's usual starting gold, with leather armor, a rapier, a light crossbow, a scroll of hypnotism, a scroll of sleep and two potions of cure light wounds</td>
+<td>Our choice</td>
+<td>Wrath gives each class a kit; this one fits a light armored Charisma caster.</td>
+</tr>
+<tr>
+<td>Spells per day and known</td>
+<td>Tables, Charisma, spontaneous, 0 to 6th level</td>
+<td>The bard's tables (the same numbers as the mesmerist's)</td>
+<td>SRD</td>
+<td>A test checks every cell.</td>
+</tr>
+<tr>
+<td>Spell list</td>
+<td>The mesmerist list</td>
+<td>The 91 spells of the list Wrath has, at the mesmerist's levels (Blindness/Deafness is Wrath's blindness, Remove Blindness/Deafness its remove blindness); poison is the game's castable poison</td>
+<td>SRD</td>
+<td>Spells Wrath lacks are left out. A test matches the whole SRD list against Wrath's spells by name and checks that every match is on the list at its level. No Kitchen Sink spell is on the mesmerist list.</td>
+</tr>
+<tr>
+<td>Psychic spells and armor</td>
+<td>No arcane spell failure</td>
+<td>The book is neither arcane nor divine, so no arcane spell failure in any armor</td>
+<td>SRD</td>
+<td>Wrath counts a non arcane book's spells as divine for the few rules that ask (no known effect on the mesmerist's spells).</td>
+</tr>
+<tr>
+<td>Emotion component</td>
+<td>No psychic spells under any fear, negative emotion, or hostile emotion effect</td>
+<td>The psychic book is forbidden (the game's forbidden spell book rule, as armor does for some books) while the caster has a buff with the fear descriptor or one that imposes the frightened, shaken or cowering condition, or an emotion or negative emotion buff whose caster is an enemy</td>
+<td>SRD</td>
+<td>The spells show greyed out with no reason text (the game has no text for a new reason). An ally's emotion spell (good hope, heroism, rage) is harmless: the game tags its rage spell as a negative emotion, and an ally's rage must not stop the mesmerist.</td>
+</tr>
+<tr>
+<td>Thought component</td>
+<td>Spells with a verbal component get a thought component: concentration DCs +10, or a move action to center</td>
+<td>Spells cast from the psychic book that had a verbal component on tabletop take 10 off their concentration bonus</td>
+<td>Game</td>
+<td>The +10 DC is the same check. Centering with a move action is not built. Spells with no verbal component on tabletop have no thought component; primal regression is the one we know of on the list, and the others were not checked spell by spell.</td>
+</tr>
+<tr>
+<td>Somatic only spells</td>
+<td>Psychic spells have no somatic component either, so emotion is their only component</td>
+<td>Blocked by the emotion component like the rest</td>
+<td>SRD</td>
+<td>Flare, light, command and the other spells with no somatic component on tabletop still need the emotion component, as the SRD says for every psychic spell.</td>
+</tr>
+<tr>
+<td>Knacks</td>
+<td>4 to 6 zero level spells known</td>
+<td>All five on Wrath's list known; detect magic as a separate feature</td>
+<td>Game</td>
+<td>Item 6.</td>
+</tr>
+<tr>
+<td>Consummate liar</td>
+<td>Half level (minimum 1) on Bluff; feint feats without Combat Expertise or Int 13</td>
+<td>Half level (minimum 1) on the game's Bluff check</td>
+<td>Game</td>
+<td>Wrath has no Improved or Greater Feint, so the prerequisite waiver has nothing to waive.</td>
+</tr>
+<tr>
+<td>Towering ego</td>
+<td>Charisma bonus on Will saves (minimum 0), lost under an effect that stops the emotion component</td>
+<td>Same; the bonus follows Charisma changes and comes back when the effect ends</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Touch treatment uses</td>
+<td>3 + Charisma modifier a day; standard action, swift on himself</td>
+<td>Same, with two abilities: one for a touched ally (standard) and one on himself (swift); uses return with rest</td>
+<td>SRD</td>
+<td>The pool is the POOL shell.</td>
+</tr>
+<tr>
+<td>Touch treatment conditions</td>
+<td>Minor at 3rd, moderate at 6th, greater at 10th; one condition per use</td>
+<td>Same tiers; one condition per use, picked for him (item 2)</td>
+<td>Our choice</td>
+<td>A condition is removed by removing every buff that imposes it (the condition itself or the condition's spell descriptor).</td>
+</tr>
+<tr>
+<td>Panicked</td>
+<td>A greater condition</td>
+<td>Wrath's panicked effects impose the frightened condition, so they come off as frightened from 6th level</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Fascinated</td>
+<td>A minor condition</td>
+<td>The game's fascination buffs (dazed until damaged)</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Break enchantment</td>
+<td>At 14th, one use replicates break enchantment, caster level = mesmerist level</td>
+<td>A copy of the game's break enchantment on one touched creature, spending one use</td>
+<td>SRD</td>
+<td>The copy keeps only one target. It cannot target a creature with no effect it could end, so a use is not wasted.</td>
+</tr>
+<tr>
+<td>Piercing gaze</td>
+<td>Alternate capstone: stare penalty +2</td>
+<td>At 20th, the stare penalties rise by 2</td>
+<td>SRD</td>
+<td>Item 5.</td>
+</tr>
+<tr>
+<td>Mental potency, glib lie, rule minds</td>
+<td>Class features</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>Item 11.</td>
+</tr>
+<tr>
+<td>Tricks, manifold tricks, masterful tricks</td>
+<td>Class features</td>
+<td>Built (batch 13): see Mesmerist tricks below</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="hypnotic-stare-and-painful-stare">Hypnotic stare and painful stare<a class="anchor" href="#hypnotic-stare-and-painful-stare" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Mesmerist" rel="noopener">Mesmerist</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hypnotic stare</td>
+<td>Swift action, one creature within 30 feet, -2 Will (-3 at 8th), mind affecting</td>
+<td>Same: a supernatural swift action ability against an enemy within 30 feet</td>
+<td>SRD</td>
+<td>It cannot target a creature immune to mind affecting effects (unless the mesmerist has Psychic Inception), so the swift action is not spent on one. The penalties are typed as penalties on the target's stats, so the game's tooltips show them by source.</td>
+</tr>
+<tr>
+<td>One target</td>
+<td>Only one target at a time; a new stare ends the old one</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Ending</td>
+<td>New target, the foe dies, the foe moves farther than 30 feet away, the mesmerist falls unconscious or dies</td>
+<td>Checked each round: the stare ends when the mesmerist is not conscious, the target is dead, or the gap between them is over 30 feet</td>
+<td>Game</td>
+<td>Wrath measures from the edges of the two units.</td>
+</tr>
+<tr>
+<td>Stacking</td>
+<td>Stares from several mesmerists don't stack, nor with evil eye</td>
+<td>Of the stares on a creature only the largest penalty of each kind counts, and an evil eye on the same statistic is taken off it</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Blinded</td>
+<td>A blinded mesmerist needs a concentration check to stare</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Painful stare</td>
+<td>When an attack hits the stared foe, half level (minimum 1) extra damage, plus 1d6 per 3 levels on his own hits; free action; once per round; precision, not multiplied on a crit</td>
+<td>Automatic on the first qualifying hit each round whose added damage gets through (item 1); a precision part of the damage, so creatures immune to precision damage or protected by fortification take none and the round is not used</td>
+<td>Our choice</td>
+<td>Not on hits by the stared creature on itself.</td>
+</tr>
+<tr>
+<td>Painful stare and several mesmerists</td>
+<td>Each mesmerist's painful stare can apply</td>
+<td>Each mesmerist's once per round is his own</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="bold-stares">Bold stares<a class="anchor" href="#bold-stares" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/MesmeristStares.aspx" rel="noopener">Mesmerist stares</a> (Occult Adventures 42; the devilbane
+gazes are from Occult Origins 13)</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bold stare</td>
+<td>At 3rd and every 4 levels, one improvement, each once</td>
+<td>At 3rd, 7th, 11th, 15th and 19th, from the six built</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Disorientation</td>
+<td>Penalty on attack rolls</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Psychic Inception</td>
+<td>Stare affects mindless creatures and those immune to mind affecting effects; a mind affecting spell has a partial effect on them</td>
+<td>The stare and its penalties reach them (the immunity half of the game's spell resistance rule and the buff immunities are bypassed for the stare only)</td>
+<td>Game</td>
+<td>The partial effect of the mesmerist's other mind affecting spells is not built.</td>
+</tr>
+<tr>
+<td>Sapped Magic</td>
+<td>Penalty on the DCs of the target's spells and spell-like abilities, and to its spell resistance</td>
+<td>Same; the spell resistance part is a bonus on caster level checks against it</td>
+<td>Game</td>
+<td>Wrath's spell resistance is a rule check, not a stat; the bonus is the same arithmetic.</td>
+</tr>
+<tr>
+<td>Sluggishness</td>
+<td>Speeds 5 feet lower (minimum 5 feet), penalty on Reflex saves</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Timidity</td>
+<td>Penalty on damage rolls</td>
+<td>On weapon damage rolls</td>
+<td>Game</td>
+<td>Wrath's damage bonus statistic applies to weapon damage only.</td>
+</tr>
+<tr>
+<td>Devilbane Withering</td>
+<td>Penalty on attack and damage rolls of evil outsiders (devils)</td>
+<td>On attack and weapon damage rolls of any outsider</td>
+<td>Our choice</td>
+<td>Wrath has few devils; its demons are the common outsider foe.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="mesmerist-tricks">Mesmerist tricks<a class="anchor" href="#mesmerist-tricks" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Mesmerist" rel="noopener">Mesmerist</a>,
+<a href="https://aonprd.com/MesmeristTricks.aspx" rel="noopener">Mesmerist tricks</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uses per day</td>
+<td>Half level (minimum 1) plus the Charisma bonus</td>
+<td>Same, the batch 6 pool, now shown</td>
+<td>SRD</td>
+<td>Uses return with rest.</td>
+</tr>
+<tr>
+<td>Implanting</td>
+<td>Standard action, touch a willing creature or himself</td>
+<td>A touch ability, standard action, on an ally or himself</td>
+<td>SRD</td>
+<td>One ability per trick known. Gift of Will and Mental Fallback cannot target the mesmerist.</td>
+</tr>
+<tr>
+<td>Spending</td>
+<td>A use when implanted; a dismissed trick still costs its use</td>
+<td>Same</td>
+<td>SRD</td>
+<td>The use is spent as the implant lands.</td>
+</tr>
+<tr>
+<td>One trick at a time</td>
+<td>One implanted trick; a new one ends the old</td>
+<td>Same, until manifold tricks</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>One trick per creature</td>
+<td>A creature carries only one trick at a time</td>
+<td>A new trick from the same mesmerist replaces the subject's old one; a creature carrying another mesmerist's trick cannot be targeted</td>
+<td>Our choice</td>
+<td>The ability refuses the target, so no use is spent on it.</td>
+</tr>
+<tr>
+<td>Triggering</td>
+<td>A free action of the mesmerist, even on another's turn, when the condition happens, with the subject within medium range</td>
+<td>Automatic on the first trigger that would do something, while the mesmerist is conscious, not asleep, dazed or stunned, and the subject is within 100 feet + 10 feet per level</td>
+<td>Our choice</td>
+<td>Item 3.</td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>Until the mesmerist next rests</td>
+<td>The implant is removed on rest</td>
+<td>SRD</td>
+<td>It is also removed when the mesmerist rests and the subject was not with him (out of the party), and, without firing, if the mesmerist loses the trick feature (respec).</td>
+</tr>
+<tr>
+<td>DC</td>
+<td>10 + half level + Charisma modifier</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Tricks known</td>
+<td>One at 1st and one every even level, 11 at 20th</td>
+<td>Same</td>
+<td>SRD</td>
+<td>The selection is at 1st, then 2nd, 4th, and so on to 20th.</td>
+</tr>
+<tr>
+<td>Manifold tricks</td>
+<td>Two at 5th, one more every 4 levels after 5th (five at 17th)</td>
+<td>Same; the oldest implanted trick is dismissed past the limit</td>
+<td>Our choice</td>
+<td>Item 4.</td>
+</tr>
+<tr>
+<td>Masterful tricks</td>
+<td>From 12th, picked in place of a trick; two uses each</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Tricks not built</td>
+<td>Many more tricks and masterful tricks</td>
+<td>The seven tricks and four masterful tricks below</td>
+<td>Our choice</td>
+<td>tricks.tsv gives a verdict and reason for each other trick.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="tricks">Tricks<a class="anchor" href="#tricks" title="Link to this heading">¶</a></h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Astounding Avoidance</td>
+<td>On a save against an effect that deals half on a success: no damage on a success, half on a failure from 12th; doesn't stack with evasion</td>
+<td>Fires on such a save: the save gets evasion, and improved evasion from 12th</td>
+<td>SRD</td>
+<td>Whether a save halves damage is read from the effect's damage actions. A subject whose own evasion already covers the save does not use it up (below 12th, any evasion; at 12th, improved evasion). The game's evasion rules cover any save type, so a Will half effect counts too, as on tabletop.</td>
+</tr>
+<tr>
+<td>False Flanker</td>
+<td>When the subject attacks in melee a threatened enemy not already flanked, an illusory duplicate flanks it until the end of the round</td>
+<td>Same: the subject counts that enemy as flanked on her melee attacks until the end of the round, sneak attack included</td>
+<td>SRD</td>
+<td>There is no disbelief save for the figment: on tabletop the duplicate is not attacked or interacted with either.</td>
+</tr>
+<tr>
+<td>Gift of Will</td>
+<td>On a Will save, the subject uses the mesmerist's Will save bonus; also a Sense Motive part</td>
+<td>On a Will save where the mesmerist's bonus is higher, the difference is added to the save</td>
+<td>Game</td>
+<td>The Sense Motive and demoralize part is dropped: Wrath has no Sense Motive check against a bluff. It is not used on a save where the subject's own bonus is as good.</td>
+</tr>
+<tr>
+<td>Mesmeric Mirror</td>
+<td>When the subject is attacked or targeted by a spell needing an attack roll, one image (one more per 5 levels, up to five), for 1 minute per level</td>
+<td>The game's mirror image with that many images, for 10 rounds per level</td>
+<td>SRD</td>
+<td>Not used when the subject already has images. Any attack roll at her triggers it, an ally's included (a confused or dominated ally's attack is a real attack), as tabletop does not limit it to foes.</td>
+</tr>
+<tr>
+<td>Misdirection</td>
+<td>When the subject attacks or uses a spell with an attack roll, a feint (Bluff) denies the target its Dexterity bonus against that attack</td>
+<td>The mesmerist's Bluff (Persuasion) check against the game's feint DC; on a success the target is flat-footed against that attack</td>
+<td>Game</td>
+<td>Wrath's Bluff is part of Persuasion. Not used against a target already flat-footed to her or with Intelligence 1 or less. The use is spent on a failed check too, as on tabletop.</td>
+</tr>
+<tr>
+<td>Psychosomatic Surge</td>
+<td>When the subject takes damage, 1d8 + half level temporary hit points, 1d8 more if the hit would have dropped her to 0, for 1 hour</td>
+<td>Same, before the damage is taken off, so the temporary hit points soak the triggering hit; they last 1 hour or until used up</td>
+<td>SRD</td>
+<td>The extra die is judged against her hit points and temporary hit points before the hit. Temporary hit points from different sources add up (this and false healing, say), as the game's own temporary hit points do.</td>
+</tr>
+<tr>
+<td>Vanish Arrow</td>
+<td>When the subject is targeted by a ranged weapon attack, Sleight of Hand against the attacker's Perception (+4 for thrown weapons); a success makes the attack miss</td>
+<td>Trickery against the attacker's Perception (+4 for thrown); a win makes the attack miss</td>
+<td>Game</td>
+<td>Wrath's Sleight of Hand is part of Trickery. A tie goes to the higher bonus, then to the mesmerist. Natural attacks, rays, kinetic blasts and bombs are not affected.</td>
+</tr>
+<tr>
+<td>Cursed Sanction (masterful)</td>
+<td>When the subject is attacked, the attacker takes -4 on attack rolls, saves, ability checks and skill checks for 1 minute per level (Will negates); a curse</td>
+<td>-4 on attack rolls, saves and skill checks for 10 rounds per level, Will negates, the triggering attack included</td>
+<td>Game</td>
+<td>Wrath has no ability checks outside a few scripted ones. Not used on an attacker already cursed by it or immune to curses.</td>
+</tr>
+<tr>
+<td>Free in Body (masterful)</td>
+<td>When the subject begins her turn grappled or under a movement impeding effect, freedom of movement for 1 minute</td>
+<td>Checked each round: grappled, paralyzed, entangled, slowed, unable to move or under a movement impairing effect, she gets the game's freedom of movement for 1 minute and the grapple ends</td>
+<td>SRD</td>
+<td>Wrath has no turn start for real time play, so it is the round tick. A spell's difficult terrain (entangle, ice storm and the like) counts as an effect; plain difficult ground does not.</td>
+</tr>
+<tr>
+<td>Mental Fallback (masterful)</td>
+<td>When the subject is charmed or compelled by an enemy, the mesmerist controls her for a round per level</td>
+<td>The charm or compulsion that triggered it is suppressed for rounds equal to the mesmerist level, or until it ends</td>
+<td>Game</td>
+<td>Item 8. The suppression is kept through a save and load.</td>
+</tr>
+<tr>
+<td>Vision of Blood (masterful)</td>
+<td>When the subject hits with a weapon, natural weapon or unarmed strike, the target saves (Will) or is stunned for 1 round; no save on a crit</td>
+<td>Same</td>
+<td>SRD</td>
+<td>Not used against a target that is already stunned or immune to stunning.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="cult-master">Cult Master<a class="anchor" href="#cult-master" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Mesmerist%20Cult%20Master" rel="noopener">Cult Master</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Insidious personality</td>
+<td>Half level (minimum 1) on Diplomacy, in place of consummate liar</td>
+<td>Half level (minimum 1) on the game's Diplomacy check</td>
+<td>Game</td>
+<td>Wrath's Diplomacy is part of Persuasion.</td>
+</tr>
+<tr>
+<td>Fanatical stare</td>
+<td>Stare at an ally: +1 competence on attack and weapon damage rolls, +1 per 6 levels (+4 at 18th), a Will bonus in place of the stare penalty; not against the cult master; in place of painful stare</td>
+<td>Same, as a swift action stare on an ally within 30 feet</td>
+<td>SRD</td>
+<td>It is his hypnotic stare: one stare, hypnotic or fanatical, at a time, ending as a hypnotic stare does. The Will bonus equals the stare penalty he would impose.</td>
+</tr>
+<tr>
+<td>False healing</td>
+<td>1d8 + Charisma temporary hit points (2d8 from 6th), 3 + Charisma times a day, once a day per creature, lasting hours equal to level; replaces touch treatment</td>
+<td>Same; standard action on an ally, swift on himself</td>
+<td>SRD</td>
+<td>A creature that already had it today cannot be targeted, so no use is wasted. Item 9 for the touch treatment tiers.</td>
+</tr>
+<tr>
+<td>False healing, ability damage</td>
+<td>From 6th, instead of the temporary hit points, temporarily remove 1d4 points of ability damage</td>
+<td>Two more abilities on the same pool and once a day mark: the 1d4 points come off the most damaged score as a bonus for hours equal to level, never more than the damage left</td>
+<td>SRD</td>
+<td>The damage stays on the creature and counts again when the hours run out. A creature with no ability damage cannot be targeted.</td>
+</tr>
+<tr>
+<td>Faithful followers</td>
+<td>Leadership, in place of the 7th level bold stare</td>
+<td>Not built; he keeps the 7th level bold stare</td>
+<td>Game</td>
+<td>Item 9.</td>
+</tr>
+<tr>
+<td>Cohort and follower features</td>
+<td>Cult tricks, faithful followers, fanatical devotion, masterful cult tricks, reborn</td>
+<td>Not built; he keeps the base mesmerist's tricks, and the 10th and 14th level touch treatments and the 7th level bold stare they would replace</td>
+<td>Game</td>
+<td>Item 9.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="dreamstalker">Dreamstalker<a class="anchor" href="#dreamstalker" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Mesmerist%20Dreamstalker" rel="noopener">Dreamstalker</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Somnomancer</td>
+<td>The slumber hex at 1st in place of the 1st trick, witch level = mesmerist level, two trick uses per activation, Charisma DC</td>
+<td>The game's slumber hex with those numbers: caster level and duration from the mesmerist level, DC 10 + half level + Charisma modifier, two trick uses</td>
+<td>SRD</td>
+<td>The game's slumber keeps its own range and its once a day per target rule, shared with witches' slumber.</td>
+</tr>
+<tr>
+<td>Dream spells</td>
+<td>In place of a trick, add the dream spells of a level she can cast to her spells known</td>
+<td>Each level is an option on the trick selection: sleep (1st), deep slumber (3rd), cloak of dreams and waves of fatigue (5th), waves of exhaustion (6th)</td>
+<td>Game</td>
+<td>Only the dream spells Wrath has. Each needs the matching mesmerist level for that spell level (1st, 7th, 13th, 16th).</td>
+</tr>
+<tr>
+<td>Sleepless</td>
+<td>Immune to sleep; Charisma bonus on saves against fatigue and exhaustion; lost under an emotion blocking effect</td>
+<td>Same</td>
+<td>SRD</td>
+<td>Sleep is read from the effect's sleep descriptor or a buff that makes her sleep.</td>
+</tr>
+<tr>
+<td>Dreams of pain, touch of night, Traumatic Spell</td>
+<td>Archetype features</td>
+<td>Not built; painful stare and touch treatment stay as the base class has them</td>
+<td>Our choice</td>
+<td>Item 10.</td>
+</tr>
+<tr>
+<td>Dreamwalker</td>
+<td>Favored terrain and favored enemy bonuses in dreamscapes, in place of manifold tricks at 5th</td>
+<td>Not built (no dreamscapes); she keeps manifold tricks</td>
+<td>Game</td>
+<td>Item 10.</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

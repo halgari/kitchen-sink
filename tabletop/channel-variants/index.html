@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variant channeling • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Variant channeling.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/channel-variants/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Variant channeling • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Variant channeling.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/channel-variants/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#game-limits">Game limits</a></li><li><a href="#readings-of-the-srd">Readings of the SRD</a></li><li><a href="#game-behaviour-noted-not-changed">Game behaviour noted, not changed</a></li><li><a href="#batch-20-channel-feats">Batch 20 channel feats</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Variant channeling</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../variant-channeling/">Variant channeling (cleric, paladin, Life oracle)</a></li></ul></aside>
+<p class="lede">A review sheet. For the batch 9 content (the variant channeling choice of the cleric, the paladin and the Life oracle, and the fifteen variants Ale/Wine,
+Battle/Wrath, Bravery/Valor, Fire, Freedom, Luck, Madness, Monuments, Pain, Poison, Protection, Revenge/Vengeance,
+Rulership, Undeath and Weapons), it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys), or
+reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Channel/Variants, the code in
+src/KitchenSink/Channel/ChannelVariants.cs, the design note
+docs/superpowers/specs/2026-12-13-batch09-channel-variants-design.md, and the AoN page
+<a href="https://aonprd.com/ClericVariantChanneling.aspx" rel="noopener">Variant Channeling</a> (Ultimate Magic 28; Monuments from Disciple's
+Doctrine 15).</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>The choice comes at level 1 of the class, and only there (it sits in the class's level 1 progression). A character
+      made before Kitchen Sink was installed, or one who took that first level before, has no way to pick a variant. The
+      game's own respec (retraining) rebuilds the character from level 1, so it offers the choice again; that is the way
+      for an existing character.</li>
+<li>Who qualifies. The SRD ties each variant to "one aspect of her deity's portfolio" and lists portfolios, not deities.
+      A cleric's variant is offered when her deity has a matching area of concern on AoN, or when she has a matching
+      domain or subdomain (first or second domain). The table is in the design note. Monuments matches no Wrath deity, so
+      the Artifice and Earth domains qualify for it. A paladin qualifies by deity only (paladins have no domains).</li>
+<li>The oracle's choice is shown to every oracle at oracle level 1, with Standard first; only a Life oracle can pick a
+      variant. The mystery is picked in the same level-up, so the choice can't wait for it. It applies to the Channel
+      revelation once she takes it.</li>
+<li>The Battle/Wrath portfolio: Gorum (battle) and Rovagug (wrath) qualify, and so does the War domain. "Wrath" is read
+      as the portfolio named Wrath, not as the game's title.</li>
+<li>Poison: the ability is picked with three toggles (Strength, Dexterity, Constitution), one on at a time,
+      Constitution on to begin with. The SRD says "your choice" with no timing; a toggle lets the choice change between
+      channels without a prompt for each one. With every toggle off the harm deals no ability damage.</li>
+<li>Durations the SRD doesn't state (Freedom's and Madness's heal bonuses) last 1 minute, as Monuments, Pain and Poison
+      state for theirs.</li>
+<li>"Until the end of your next turn" lasts 1 round (6 seconds, or one round in turn-based mode). The channeler's next
+      turn comes one round after the channel; the game has no "until the end of a turn" duration.</li>
+<li>Pain's nausea at cleric level 10 goes to the first enemy of each channel that fails its save (and is not immune),
+      for 1 round. The SRD says to select a creature and gives no duration.</li>
+</ol>
+<h2 id="game-limits">Game limits<a class="anchor" href="#game-limits" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Variant</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ale/Wine</td>
+<td>Heal: ignore sickened, nauseated, and ability damage and drain from poison</td>
+<td>Sickened and nauseated only: they are suppressed, and new ones are refused, until the end of the next turn</td>
+<td>Game: Wrath's ability damage is a permanent stat reduction, with no way to ignore it for a round and bring it back</td>
+</tr>
+<tr>
+<td>Freedom</td>
+<td>Heal: bonus on Escape Artist checks, CMB to escape a grapple, and saves against entangle, paralysis and slow</td>
+<td>Saves against movement impairing effects (entangle and slow carry that descriptor in Wrath) and paralysis</td>
+<td>Game: Wrath has no Escape Artist skill and no grapple escape check for the player</td>
+</tr>
+<tr>
+<td>Luck</td>
+<td>Heal: a channel bonus or a luck bonus, creature's choice</td>
+<td>Always the sacred channel bonus</td>
+<td>Game: there is no prompt to choose a bonus type at roll time; sacred is the SRD default</td>
+</tr>
+<tr>
+<td>Luck</td>
+<td>Harm: penalty on all d20 rolls</td>
+<td>Attack rolls, CMB, saves, initiative and every skill</td>
+<td>Game: Wrath has no single "all d20 rolls" stat; these are the d20 rolls a creature makes</td>
+</tr>
+<tr>
+<td>Madness</td>
+<td>Heal: saves against confusion, insanity, rage and similar effects</td>
+<td>Saves against the confusion descriptor</td>
+<td>Game: Wrath has no insanity effects, and rage effects carry no descriptor to save against</td>
+</tr>
+<tr>
+<td>Monuments</td>
+<td>Heal: saves against effects that reduce speed or deal ability damage</td>
+<td>Saves against movement impairing, stat debuff, poison and disease effects</td>
+<td>Game: Wrath marks effects by descriptor; these are the descriptors of speed and ability damage effects</td>
+</tr>
+<tr>
+<td>Pain</td>
+<td>Heal: channel bonus on pain effect saves</td>
+<td>Not built: Pain needs negative energy</td>
+<td>Game: Wrath has no pain effects (no spell or ability with that marker), so the heal side would halve healing for nothing</td>
+</tr>
+<tr>
+<td>Pain</td>
+<td>At cleric level 10, select one creature to be nauseated</td>
+<td>The first enemy of each channel that fails its save, and is not immune, is nauseated for 1 round</td>
+<td>Game: no target prompt inside a burst. The duration and the enemy rule are our choices (above)</td>
+</tr>
+<tr>
+<td>Rulership</td>
+<td>Heal: bonus on Diplomacy and to the DC of language-dependent and charm effects</td>
+<td>Persuasion (Wrath's Diplomacy) and the DCs of charm effects</td>
+<td>Game: Wrath has no language-dependent marker</td>
+</tr>
+<tr>
+<td>Rulership</td>
+<td>Harm: dazed for 1 round</td>
+<td>The game's Daze buff, which is mind-affecting</td>
+<td>Game: Wrath's dazed condition carries the mind-affecting and compulsion descriptors, so creatures immune to those are not dazed</td>
+</tr>
+<tr>
+<td>Fire</td>
+<td>Catch on fire</td>
+<td>1d6 fire damage now, then a DC 15 Reflex save each round: a success puts the fire out with no damage that round, a failure deals 1d6 more. It ends with combat</td>
+<td>SRD: the Core Rulebook's catching on fire rule, in its order. The channel's own Will save takes the place of the CRB's DC 15 Reflex save to avoid catching fire. Creatures the 1d6 can't hurt don't catch fire</td>
+</tr>
+<tr>
+<td>Battle/Wrath</td>
+<td>Weapon damage</td>
+<td>The AdditionalDamage stat (the game's bonus to weapon damage)</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Poison</td>
+<td>Harm: 1 point of ability damage</td>
+<td>1 point of Strength, Dexterity or Constitution damage, as a poison</td>
+<td>Game: in Wrath ability damage heals by 1 point of each ability per rest (all of it with the difficulty option that removes negative effects on rest, or with the stats adjustment difficulty setting at Decline; animal companions and other pets heal all of it), or with restoration spells, not by 1 point a day</td>
+</tr>
+<tr>
+<td>Paladin</td>
+<td>Any variant of his deity's portfolio</td>
+<td>Positive (heal) variants only, of Iomedae (Bravery/Valor, Rulership) and Torag (Protection)</td>
+<td>Game: the paladin's channel is positive only, and in Wrath only those two deities accept a paladin (lawful good, within one step)</td>
+</tr>
+<tr>
+<td>Life oracle</td>
+<td>Variant channeling for the Channel revelation</td>
+<td>Positive (heal) variants, every one built for the cleric except Weapons</td>
+<td>SRD: the Life oracle's channel is positive. Weapons needs a deity's favored weapon, which an oracle does not have</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="readings-of-the-srd">Readings of the SRD<a class="anchor" href="#readings-of-the-srd" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Reading</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Which channels change</td>
+<td>The cleric's own Channel Positive Energy, Channel Negative Energy (harm) and Channel Negative Energy (heal undead), Quick Channel's versions, and Channel Smite's extra damage. The paladin's Channel Positive Energy (heal). The oracle's Channel revelation (heal)</td>
+<td>SRD: "Feats and abilities that modify ... channeled energy work normally with these variant channeling abilities"</td>
+</tr>
+<tr>
+<td>Multiclass</td>
+<td>Each class's channel carries the variant that class chose, with the channel bonus of that class's levels. A cleric/paladin has two choices (one at cleric level 1, one at paladin level 1) and two channels. A warpriest's or Hex Channeler's channel stays standard. The choice comes at the first level taken in the class, so a fighter taking a first cleric level gets it then</td>
+<td>SRD: the variant belongs to the channel of the class that chose it</td>
+</tr>
+<tr>
+<td>Sides</td>
+<td>Heal changes positive energy that heals; harm changes negative energy that harms. Positive energy that harms undead and negative energy that heals undead stay standard</td>
+<td>SRD: "either modifies positive channeled energy when used to heal or modifies negative energy when used to harm"</td>
+</tr>
+<tr>
+<td>Undeath</td>
+<td>Harm: the negative channel heals undead and negative energy affinity creatures 50% more; it harms the living as a standard channel (not halved, no effect)</td>
+<td>SRD: the harm line describes only the enhanced healing, with no penalty to go with a halving</td>
+</tr>
+<tr>
+<td>Bravery heal</td>
+<td>A frightened or shaken creature attempts a new Will save against each fear effect at that effect's DC, with the channel bonus; a pass ends the effect. Only an unafraid creature gains the AC and charge bonus</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Halving</td>
+<td>Healing: the heal rule's own multiplier (-0.5), so Empower and other multipliers stack with it. Damage: the damage rule's Half flag, and the save's own halving is switched off. Both round down</td>
+<td>SRD: "half the normal amount"; "does not reduce the damage any further"</td>
+</tr>
+<tr>
+<td>Enhanced types</td>
+<td>50% more on the unhalved amount (multiplier +0.5)</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Save</td>
+<td>The channel's own Will save at the channel's DC. The effect lands only on a failed save and only if the creature took damage</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Channel Smite</td>
+<td>The smite's extra damage is a channel: halved by the variant, the effect on a failed save</td>
+<td>SRD: Channel Smite is a feat that uses channeled energy</td>
+</tr>
+<tr>
+<td>Channel bonus</td>
+<td>+1, +2 at level 5, +1 per 5 levels after, at most +5; penalties the same, negative. Levels in the channeling class only</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Bonus types</td>
+<td>Sacred for heal effects, profane for harm penalties</td>
+<td>SRD: the default. The game keeps the best bonus and the worst penalty of each type apart, so a profane penalty is not cancelled by a profane bonus</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="game-behaviour-noted-not-changed">Game behaviour noted, not changed<a class="anchor" href="#game-behaviour-noted-not-changed" title="Link to this heading">¶</a></h2>
+<p>The game's Channel Negative Energy (harm) reaches every living creature within 30 feet, party members and the cleric
+herself included, unless the cleric has Selective Channel, which makes it harm only enemies. So without Selective
+Channel, party members (and the cleric) who fail the save take the halved damage and also get the variant's effect.
+That is the game's channel, kept as it is; Selective Channel is the player's tool. The in-game scene checks it: with
+Selective Channel taken away, Sosiel's Monuments harm staggers the main character, himself and the bandit.</p>
+<h2 id="batch-20-channel-feats">Batch 20 channel feats<a class="anchor" href="#batch-20-channel-feats" title="Link to this heading">¶</a></h2>
+<p>Greater Channel Smite, Channeled Revival and Guided Hand (src/KitchenSink/Channel/ChannelFeats.cs, the content in
+src/KitchenSink/Content/Feats, the design note docs/superpowers/specs/2026-12-14-batch20-cleric-design.md). Channel
+Smite's own rows are in docs/necromancy-tabletop-differences.md. Each feat gives one ability per channel the character
+has, from every class the game gives channel energy to, and each spends that channel's uses (a paladin's channel use
+is two uses of lay on hands). The Greater Channel Smite pool's damage is the channel's harm, so a variant changes it as
+it changes Channel Smite's; Channeled Revival is breath of life, not a channel, so no variant changes it.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Feat</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Greater Channel Smite</td>
+<td>Before each melee attack you choose how many of the pool's dice it uses</td>
+<td>Chosen for you: the pool is shared evenly over the attacks left in your attack (rounded up), and a single attack takes all of it. The Greater Channel Smite: Focus toggle puts all the dice left on each attack instead</td>
+<td>Our choice: the game has no prompt during an attack; a toggle is what its interface can express</td>
+</tr>
+<tr>
+<td>Greater Channel Smite</td>
+<td>Dice allocated to a miss stay in the pool</td>
+<td>The same; dice allocated to a hit on a creature the energy can't harm stay too</td>
+<td>SRD for a miss; Our choice for the wrong creature, where RAW deals nothing</td>
+</tr>
+<tr>
+<td>Greater Channel Smite</td>
+<td>The channel use is spent when you ready it</td>
+<td>The same; the action bar shows the cost</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Greater Channel Smite</td>
+<td>Unspent dice are wasted at the end of your turn</td>
+<td>Turn-based: ends when the next turn starts. Real time: lasts 1 round</td>
+<td>Game: the game raises no end of turn event, and real time has no turns</td>
+</tr>
+<tr>
+<td>Greater Channel Smite</td>
+<td>Not multiplied on a critical hit</td>
+<td>Not multiplied</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Channeled Revival</td>
+<td>Three uses, then breath of life</td>
+<td>Breath of life's effect (5d8 + caster level, alive again above negative Constitution); the three uses are spent only if the creature lives again</td>
+<td>Our choice: user rule</td>
+</tr>
+<tr>
+<td>Channeled Revival</td>
+<td>Caster level for breath of life</td>
+<td>The level in the class whose channel is used</td>
+<td>Our choice: the feat says "as if you had cast", with no caster level of its own</td>
+</tr>
+<tr>
+<td>Channeled Revival</td>
+<td>Breath of life's target: died within 1 round</td>
+<td>The game's breath of life target rule: a party member who died within the last round (its recently dead buff)</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Channeled Revival</td>
+<td>A full-round action that, as a spell, provokes</td>
+<td>A full-round supernatural ability, which doesn't provoke</td>
+<td>Game: the game's ability command provokes only for a spell (AbilityData.ProvokeAttackOfOpportunity); combat maneuvers provoke by another path that doesn't apply here. A test checks it</td>
+</tr>
+<tr>
+<td>Channeled Revival</td>
+<td>"Channel positive energy 6d6"</td>
+<td>One of the character's positive channels rolls 6d6 or more, as that channel counts its dice</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Guided Hand</td>
+<td>Wisdom instead of Strength or Dexterity on attack rolls with the favored weapon</td>
+<td>Wisdom when its modifier is at least as high as the one the attack would use</td>
+<td>SRD: the feat is an option; the better modifier is what a player would take</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

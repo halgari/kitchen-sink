@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combat Stamina and style feats • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Combat Stamina and style feats.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/stamina-styles/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Combat Stamina and style feats • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Combat Stamina and style feats.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/stamina-styles/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#rules-that-apply-everywhere">Rules that apply everywhere</a></li><li><a href="#combat-stamina-extra-stamina-push-the-limits-fighters-stamina">Combat Stamina, Extra Stamina, Push the Limits, Fighter&#x27;s Stamina</a></li><li><a href="#retributive-kick">Retributive Kick</a></li><li><a href="#demonic-style">Demonic Style</a></li><li><a href="#djinni-efreeti-and-marid-chains">Djinni, Efreeti and Marid chains</a></li><li><a href="#scorpion-style">Scorpion Style</a></li><li><a href="#punishing-kick-paralyzing-strike-staggering-fist">Punishing Kick, Paralyzing Strike, Staggering Fist</a></li><li><a href="#monkey-lunge">Monkey Lunge</a></li><li><a href="#whirlwind-attack">Whirlwind Attack</a></li><li><a href="#not-built">Not built</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Combat Stamina and style feats</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../feats/">Feats</a></li></ul></aside>
+<p class="lede">A review sheet. For the Combat Stamina feats and the style and unarmed feats of batch 4 (Combat Stamina, Extra
+Stamina, Push the Limits, Fighter's Stamina, Retributive Kick, Demonic Style, the Djinni, Efreeti and Marid chains,
+Scorpion Style, Punishing Kick, Paralyzing Strike, Staggering Fist, Monkey Lunge and Whirlwind Attack), it lists each
+place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Stamina, src/KitchenSink/Content/Styles and
+src/KitchenSink/Content/Feats, the code in src/KitchenSink/Stamina (working tree, 2026-12-12), the design note
+docs/superpowers/specs/2026-12-12-batch04-stamina-styles-design.md, and the AoN pages linked in each section.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Stamina spending is set by switches, not chosen per roll. Combat Stamina's attack bonus has a +2 and a +5 switch;
+      while one is on, every eligible attack roll spends that many points before the result is known. Each "up to 5
+      points" trick (the style damage tricks, the spirit DC tricks) spends 5 points, or what is left, on every charged hit
+      while its switch is on.</li>
+<li>The declared strikes (Punishing Kick, Paralyzing Strike, Staggering Fist) are free action declarations that last
+      until the next unarmed attack, like the game's Stunning Fist. Their combat tricks are switches: while one is on, the
+      first unarmed hit each round spends 5 stamina points and a daily use. Once per round counts only attacks made on the
+      character's own turn (in real time, every attack but an attack of opportunity); an attack of opportunity neither
+      uses a declaration's trick nor counts as the round's use.</li>
+<li>Punishing Kick's combat trick always knocks the target prone; the push needs the declaration before the attack.</li>
+<li>Whirlwind Attack does not require Spring Attack (the game does not have it). Its combat trick takes each extra
+      attack against the nearest enemy in reach.</li>
+<li>Retributive Kick works with any melee weapon other than an unarmed strike, not only the weapon groups the fighter has
+      weapon training in. Its prerequisite is the weapon training class feature with any melee group. It is a switch, on
+      by default.</li>
+<li>The elemental styles do not force Elemental Fist's element: another element just gets no bonus from the style.</li>
+<li>Trick Shot (bow nomad ranger) is not built: it is not a stamina option (see the last section).</li>
+</ol>
+<h2 id="rules-that-apply-everywhere">Rules that apply everywhere<a class="anchor" href="#rules-that-apply-everywhere" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stamina pool size</td>
+<td>Base attack bonus + Constitution modifier; temporary Constitution increases don't count</td>
+<td>Base attack bonus from class levels + the Constitution modifier without temporary bonuses (the value the game uses for ability uses per day)</td>
+<td>SRD</td>
+<td>Bonuses from items count, spells and rage do not. Never below 0.</td>
+</tr>
+<tr>
+<td>Regaining stamina</td>
+<td>1 point per uninterrupted minute of rest out of combat; not while confused, cowering, dazed, dead, disabled, exhausted, fascinated, frightened, helpless, nauseated, panicked, paralyzed, petrified, shaken, sickened, staggered or stunned</td>
+<td>1 point per full minute of game time out of combat and free of those conditions (the game's conditions: confused, cowering, dazed, dead, exhausted, frightened, helpless, nauseated, paralyzed, petrified, shaken, sickened, staggered, stunned, unconscious)</td>
+<td>Game</td>
+<td>Walking around counts as rest: the game has no exertion out of combat. A skip of game time (travel, waiting) pays out at the next round tick. Combat or one of the conditions starts the minute over.</td>
+</tr>
+<tr>
+<td>Full rest</td>
+<td>The pool refills after a night's rest</td>
+<td>The game restores the pool when the party rests</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Pool growth</td>
+<td>Not stated</td>
+<td>The pool is full when gained; a higher maximum later (levels, Constitution, Extra Stamina) adds no points until she recovers or rests</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Spending while unable</td>
+<td>Not while unconscious, fatigued or exhausted</td>
+<td>Same</td>
+<td>SRD</td>
+<td>Push the Limits' reserve is spendable while fatigued.</td>
+</tr>
+<tr>
+<td>Losing the pool</td>
+<td>Not stated</td>
+<td>Losing Combat Stamina (a respec) ends its fatigue and exhaustion; gaining it again fills the pool</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Empty pool</td>
+<td>Fatigued until you have 1 point</td>
+<td>Fatigued (stamina), a copy of the game's Fatigued, until the pool has 1 point</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Same trick twice</td>
+<td>A trick can't be used twice within its scope</td>
+<td>Each trick spends at most once per attack or use</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Once per round</td>
+<td>Once per round</td>
+<td>A hidden 1-round buff on the character, saved with the game; only attacks on her own turn count</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Spending only when it applies</td>
+<td>Not stated</td>
+<td>A trick spends only once its effect really happens: no damage, no DC trick; an immune target, no declared strike trick</td>
+<td>Our choice</td>
+<td>Combat Stamina's own attack bonus is spent before the result, as the text says.</td>
+</tr>
+<tr>
+<td>Combat tricks as switches</td>
+<td>Spent when used</td>
+<td>Each trick has its own switch, given once you have both the pool and the feat</td>
+<td>Game</td>
+<td>The action bar has no prompt between an attack roll and its result.</td>
+</tr>
+<tr>
+<td>Attack bonus weapons</td>
+<td>A manufactured weapon, unarmed strike or natural weapon you are proficient with</td>
+<td>Same; spell touch and ray attacks do not count</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Save DCs</td>
+<td>10 + 1/2 character level + Wisdom modifier</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Deafened</td>
+<td>-4 initiative, 20% spell failure on spells with verbal components, Perception penalties</td>
+<td>-4 initiative and 20% spell failure on every spell (KS_Deafened)</td>
+<td>Game</td>
+<td>The game has no deafened condition and does not track verbal components.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="combat-stamina-extra-stamina-push-the-limits-fighters-stamina">Combat Stamina, Extra Stamina, Push the Limits, Fighter's Stamina<a class="anchor" href="#combat-stamina-extra-stamina-push-the-limits-fighters-stamina" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Combat%20Stamina" rel="noopener">Combat Stamina</a>,
+<a href="https://aonprd.com/Rules.aspx?ID=1902" rel="noopener">stamina rules</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Extra%20Stamina" rel="noopener">Extra Stamina</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Push%20the%20Limits" rel="noopener">Push the Limits</a>,
+<a href="https://aonprd.com/AdvWeaponTraining.aspx" rel="noopener">Fighter's Stamina</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attack bonus</td>
+<td>Up to 5 points after the roll, before the result</td>
+<td>Two switches, +2 and +5; turning one on turns the other off</td>
+<td>Our choice</td>
+<td>See item 1. With fewer points than the switch asks, nothing is spent.</td>
+</tr>
+<tr>
+<td>Extra Stamina</td>
+<td>+3 per feat, up to three times</td>
+<td>Same (a feat with three ranks)</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Push the Limits reserve</td>
+<td>Constitution modifier points; spendable at 0 points or while fatigued; exhausted at 0 until the primary pool has a point; refreshes on a full rest</td>
+<td>Same: the reserve opens only with 0 points in the pool or while fatigued, and one spend never mixes the two</td>
+<td>SRD</td>
+<td>The reserve uses the same Constitution modifier as the pool.</td>
+</tr>
+<tr>
+<td>Fighter's Stamina</td>
+<td>Combat Stamina as a bonus feat, or Extra Stamina if the fighter has it</td>
+<td>An advanced weapon training option that gives the stamina pool; if the fighter already has Combat Stamina, the pool gains 3 points</td>
+<td>SRD</td>
+<td>Combat Stamina cannot be taken after Fighter's Stamina (the fighter already has its effect). Extra Stamina and Push the Limits accept either.</td>
+</tr>
+<tr>
+<td>Display</td>
+<td>None</td>
+<td>A portrait buff shows "Stamina: n / max" and the reserve</td>
+<td>Game</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="retributive-kick">Retributive Kick<a class="anchor" href="#retributive-kick" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Retributive%20Kick" rel="noopener">Retributive Kick</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weapon</td>
+<td>An appropriate melee weapon (one with weapon training)</td>
+<td>Any melee weapon but an unarmed strike</td>
+<td>Our choice</td>
+<td>See item 5.</td>
+</tr>
+<tr>
+<td>Prerequisite</td>
+<td>Weapon training with a melee weapon</td>
+<td>The weapon training class feature with a melee weapon group (axes, close, double, hammers, heavy blades, light blades, monk, natural, polearms or spears)</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Choice</td>
+<td>You can make the kick</td>
+<td>A switch, on by default</td>
+<td>Our choice</td>
+<td>Turn it off to keep full attacks.</td>
+</tr>
+<tr>
+<td>Rest of the full attack</td>
+<td>No more attacks</td>
+<td>The full attack's remaining attacks are dropped</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="demonic-style">Demonic Style<a class="anchor" href="#demonic-style" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Demonic%20Style" rel="noopener">Demonic Style</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Charge bonus</td>
+<td>+1 more on the charge's attack roll, +2 damage on its melee attacks</td>
+<td>Same, on melee attacks the game marks as part of a charge</td>
+<td>SRD</td>
+<td>Pounce full attacks after a charge count.</td>
+</tr>
+<tr>
+<td>Entering with a rage</td>
+<td>Can enter the style as part of entering a rage</td>
+<td>Not built</td>
+<td>Game</td>
+<td>Wrath's styles are switched on for free already.</td>
+</tr>
+<tr>
+<td>Style</td>
+<td>A style stance</td>
+<td>A toggle in the game's combat style group: one style at a time</td>
+<td>Game</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="djinni-efreeti-and-marid-chains">Djinni, Efreeti and Marid chains<a class="anchor" href="#djinni-efreeti-and-marid-chains" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Djinni%20Style" rel="noopener">Djinni Style</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Djinni%20Spirit" rel="noopener">Djinni Spirit</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Djinni%20Spin" rel="noopener">Djinni Spin</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Efreeti%20Style" rel="noopener">Efreeti Style</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Efreeti%20Stance" rel="noopener">Efreeti Stance</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Efreeti%20Touch" rel="noopener">Efreeti Touch</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Marid%20Style" rel="noopener">Marid Style</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Marid%20Spirit" rel="noopener">Marid Spirit</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Marid%20Coldsnap" rel="noopener">Marid Coldsnap</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Element</td>
+<td>Djinni: must use electricity; Efreeti, Marid: while using fire or cold</td>
+<td>The bonus applies while Elemental Fist is charged with the style's element</td>
+<td>Our choice</td>
+<td>See item 6.</td>
+</tr>
+<tr>
+<td>Wisdom on damage</td>
+<td>+ Wisdom bonus (Marid: modifier) on the element's damage</td>
+<td>+ Wisdom bonus, never negative, on a charged unarmed melee hit, while in the style</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Damage trick</td>
+<td>Up to 5 points for twice that in extra damage, on an Elemental Fist of the element; the text does not ask for the style</td>
+<td>A switch: 5 points (or what is left) per charged hit of the element, for twice that as a separate damage of the element, with or without the style; spent only once the element's damage was dealt (above 0, the target not immune)</td>
+<td>SRD</td>
+<td>See item 1.</td>
+</tr>
+<tr>
+<td>Djinni dodge</td>
+<td>+2 dodge AC against attacks of opportunity while fist uses remain</td>
+<td>Same</td>
+<td>SRD</td>
+<td>Lost when denied Dexterity, like every dodge bonus in the game.</td>
+</tr>
+<tr>
+<td>Efreeti miss</td>
+<td>A missed Elemental Fist attack still deals 1d6 fire</td>
+<td>Same, and the charge is spent</td>
+<td>SRD</td>
+<td>The game's charge ends on a hit; a miss that burns counts as its use.</td>
+</tr>
+<tr>
+<td>Marid reach</td>
+<td>+5 feet reach with the unarmed strike</td>
+<td>+5 feet reach while Elemental Fist is charged with cold</td>
+<td>Game</td>
+<td>The game's reach is not per weapon.</td>
+</tr>
+<tr>
+<td>Spirit resistance</td>
+<td>Djinni: BAB or monk level; Efreeti, Marid: BAB or monk level + BAB from other classes; lost when denied Dexterity</td>
+<td>The two formulas, while the style is on; not lost when denied Dexterity</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Spirit rider</td>
+<td>A creature taking the element's damage from your Elemental Fist saves or is deafened 1d4 rounds / catches fire / is entangled in ice 1d4 rounds</td>
+<td>Same, with or without the style; catching fire is the game's burning (1d6 fire each round until a DC 15 Reflex save), the ice is the game's entangled</td>
+<td>SRD</td>
+<td>The texts do not ask for the style. The ice's hit points and break DC are not built: it cannot be broken early.</td>
+</tr>
+<tr>
+<td>Spirit DC trick</td>
+<td>Up to 5 points added to the DC</td>
+<td>A switch: 5 points (or what is left), spent only when the element's damage was dealt</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Spin, Touch, Coldsnap area</td>
+<td>Adjacent creatures; 15-foot cone; 30-foot line</td>
+<td>Enemies within 5 feet; a 15-foot cone; a 30-foot line</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Spin, Touch, Coldsnap save</td>
+<td>Djinni Spin: Fortitude; Efreeti Touch and Marid Coldsnap: Reflex</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Spin, Touch, Coldsnap damage</td>
+<td>Unarmed strike damage plus the Elemental Fist damage, half on a save</td>
+<td>Unarmed strike damage plus 1d6 + Wisdom bonus of the element; the save halves the element's part only</td>
+<td>Game</td>
+<td>The game's weapon damage action (as in Shaitan Earthblast) has no half on a save.</td>
+</tr>
+<tr>
+<td>Spin deafness</td>
+<td>A save prevents it; Djinni Spirit says Spin deafens even on a save</td>
+<td>Deafened even on a save</td>
+<td>SRD</td>
+<td>Djinni Spirit is a prerequisite of Djinni Spin.</td>
+</tr>
+<tr>
+<td>Blast trick</td>
+<td>One Elemental Fist use and 2 stamina points instead of two uses</td>
+<td>A second version of the ability with that cost</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="scorpion-style">Scorpion Style<a class="anchor" href="#scorpion-style" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Scorpion%20Style" rel="noopener">Scorpion Style</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strike</td>
+<td>A single unarmed attack as a standard action</td>
+<td>An ability: a standard action, one unarmed attack</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Slow</td>
+<td>Base land speed 5 feet for Wisdom modifier rounds, Fortitude negates</td>
+<td>Same; with a Wisdom modifier of 0 or less, nothing</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Trick</td>
+<td>On a save, 2 points halve its speed for 1 round</td>
+<td>A switch: on a save, 2 points halve its speed for 1 round</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Style</td>
+<td>A style feat</td>
+<td>An ability, not a stance (the text describes an attack)</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="punishing-kick-paralyzing-strike-staggering-fist">Punishing Kick, Paralyzing Strike, Staggering Fist<a class="anchor" href="#punishing-kick-paralyzing-strike-staggering-fist" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Punishing%20Kick" rel="noopener">Punishing Kick</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Paralyzing%20Strike" rel="noopener">Paralyzing Strike</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Staggering%20Fist" rel="noopener">Staggering Fist</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Declaration</td>
+<td>Before the attack roll; a miss ruins it</td>
+<td>A free action that lasts until the next unarmed attack, hit or miss</td>
+<td>Game</td>
+<td>See item 2.</td>
+</tr>
+<tr>
+<td>Uses</td>
+<td>Once per day per four levels (Punishing Kick: monk level + one per four other levels for a monk), once per round</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Push</td>
+<td>5 feet directly away, no attack of opportunity</td>
+<td>Same (the game's push)</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Prone</td>
+<td>Fortitude negates</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Paralyzed, staggered</td>
+<td>Fortitude negates, 1 round; only on a hit that deals damage; not constructs, incorporeal creatures, plants, undead or creatures immune to critical hits</td>
+<td>Same; against those creatures the use is wasted</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Trick</td>
+<td>5 points to declare after a hit</td>
+<td>A switch: the first unarmed hit each round spends 5 points and a use, if the effect can apply</td>
+<td>Our choice</td>
+<td>Punishing Kick's trick knocks prone (item 3).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="monkey-lunge">Monkey Lunge<a class="anchor" href="#monkey-lunge" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Monkey%20Lunge" rel="noopener">Monkey Lunge</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prerequisite</td>
+<td>Acrobatics 1 rank</td>
+<td>Mobility 1 rank</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Effect</td>
+<td>Lunge without the AC penalty, as a standard action until the end of your turn</td>
+<td>Lunge (the game's toggle) without its -2 AC</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Load</td>
+<td>Not with a medium or heavy load</td>
+<td>Same, by the character's own load</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="whirlwind-attack">Whirlwind Attack<a class="anchor" href="#whirlwind-attack" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Whirlwind%20Attack" rel="noopener">Whirlwind Attack</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prerequisites</td>
+<td>Dex 13, Int 13, Combat Expertise, Dodge, Mobility, Spring Attack, BAB +4</td>
+<td>Without Spring Attack</td>
+<td>Game</td>
+<td>See item 4.</td>
+</tr>
+<tr>
+<td>Action</td>
+<td>A full attack</td>
+<td>An ability that takes a full round</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Attacks</td>
+<td>One melee attack at the highest bonus against each opponent in reach; no bonus or extra attacks</td>
+<td>Same, with the main hand weapon</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Trick</td>
+<td>5 points per bonus or extra attack still taken</td>
+<td>A switch: each extra attack (haste, extra attacks from feats, off-hand attacks) for 5 points, against the nearest enemy</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="not-built">Not built<a class="anchor" href="#not-built" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Row</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trick Shot (bow nomad ranger)</td>
+<td>Not a stamina option: the bow nomad's trick shots are a daily pool (1/2 ranger level + Dexterity modifier) of Deflecting Arrow, Hampering Strike, Pinning Strike and Exploit the Gap. The bow nomad archetype is a kasatha (four-armed) archetype the inventory rejects, and its shots are maybe or reject rows.</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

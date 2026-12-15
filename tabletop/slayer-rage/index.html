@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slayer talents and rage powers • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Slayer talents and rage powers.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/slayer-rage/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Slayer talents and rage powers • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Slayer talents and rage powers.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/slayer-rage/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#rules-that-apply-everywhere">Rules that apply everywhere</a></li><li><a href="#reaping-stalker">Reaping Stalker</a></li><li><a href="#assassinate">Assassinate</a></li><li><a href="#armored-marauder">Armored Marauder</a></li><li><a href="#armored-swiftness">Armored Swiftness</a></li><li><a href="#marksmans-shot">Marksman&#x27;s Shot</a></li><li><a href="#swallow-reversal">Swallow Reversal</a></li><li><a href="#superstition">Superstition</a></li><li><a href="#witch-hunter">Witch Hunter</a></li><li><a href="#eater-of-magic">Eater of Magic</a></li><li><a href="#spell-sunder">Spell Sunder</a></li><li><a href="#count">Count</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Slayer talents and rage powers</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../slayer-advanced-talents/">Slayer advanced talents</a></li><li><a href="../../rage-powers/">Rage powers</a></li></ul></aside>
+<p class="lede">A review sheet. For the six advanced slayer talents and four rage powers in Kitchen Sink, it lists each place the mod
+differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the code and content JSON in src/KitchenSink (working tree, 2026-12-12), the user's rulings in the plan and
+ledger, and the AoN pages linked in each section.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Superstition's drawback reads each spell's save from a table of Archives of Nethys save lines, matched by name. A
+      game spell with no match (most mythic and game-only spells) gets no save and lands. A "half" save only halves
+      healing. A buff put back after a resisted removal is a fresh copy that has lost its internal state.</li>
+<li>Superstition's drawback also reaches allies under a skald's inspired rage, and anyone not hostile to her counts as
+      an ally. Allied NPCs and summons whose spells are granted abilities rather than a spellbook aren't resisted.</li>
+<li>A used Spell Sunder or Eater of Magic stays spent until she has had no effect of that power, from any source, for 1
+      minute, or until her combat ends. A new rage in the same fight within that minute has no new use.</li>
+<li>Spell Sunder only works on spell effects on enemy creatures, and the game picks the strongest effect for her. Spell
+      effects on allies and effects that aren't on a creature can't be sundered.</li>
+<li>Assassinate is our copy of the game's Executioner assassinate with the tabletop DC and immunity. It keeps the
+      game's gating (out of combat, target can't see her) in place of the tabletop study round and sneak attack.</li>
+<li>Witch Hunter adds only to weapon damage. Spells from items don't make a creature a caster.</li>
+<li>Two sources of the same rage power (her own rage and a skald's song) count once: Witch Hunter takes the higher
+      bonus, Eater of Magic and Spell Sunder keep one use and Spell Sunder shows one ability.</li>
+<li>Marksman's Shot doubles her sneak attack stat while its arrow resolves, so anything that reads the stat for that
+      attack doubles too.</li>
+<li>Left out: the rogue advanced talents slayers can take in tabletop (Woodland Stride and others), Sunder Enchantment,
+      and Spell Sunder against effects that aren't on a creature.</li>
+</ol>
+<h2 id="rules-that-apply-everywhere">Rules that apply everywhere<a class="anchor" href="#rules-that-apply-everywhere" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>When rage powers work</td>
+<td>While raging</td>
+<td>While she has the game's barbarian rage, bloodrage or focused rage buff (StandartRageBuff, BloodragerStandartRageBuff, StandartFocusedRageBuff)</td>
+<td>Game</td>
+<td>The game gates its own rage powers on these buffs. RagePowerEffect does the same from the power's side. A Primalist bloodrager's bloodrage is BloodragerStandartRageBuff, the buff the game's own Primalist rage powers wait for (PrimalistRagePowersFeature).</td>
+</tr>
+<tr>
+<td>Other rage-like effects</td>
+<td>Count as rage only where a rule says so</td>
+<td>Demon Rage and other rage-like buffs don't turn the powers on</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A skald's rage powers</td>
+<td>Allies under his inspired rage gain them</td>
+<td>Every ally under his inspired rage (mythic version too) gets them, at his level</td>
+<td>Game</td>
+<td>The game applies a skald's own rage powers to his allies the same way. A raging barbarian who receives the song stops her own rage, as in the game.</td>
+</tr>
+<tr>
+<td>Levels that count</td>
+<td>Barbarian level; skald and bloodrager use theirs</td>
+<td>Barbarian, skald and bloodrager levels added together</td>
+<td>Our choice</td>
+<td>Only a multiclass character sees the sum.</td>
+</tr>
+<tr>
+<td>Level prerequisites (Eater of Magic, Spell Sunder)</td>
+<td>Barbarian level</td>
+<td>10th or 6th level in barbarian, skald, shifter or Primalist bloodrager</td>
+<td>Game</td>
+<td>As the game's own level-gated rage powers (Internal Fortitude).</td>
+</tr>
+<tr>
+<td>Rage power lists</td>
+<td>Barbarian rage powers</td>
+<td>Barbarian (Primalist bloodragers take theirs from it), Instinctual Warrior, skald, Battle Scion and Extra Rage Power lists</td>
+<td>Game</td>
+<td>Every rage power list in the game.</td>
+</tr>
+<tr>
+<td>Two sources of one power</td>
+<td>Not covered</td>
+<td>Count once: Superstition's morale bonus doesn't add to itself, Witch Hunter takes the higher bonus, Eater of Magic and Spell Sunder have one use between them, and each power shows one icon or ability</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>"Once per rage" (Eater of Magic, Spell Sunder)</td>
+<td>Once per rage</td>
+<td>A use stays spent until 10 rounds after her last effect of that power from any source is gone. It comes back at once if that happens out of combat, or when the fight ends (but if she is still raging when the fight ends, it stays spent until that rage ends)</td>
+<td>Our choice</td>
+<td>User ruling. Stepping out of a skald's song area and back in doesn't give a new use. A new rage in the same fight within the minute doesn't either; a new rage in a new fight does. Out of combat the use comes back when the rage ends.</td>
+</tr>
+<tr>
+<td>Attack action</td>
+<td>Marksman's Shot and Swallow Reversal are attack actions</td>
+<td>Standard actions</td>
+<td>Game</td>
+<td>Wrath has no separate attack action.</td>
+</tr>
+<tr>
+<td>"Once per day" and "24 hours"</td>
+<td>A day</td>
+<td>24 hours of game time; a rest doesn't end them</td>
+<td>SRD</td>
+<td>The marks sit on the target, and a rest only touches the party.</td>
+</tr>
+<tr>
+<td>Extra Slayer Talent</td>
+<td>"You must meet the prerequisites"</td>
+<td>Offers the advanced talents once she is a 10th level slayer</td>
+<td>SRD</td>
+<td>As the game does for its 10th level ranger style there.</td>
+</tr>
+<tr>
+<td>Sanctified Slayer</td>
+<td>Slayer talents, "but not an advanced slayer talent"</td>
+<td>Can't take them: each needs 10 slayer levels</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Rogue advanced talents</td>
+<td>Slayers can take some (Woodland Stride and others)</td>
+<td>Not offered</td>
+<td>Our choice</td>
+<td>Not in this batch.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="reaping-stalker">Reaping Stalker<a class="anchor" href="#reaping-stalker" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SlayerTalents.aspx" rel="noopener">Slayer Talents</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Threat range</td>
+<td>+1, not stacking with other effects that alter the threat range</td>
+<td>+1 only while nothing else changed that weapon's threat range (Improved Critical, keen)</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Size increase</td>
+<td>One size larger for damage dice; effective size increases don't stack</td>
+<td>The game's size step, which adds to other effective size increases</td>
+<td>Game</td>
+<td>The game's WeaponSizeChange stacks with other sources.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="assassinate">Assassinate<a class="anchor" href="#assassinate" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SlayerTalents.aspx" rel="noopener">Slayer Talents</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The ability</td>
+<td>An advanced talent</td>
+<td>A copy of the game's Executioner assassinate, with the tabletop DC and immunity</td>
+<td>Our choice</td>
+<td>User ruling. The game's version has a different DC and no immunity.</td>
+</tr>
+<tr>
+<td>Executioners</td>
+<td>Not covered</td>
+<td>Can't take it</td>
+<td>Our choice</td>
+<td>They have the game's own.</td>
+</tr>
+<tr>
+<td>Setup</td>
+<td>Study the target for 1 round as a standard action, then attack on the following round</td>
+<td>Her studied target, studied at any time</td>
+<td>Game</td>
+<td>The game's gating.</td>
+</tr>
+<tr>
+<td>"Denied its Dexterity bonus", "recognizes the slayer as an enemy"</td>
+<td>The attempt needs a sneak attack against a target denied its Dexterity bonus, and fails if it recognizes her</td>
+<td>Out of combat, and the target can't see her</td>
+<td>Game</td>
+<td>The game's stand-in, kept from the Executioner version.</td>
+</tr>
+<tr>
+<td>The attack</td>
+<td>A sneak attack</td>
+<td>A full round melee attack that automatically hits and is a critical hit</td>
+<td>Game</td>
+<td>As the game's version. A ranged sneak attack can't assassinate.</td>
+</tr>
+<tr>
+<td>DC</td>
+<td>10 + 1/2 the slayer's level + Int</td>
+<td>10 + 1/2 slayer level + Int</td>
+<td>SRD</td>
+<td>Slayer class levels.</td>
+</tr>
+<tr>
+<td>Immune creatures</td>
+<td>Not stated</td>
+<td>The creature types the game makes immune to its assassinate</td>
+<td>Game</td>
+<td>The same 37 facts.</td>
+</tr>
+<tr>
+<td>After the attempt</td>
+<td>Nothing</td>
+<td>She provokes attacks of opportunity</td>
+<td>Game</td>
+<td>As the game's version.</td>
+</tr>
+<tr>
+<td>Survivor's immunity</td>
+<td>24 hours, to that slayer</td>
+<td>24 hours of game time, only to the slayer who caused it</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="armored-marauder">Armored Marauder<a class="anchor" href="#armored-marauder" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SlayerTalents.aspx" rel="noopener">Slayer Talents</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Every 6 class levels"</td>
+<td>Class levels</td>
+<td>Slayer levels</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="armored-swiftness">Armored Swiftness<a class="anchor" href="#armored-swiftness" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SlayerTalents.aspx" rel="noopener">Slayer Talents</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prerequisite</td>
+<td>Armored Marauder</td>
+<td>Armored Marauder</td>
+<td>SRD</td>
+<td>The spec left it out.</td>
+</tr>
+<tr>
+<td>Full speed</td>
+<td>In heavy armor</td>
+<td>In heavy armor only, as the game classifies it: mithral heavy armor counts as medium and keeps its penalty</td>
+<td>SRD</td>
+<td>User ruling. The game's own flag would also cover medium armor, so the mod holds it only while she wears heavy armor.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="marksmans-shot">Marksman's Shot<a class="anchor" href="#marksmans-shot" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SlayerTalents.aspx" rel="noopener">Slayer Talents</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Doubling</td>
+<td>Doubles the sneak attack dice applied to the attack</td>
+<td>Her sneak attack stat is doubled while that arrow resolves</td>
+<td>Our choice</td>
+<td>Anything that reads the stat for that attack doubles too (extra damage per sneak attack die).</td>
+</tr>
+<tr>
+<td>An arrow that never lands</td>
+<td>Not covered</td>
+<td>The doubling lapses after 1 round</td>
+<td>Game</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="swallow-reversal">Swallow Reversal<a class="anchor" href="#swallow-reversal" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SlayerTalents.aspx" rel="noopener">Slayer Talents</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two rolls</td>
+<td>Two attack rolls, use the higher; confirm the critical as normal</td>
+<td>The attack roll is rolled twice; the confirmation once</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Once per day per target</td>
+<td>Once per day</td>
+<td>A mark on the target for 24 hours of game time, one per slayer</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="superstition">Superstition<a class="anchor" href="#superstition" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Superstition</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bonus type</td>
+<td>Morale, which overlaps rage's morale bonus on Will saves</td>
+<td>Morale; adds to rage's Will bonus, which the game gives as a rage bonus</td>
+<td>Game</td>
+<td>Ruling: stays morale, so it still doesn't add to Heroism. More generous than tabletop on Will saves.</td>
+</tr>
+<tr>
+<td>Supernatural effects without an ability</td>
+<td>Bonus applies</td>
+<td>No bonus against a supernatural effect that reaches her without an ability behind it (some auras)</td>
+<td>Game</td>
+<td>The game's save bonus needs the ability.</td>
+</tr>
+<tr>
+<td>The drawback</td>
+<td>Can't be a willing target of any spell; must save against all spells, allies' too</td>
+<td>Built as written: while raging she saves against every spell that affects her from anyone not hostile, her own included</td>
+<td>SRD</td>
+<td>User ruling.</td>
+</tr>
+<tr>
+<td>Who is an ally</td>
+<td>Allies</td>
+<td>Anyone not hostile to her, neutrals included</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>What counts as a spell</td>
+<td>Spells</td>
+<td>A spell cast from a spellbook, potion, scroll or wand</td>
+<td>SRD</td>
+<td>Abilities from worn items and class features aren't spells.</td>
+</tr>
+<tr>
+<td>Allied NPCs and summons</td>
+<td>Their spells count</td>
+<td>Spell abilities granted without a spellbook (some NPCs and summons) aren't resisted</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Which save</td>
+<td>The save in the spell's entry</td>
+<td>The save line from Archives of Nethys, matched to the game's spell by name</td>
+<td>Our choice</td>
+<td>The game's own save lines leave out every "(harmless)" save.</td>
+</tr>
+<tr>
+<td>Spells with no tabletop match</td>
+<td>Not covered</td>
+<td>No save; they land</td>
+<td>Our choice</td>
+<td>Most mythic and game-only spells.</td>
+</tr>
+<tr>
+<td>Unclear save lines</td>
+<td>Read case by case</td>
+<td>"none", "partial", two different saves and "see text" alternatives (Breath of Life) give no save</td>
+<td>Our choice</td>
+<td>Fail safe: the spell lands.</td>
+</tr>
+<tr>
+<td>A spell the game already saves against</td>
+<td>One save</td>
+<td>The game's save is the one she makes</td>
+<td>Game</td>
+<td>No second save.</td>
+</tr>
+<tr>
+<td>"Negates"</td>
+<td>The spell has no effect</td>
+<td>Its buffs don't land, its healing is lost, and conditions, curses, poisons, diseases and ability damage it would remove stay</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>"Half"</td>
+<td>Half effect</td>
+<td>Healing halved; other effects land in full</td>
+<td>Our choice</td>
+<td>A buff or a condition removal can't be halved.</td>
+</tr>
+<tr>
+<td>Negative levels</td>
+<td>A resisted Restoration doesn't remove them</td>
+<td>Removed even on a successful save</td>
+<td>Game</td>
+<td>They live outside the buff list and can't be put back faithfully.</td>
+</tr>
+<tr>
+<td>Restored conditions</td>
+<td>Never removed</td>
+<td>Put back as fresh copies: a poison or disease starts over, on-apply effects run again, duration reducers apply again, and in turn-based mode the time left is short by the part of the turn that passed</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Other effects</td>
+<td>Resisted</td>
+<td>Teleport, dispelling something that isn't a buff, and raising land</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Item DC</td>
+<td>10 + spell level + minimum ability modifier</td>
+<td>At least 10 + spell level + half the spell level</td>
+<td>SRD</td>
+<td>The game gives harmless potions, scrolls and wands no DC.</td>
+</tr>
+<tr>
+<td>When she saves</td>
+<td>Before the spell takes effect, after spell resistance</td>
+<td>Before the effect, but before spell resistance; a spell whose actions can roll their own save rolls when it first does something to her; a touch spell rolls when the touch is delivered, not when it is cast</td>
+<td>Game</td>
+<td>A save her spell resistance makes pointless has no effect beyond a line in the log. Eater of Magic doesn't reroll it.</td>
+</tr>
+<tr>
+<td>Skald's allies</td>
+<td>Not covered</td>
+<td>Allies under a skald's inspired rage get the drawback with the bonus</td>
+<td>Our choice</td>
+<td>Follows from the shared rage power gate.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="witch-hunter">Witch Hunter<a class="anchor" href="#witch-hunter" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Witch Hunter</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numbers</td>
+<td>+1, +1 for every four levels</td>
+<td>+1 at 1st to 3rd level, +2 at 4th, +3 at 8th</td>
+<td>SRD</td>
+<td>The spec had +1 per four levels (0 at 1st to 3rd).</td>
+</tr>
+<tr>
+<td>Which damage</td>
+<td>Damage rolls</td>
+<td>Weapon damage</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Bonus type</td>
+<td>Not stated</td>
+<td>Untyped</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>"Possessing spells or spell-like abilities"</td>
+<td>Not defined</td>
+<td>A spellbook with a caster level, or a spell or spell-like ability of its own; spells from items (potions, scrolls, wands, worn items) don't count</td>
+<td>SRD</td>
+<td>Ruling.</td>
+</tr>
+<tr>
+<td>Two sources</td>
+<td>Not covered</td>
+<td>Only the higher bonus applies</td>
+<td>Our choice</td>
+<td>Ruling.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="eater-of-magic">Eater of Magic<a class="anchor" href="#eater-of-magic" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Eater of Magic</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Choosing to reroll</td>
+<td>"She can reroll"</td>
+<td>Automatic on the first failed save against magic in each rage</td>
+<td>Game</td>
+<td>The game doesn't ask.</td>
+</tr>
+<tr>
+<td>Superstition's saves</td>
+<td>"She can reroll"</td>
+<td>Doesn't reroll a save Superstition makes her roll against a spell from anyone who isn't her enemy</td>
+<td>SRD</td>
+<td>User ruling: nobody would spend it to refuse an ally's spell. Neutral casters count as allies, as in the drawback.</td>
+</tr>
+<tr>
+<td>"Not affected"</td>
+<td>Unaffected on a successful reroll</td>
+<td>The cast's damage (half damage on a save too), buffs and conditions, ability damage and drain, and negative levels don't reach her, its area or lingering buff included, while the use stays spent</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>"Not affected", the rest</td>
+<td>Unaffected</td>
+<td>Anything else the cast does (forced movement, teleport, dispelling) still happens, and after a load a lingering effect of that cast can reach her again</td>
+<td>Game</td>
+<td>Only those rules can be stopped without patching the game.</td>
+</tr>
+<tr>
+<td>Temporary hit points</td>
+<td>Until damage is applied to them or 1 minute</td>
+<td>Until used up or 1 minute</td>
+<td>Game</td>
+<td>The game's temporary hit points absorb damage until spent.</td>
+</tr>
+<tr>
+<td>Creator with no CR</td>
+<td>Not covered</td>
+<td>The creator's character level</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Lingering spell effects</td>
+<td>The effect is the spell's</td>
+<td>Saves against a spell's area or lingering buff count</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="spell-sunder">Spell Sunder<a class="anchor" href="#spell-sunder" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Spell Sunder</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Targets</td>
+<td>Any ongoing spell effect, on any creature or not</td>
+<td>Spell effects on enemy creatures</td>
+<td>Our choice</td>
+<td>Effects on allies and non-creature effects (CMD 15 + caster level) aren't built.</td>
+</tr>
+<tr>
+<td>Which effect</td>
+<td>The one she sunders</td>
+<td>The strongest: highest spell level, then caster level, then the newest</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Suppression</td>
+<td>That effect</td>
+<td>Every copy of that spell on the creature</td>
+<td>Game</td>
+<td>The game suppresses by spell, not by instance.</td>
+</tr>
+<tr>
+<td>Miss chance</td>
+<td>Ignores miss chance caused by a spell or spell-like ability</td>
+<td>Ignores all concealment</td>
+<td>Game</td>
+<td>The game doesn't track which concealment comes from a spell.</td>
+</tr>
+<tr>
+<td>Action</td>
+<td>A combat maneuver</td>
+<td>Standard action, with the melee weapon in her main hand</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Sunder Armor</td>
+<td>Not covered</td>
+<td>The game's Sunder Armor penalty from the maneuver is taken off; one an ally already put there stays</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Sunder Enchantment</td>
+<td>The next power in the chain</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="count">Count<a class="anchor" href="#count" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Why</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD</td>
+<td>21</td>
+</tr>
+<tr>
+<td>Game</td>
+<td>25</td>
+</tr>
+<tr>
+<td>Our choice</td>
+<td>22</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>68</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

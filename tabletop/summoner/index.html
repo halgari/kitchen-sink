@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Summoner • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. The Summoner.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/summoner/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="The Summoner • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. The Summoner.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/summoner/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#summoner">Summoner</a></li><li><a href="#eidolon">Eidolon</a></li><li><a href="#base-forms">Base forms</a></li><li><a href="#evolutions">Evolutions</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>The Summoner</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../classes/">Classes</a></li></ul></aside>
+<p class="lede">A review sheet. For the Summoner class of batch 2 (the class, its spells, the eidolon and its three base forms, the
+evolution point buy with the evolutions built so far, Life Link, Summon Monster and Grand Eidolon) and the evolutions
+of batches 8 and 12, it lists each
+place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Summoner, the code in src/KitchenSink/Summoner (working tree,
+2026-12-13), the design notes docs/superpowers/specs/2026-12-12-batch02-summoner-design.md and
+docs/superpowers/specs/2026-12-13-batch08-evolutions-design.md and
+docs/superpowers/specs/2026-12-13-batch12-evolutions-design.md, and the AoN pages linked in each section.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Evolutions are kept, not rebought. On tabletop the summoner can change every evolution each time he gains a level,
+      and must spend the whole pool. Here an evolution, once bought, stays until a respec, and points not spent carry
+      over to the next level. The "Your Points: Done for This Level" pick only closes the steps left at this level; the
+      steps can also be left empty.</li>
+<li>The eidolon is a permanent party follower in the animal companion slot. It is not called by ritual, is not sent
+      home when it drops or when the summoner falls unconscious, and heals like any other party member.</li>
+<li>Summon Monster does not need the eidolon to be away, because the eidolon is always out.</li>
+<li>Life Link is a toggle, on by default, that pays automatically. When a hit takes the eidolon from 1 hit point or
+      more to 0 or below, the summoner gives up the hit points that bring it back to 1, as long as he stays at 1 himself;
+      what he cannot give still drops the eidolon. Tabletop lets him choose how much to give each time, and the minimum
+      that keeps an eidolon from being sent back is enough to leave it at 0 (here it is held at 1, one point more). It pays
+      for any damage rule that hits the eidolon, also damage from the summoner's allies and his own spells. An eidolon
+      already at 0 or below is not kept up and costs nothing.</li>
+<li>A summoner cannot have an animal companion from another class, and a character with one (a druid's or hunter's
+      companion, a ranger's, a cavalier's mount) cannot take summoner levels. The eidolon takes the animal companion slot,
+      so the base form would have nothing it could pick, and the game would give the evolutions to the other companion.
+      A summoner who takes a druid or hunter level keeps the eidolon: the companion choice offers only "no companion", as
+      the game does for a druid who takes a ranger level.</li>
+<li>Grand Eidolon is the only capstone (it is an alternate capstone on tabletop; twin eidolon is not built).</li>
+<li>Not built yet, each its own SRD row: Shield Ally, Greater Shield Ally, Maker's Call, Life Bond, Transposition, the
+      aspects, Merge Forms, Bond Senses, the avian and aquatic base forms, and the evolutions not in batch 2, 8 or 12.
+      The evolutions follow the summoner of the Advanced Player's Guide (with Ultimate Magic's additions), not the
+      Unchained list. The Unchained Summoner is a class of its own (batch 18, its own sheet:
+      summoner-unchained-tabletop-differences.md).</li>
+<li>Repeatable evolutions have a cap of ours: two of hooves, pincers, slam, tail, sting and tail slap, three tentacles,
+      one Improved Damage per attack form, one Resistance per energy, one Basic Magic per spell, one Immunity per energy,
+      one Minor, Major or Ultimate Magic per spell. The max attacks table usually stops them first.</li>
+<li>Alignment Smite is spent only when the target is of the chosen alignment and takes the smite. On tabletop the
+        daily use is gone once the eidolon chooses a target, whatever its alignment.</li>
+<li>Web is spent only when the web holds the target. On tabletop a throw that misses still uses one of the 8 a day.</li>
+<li>Frightful Presence goes off by itself with the eidolon's first attack of each attack (a full attack counts once;
+        a standard attack and a full attack in one round would set it off twice). On tabletop the eidolon may choose to use
+        it with an offensive action, or not. Hit Dice are the game's (the character level, as its own Hit Dice conditions
+        read them): a monster's class levels, never its mythic rank.</li>
+<li>Trample hits only enemies in the path, and every one of them gets the Reflex save. On tabletop it hits any creature
+        in the path, and a target makes the save only if it forgoes its attack of opportunity at -4.</li>
+<li>Ability Increase is limited per ability (the second increase in one ability from 6th, the third from 12th, the
+        fourth from 18th). The SRD counts the increases beyond the first over all abilities together, one more for every
+        6 levels, so at 6th a player here can take a second increase in two abilities where the SRD allows one.</li>
+</ol>
+<h2 id="summoner">Summoner<a class="anchor" href="#summoner" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Summoner" rel="noopener">Summoner</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hit die, skills, BAB, saves</td>
+<td>d8, 2 + Int skill points, medium BAB, good Will</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Class skills</td>
+<td>Craft, Fly, Handle Animal, Knowledge (all), Linguistics, Profession, Ride, Spellcraft, Use Magic Device</td>
+<td>Knowledge Arcana, Knowledge World, Lore Nature, Lore Religion, Mobility, Use Magic Device</td>
+<td>Game</td>
+<td>Wrath's merged skills. Fly and Ride become Mobility.</td>
+</tr>
+<tr>
+<td>Proficiencies</td>
+<td>Simple weapons, light armor, no arcane spell failure in light armor</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Spells per day and known</td>
+<td>Tables, Charisma, spontaneous, 1st to 6th level</td>
+<td>Same numbers (the bard's tables are the summoner's); a test checks every cell</td>
+<td>SRD</td>
+<td>Spells known can be swapped as the game allows for the bard.</td>
+</tr>
+<tr>
+<td>Spell list</td>
+<td>The summoner list</td>
+<td>Every spell on it that Wrath has, at the summoner's levels, plus protection from good and its communal version</td>
+<td>SRD</td>
+<td>Teleport (only the demon's version exists), Repulsion and Dimensional Anchor are left out.</td>
+</tr>
+<tr>
+<td>Cantrips</td>
+<td>A number of 0-level spells known from the list</td>
+<td>Acid splash, daze, guidance, light and resistance, all known; detect magic as a separate feature</td>
+<td>Game</td>
+<td>As Wrath does for the bard and sorcerer.</td>
+</tr>
+<tr>
+<td>Summon Monster</td>
+<td>Spell-like, 3 + Cha a day, standard action, 1 minute per level, one level higher every 2 levels, only one summon at a time, only while the eidolon is not summoned</td>
+<td>Copies of the game's summon monster I to IX as spell-like abilities on one pool of 3 + Cha uses: standard action, 1 minute per level, caster level = summoner level; each use dismisses the creatures of the last one</td>
+<td>SRD</td>
+<td>The eidolon condition is dropped (item 3). Gate at 19th is not built; summon monster IX stays the top. The last group is dismissed when the new cast starts, so a cast whose creatures find no room still ends the old group (and spends the use, as the game's own summon spells do).</td>
+</tr>
+<tr>
+<td>Life Link</td>
+<td>Sacrifice any number of hit points; each prevents 1 point of damage to the eidolon when it would be sent back; penalties beyond 100 feet</td>
+<td>A toggle; see item 4</td>
+<td>Our choice</td>
+<td>The distance rules are dropped: party members stay together.</td>
+</tr>
+<tr>
+<td>Life Link: what the summoner gives</td>
+<td>Hit points sacrificed</td>
+<td>Hit point loss, not damage: his damage reduction, resistances and temporary hit points do not apply, and nothing that reacts to damage sees it; no combat log line</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Life Link: what it covers</td>
+<td>Damage to the eidolon</td>
+<td>Damage dealt through the game's damage rule, after the eidolon's own resistances, damage reduction, temporary hit points and the difficulty setting (the game's result is read afterwards). Not covered: effects that kill outright (death effects, slay living), hit point loss that is not a damage rule, ability drain, negative levels</td>
+<td>Game</td>
+<td>The floating damage number shows the whole hit; the eidolon is back at 1 before the attacker's after-hit effects run.</td>
+</tr>
+<tr>
+<td>Grand Eidolon</td>
+<td>Alternate capstone: 4 more evolution points</td>
+<td>At 20th level</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Bond Senses, Shield Ally, Maker's Call, Transposition, Aspect, Greater Shield Ally, Life Bond, Merge Forms, Greater Aspect, Twin Eidolon</td>
+<td>Class features</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>Item 7.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="eidolon">Eidolon<a class="anchor" href="#eidolon" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Summoner" rel="noopener">Eidolon</a> (the eidolon table)</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Slot</td>
+<td>A creature of its own, called and dismissed</td>
+<td>The animal companion slot, as the game's companions; it cannot be had with an animal companion</td>
+<td>Our choice</td>
+<td>User ruling. See item 5.</td>
+</tr>
+<tr>
+<td>Hit Dice</td>
+<td>1 to 15 by summoner level (table)</td>
+<td>Same: the pet's level is the HD column</td>
+<td>SRD</td>
+<td>When the summoner gains a level that raises the HD, the game offers the eidolon a level-up (its portrait's level-up button, as an animal companion's); on the real game: offered at summoner 2 and 3, not at 4.</td>
+</tr>
+<tr>
+<td>Hit die</td>
+<td>d10</td>
+<td>The animal companion class's d8, plus 1 hit point per HD</td>
+<td>Game</td>
+<td>The game's pet class has a d8; companions get the average roll per level, as all of the game's pets.</td>
+</tr>
+<tr>
+<td>BAB and saves</td>
+<td>Full BAB; good saves 2 + HD/2, bad HD/3, by base form</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Skills</td>
+<td>6 + Int per HD; Bluff, Craft, Knowledge (planes), Knowledge (religion), Perception, Sense Motive, Stealth and 4 more</td>
+<td>6 + Int per HD; Athletics, Lore Religion, Mobility, Perception, Persuasion, Stealth</td>
+<td>Game</td>
+<td>Wrath's merged skills.</td>
+</tr>
+<tr>
+<td>Feats and ability score increases</td>
+<td>By HD</td>
+<td>Same as every Wrath character by level, but the feat for the 1st HD is picked at the 2nd HD</td>
+<td>Game</td>
+<td>The eidolon is made with its 1st HD before it joins the summoner, so that level's feat step is not shown; KS_EidolonFirstFeat offers it on the level-up to HD 2. An eidolon from an older save that got Dodge then (the wolf companion's preset feat) keeps it and gets no extra feat. KS_EidolonFirstFeat copies the game's feat list when the mod loads, so a feat another mod adds to that list later is not on it.</td>
+</tr>
+<tr>
+<td>Armor bonus and Str/Dex bonus</td>
+<td>Columns of the table</td>
+<td>The animal companion's +2 natural armor, +1 Str and +1 Dex steps, at HD 2, 4, 6, 8, 9, 12, 13 and 15</td>
+<td>Game</td>
+<td>The 6th and 8th steps come one summoner level early (11 instead of 12, 19 instead of 20), because the pet's level only moves when its HD does.</td>
+</tr>
+<tr>
+<td>Evasion, devotion, multiattack, improved evasion</td>
+<td>Summoner levels 2, 6, 9, 14</td>
+<td>The game's versions at the matching HD (2, 5, 7, 11), so the same summoner levels</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Darkvision, link, share spells</td>
+<td>Class features</td>
+<td>Not built</td>
+<td>Game</td>
+<td>Wrath has no darkvision rule, the link is the party, and share spells needs a change to spell targeting.</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>Outsider</td>
+<td>Outsider (the game's outsider type), with its own creature type for inspection (Lore Religion)</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Side</td>
+<td>The summoner's ally</td>
+<td>The player's faction from the moment it is made, as the game's party members; enemies target it, allies do not, and the game's difficulty scaling for enemies is never put on it</td>
+<td>Game</td>
+<td>The units copied the wolf companion's Neutrals faction, so before batch 8 an eidolon was briefly a masterless neutral while it was made and the game gave it the difficulty setting's enemy scaling (a hit point penalty on the lower difficulties). An eidolon from an older save loses that scaling and is moved to its summoner's faction when the save loads. The tests check the sides (enemy of the enemies, ally of the party, an enemies-only ability refused on it) and the pet and party lists; the in-game scene shows it in the player's faction and on the party bar. Which unit an enemy's combat AI picks is the game's own choice among its enemies and is not tested.</td>
+</tr>
+<tr>
+<td>Treated as summoned, banished when the summoner falls, no natural healing</td>
+<td>Rules of the eidolon</td>
+<td>Dropped</td>
+<td>Our choice</td>
+<td>Item 2.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="base-forms">Base forms<a class="anchor" href="#base-forms" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/EidolonBaseForms.aspx" rel="noopener">Eidolon base forms</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Biped</td>
+<td>Medium, 30 ft, +2 natural armor, good Fort and Will, Str 16, Dex 12, Con 13, Int 7, Wis 10, Cha 11; claws, limbs (arms), limbs (legs)</td>
+<td>Same; two claws in the hands; a babau's model and portrait</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Quadruped</td>
+<td>Medium, 40 ft, +2 natural armor, good Fort and Ref, Str 14, Dex 14, Con 13, Int 7, Wis 10, Cha 11; bite, limbs (legs) twice</td>
+<td>Same; a hell hound's model and portrait</td>
+<td>SRD</td>
+<td>Not usable as a mount.</td>
+</tr>
+<tr>
+<td>Serpentine</td>
+<td>Medium, 20 ft, climb 20 ft, +2 natural armor, good Ref and Will, Str 12, Dex 16, Con 13, Int 7, Wis 10, Cha 11; bite, climb, reach (bite), tail, tail slap</td>
+<td>Same scores, a primary bite and a secondary tail slap; a salamander's model and portrait</td>
+<td>Game</td>
+<td>Reach is 5 feet more for all its attacks (Wrath's reach belongs to the unit, not one weapon). No climb speed. Its tail carries the tail slap, so a sting needs the tail evolution. A serpentine eidolon made before batch 8 keeps a primary tail slap (the unit's limbs are made with it).</td>
+</tr>
+<tr>
+<td>Aquatic, avian</td>
+<td>Base forms</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>Aquatic is rejected (no water combat); avian is a maybe.</td>
+</tr>
+<tr>
+<td>Changing form</td>
+<td>At each new level, with the evolutions</td>
+<td>Chosen at 1st level; a respec changes it</td>
+<td>Our choice</td>
+<td>Item 1.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="evolutions">Evolutions<a class="anchor" href="#evolutions" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SummonerEvolutions.aspx" rel="noopener">Summoner evolutions</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Evolution pool</td>
+<td>3 at 1st to 26 at 20th (table)</td>
+<td>Same; at level up, one Evolution step per unspent point; points not spent carry over, and a pick closes the steps left</td>
+<td>SRD</td>
+<td>Item 1. An evolution that costs more than 1 point uses up the steps after it.</td>
+</tr>
+<tr>
+<td>Max attacks</td>
+<td>3 at 1st to 7 at 19th (table)</td>
+<td>Same; an evolution that adds attacks past the limit is not offered</td>
+<td>SRD</td>
+<td>Base form attacks count.</td>
+</tr>
+<tr>
+<td>Costs</td>
+<td>As listed</td>
+<td>Same; the tooltip shows the cost and the points left</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Bite (1)</td>
+<td>A primary bite 1d6 (1d8 Large, 2d6 Huge); with a bite already, 1.5 x Str on bite damage</td>
+<td>A 1d6 bite (the game scales it with size); the second option sets 1.5 x Str on the bite</td>
+<td>SRD</td>
+<td>A bite that is the eidolon's only attack already gets 1.5 x Str by the game's rule.</td>
+</tr>
+<tr>
+<td>Claws (1)</td>
+<td>Two primary claws 1d4; needs arms or legs without claws; on legs only once</td>
+<td>Two 1d4 claws, twice at most; they fit on arms or once on a pair of legs (shared with the other limb attacks, see below)</td>
+<td>SRD</td>
+<td>Before batch 8 the second pair of claws gave claws the game marked unused (its cap of two added claws); every claw now attacks, an eidolon from an older save too.</td>
+</tr>
+<tr>
+<td>Improved natural armor (1)</td>
+<td>+2 natural armor at 1st, and again at 5th, 10th, 15th and 20th</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Limbs (2)</td>
+<td>A pair of arms or legs; legs give +10 ft speed</td>
+<td>Arms or legs, twice each; legs +10 ft speed</td>
+<td>Our choice</td>
+<td>Two of each is a cap of ours; tabletop has none.</td>
+</tr>
+<tr>
+<td>Ability increase (2)</td>
+<td>+2 to one ability, once per ability plus one more time for every 6 levels (counted over all abilities); Str and Con cost 4 when Large or Huge</td>
+<td>Limited per ability (the second in one ability from 6th, the third from 12th, the fourth from 18th), so at 6th two abilities can each take a second increase where the SRD allows one; increases bought before the eidolon grew are priced at 4 when Large is taken</td>
+<td>Our choice</td>
+<td>A per-ability gate is what the level-up screen's prerequisites can show; the total over all abilities is not counted.</td>
+</tr>
+<tr>
+<td>Flight (2)</td>
+<td>Fly at base speed (summoner 5th); more points for magic flight and speed</td>
+<td>The game's airborne trait (flying, immune to ground effects) at 5th</td>
+<td>Game</td>
+<td>Wrath has no fly speed.</td>
+</tr>
+<tr>
+<td>Large (4), Huge (+6)</td>
+<td>Large at 8th: +8 Str, +4 Con, +2 natural armor, -2 Dex, size modifiers, biped 10 ft reach, other forms no more reach. Huge at 13th: +16 Str, +8 Con, +5 natural armor, -4 Dex, biped 15 ft reach, other forms 10 ft; reach evolutions add to these</td>
+<td>The game's size change (as its large wolf companion) with the same numbers; Huge needs Large. Reach as the SRD, in the game's terms: a biped has the game's reach for its size (Large 10 ft, Huge 15 ft); a quadruped or serpentine has the game's ReducedReach, as the game's own long creatures (its Large animal companions keep 5 ft, its Huge bulette has 10 ft). The serpentine's 5 more feet add on top</td>
+<td>SRD</td>
+<td>Size modifiers to AC, attack, CMB and CMD are the game's.</td>
+</tr>
+<tr>
+<td>Limb attacks together</td>
+<td>Claws and hooves on arms or legs (each once on legs), pincers and slam on arms, one per pair of limbs; hooves, pincers and slam may replace the base form's claws</td>
+<td>Pincers, slam, claw pairs and hoof pairs, less one pair of claws and one of hooves on legs, at most the arm pairs. The biped's base claws are on its arms</td>
+<td>SRD</td>
+<td>The base claws can be replaced (the rows below).</td>
+</tr>
+<tr>
+<td>Hooves (1)</td>
+<td>Two secondary hooves 1d4; needs limbs; on legs once</td>
+<td>Two secondary 1d4 hooves (the game's), twice at most</td>
+<td>SRD</td>
+<td>Item 8.</td>
+</tr>
+<tr>
+<td>Pincers (1)</td>
+<td>Two secondary pincers 1d6; needs arms</td>
+<td>Two secondary 1d6 pincers (the game's, bludgeoning), twice at most</td>
+<td>SRD</td>
+<td>Item 8.</td>
+</tr>
+<tr>
+<td>Slam (1)</td>
+<td>A primary slam 1d8; needs arms</td>
+<td>A primary 1d8 slam (the game's), twice at most</td>
+<td>SRD</td>
+<td>Item 8. A Huge slam is 3d6 here (the game's size table), 2d8 on tabletop.</td>
+</tr>
+<tr>
+<td>Hooves, pincers or slam instead of the base claws (1)</td>
+<td>Hooves (Ultimate Magic), pincers and slam (APG) may replace the claws of the base form instead of needing free limbs</td>
+<td>KS_EvoHoovesReplaceClaws, KS_EvoPincersReplaceClaws and KS_EvoSlamReplaceClaws, for a form whose base claws are not yet replaced (the biped): the claws in its hands become two secondary hooves, two secondary pincers or one primary slam. A respec gives the claws back</td>
+<td>SRD</td>
+<td>One of the three per eidolon. Not offered while Improved Damage (claws) is taken, which needs the claws. Claws, tentacle, sting, wing buffet and tail slap have no such option on tabletop.</td>
+</tr>
+<tr>
+<td>Tail (1)</td>
+<td>+2 racial bonus on Acrobatics to balance</td>
+<td>A tail for a sting or tail slap, twice at most; no bonus</td>
+<td>Game</td>
+<td>Wrath has no balance checks.</td>
+</tr>
+<tr>
+<td>Sting (1)</td>
+<td>A primary sting 1d4; needs a tail, one per tail</td>
+<td>A primary 1d4 sting (the game's, piercing), one per tail</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Tail slap (1)</td>
+<td>A secondary tail slap 1d6; needs a tail, one per tail</td>
+<td>A secondary 1d6 tail slap (the game's tail), one per tail; the serpentine's tail has one already</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Tentacle (1)</td>
+<td>A secondary tentacle 1d4; repeatable</td>
+<td>A secondary 1d4 tentacle (the game's), three at most</td>
+<td>Our choice</td>
+<td>Item 8.</td>
+</tr>
+<tr>
+<td>Wing buffet (1)</td>
+<td>Two secondary wing buffets 1d4; needs flight with wings</td>
+<td>Two secondary 1d4 wing attacks (the game's), with the flight evolution</td>
+<td>SRD</td>
+<td>All flight here is wings.</td>
+</tr>
+<tr>
+<td>Primary and secondary</td>
+<td>Secondary attacks: -5 to hit, half Strength</td>
+<td>The game's secondary weapons: -5 to hit (-2 with Multiattack), half Strength</td>
+<td>SRD</td>
+<td>Wrath counts a natural attack as primary unless the weapon is marked secondary; the evolutions mark theirs.</td>
+</tr>
+<tr>
+<td>Improved damage (1)</td>
+<td>One natural attack form deals damage one die step higher; repeatable for other forms</td>
+<td>One pick per form (bite, claws, hooves, pincers, slam, sting, tail slap, tentacle, wing buffet): the game's one size step up for that weapon type</td>
+<td>SRD</td>
+<td>The step is one column of the game's weapon size table (WeaponDamageScaleTable, what the game uses for size changes), at the eidolon's size: 1d4 to 1d6, 1d6 to 1d8, 1d8 to 2d6, 2d6 to 3d6, 3d6 to 4d6. The SRD says only one die step and gives no list. With Large or Huge it stacks: a Huge eidolon's slam is 4d6. Offered only for a form the eidolon has.</td>
+</tr>
+<tr>
+<td>Magic attacks (1)</td>
+<td>Natural attacks magic for DR; from summoner 10th also the eidolon's alignment</td>
+<td>Same; the alignment is the summoner's</td>
+<td>SRD</td>
+<td>The eidolon shares its summoner's alignment on tabletop; here the summoner's is read at each hit.</td>
+</tr>
+<tr>
+<td>Pounce (1)</td>
+<td>Full attack after a charge; quadruped</td>
+<td>The game's pounce; quadruped base form</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Resistance (1)</td>
+<td>Resist 5 to one energy, +5 per 5 summoner levels, 15 at 10th; repeatable for other energies</td>
+<td>One pick per energy; 5, 10 from summoner 5th, 15 from 10th</td>
+<td>Game</td>
+<td>Read from the eidolon's HD (4 at summoner 5th, 8 at 10th), so an eidolon whose HD level-up is not yet taken still has 5 at summoner 5th.</td>
+</tr>
+<tr>
+<td>Scent (1)</td>
+<td>Scent 30 ft: notices, tracks and pinpoints by smell</td>
+<td>The game's scent: blindsense 30 ft</td>
+<td>Game</td>
+<td>Wrath has no tracking; its scent is blindsense.</td>
+</tr>
+<tr>
+<td>Basic magic (1, +2 for 3/day at 4th)</td>
+<td>One spell from acid splash, dancing lights, daze, detect magic, flare, ghost sound, light, mage hand, ray of frost, stabilize, touch of fatigue, once a day; caster level the eidolon's HD, DC 10 + Cha; needs Cha 10</td>
+<td>Acid splash, daze, flare and ray of frost, one pick each, spell-like copies of the game's cantrips on their own uses; 3/day for 2 points at summoner 4th</td>
+<td>Our choice</td>
+<td>Detect magic is already a summoner feature; stabilize matters little where the party heals after each fight; touch of fatigue (a held touch) is left for later; the rest are not in Wrath. The Cha 10 requirement is not checked: every base form has Cha 11 and nothing lowers it. "At 4th level" read as the summoner's.</td>
+</tr>
+<tr>
+<td>Alignment smite (2, +1 at 10th)</td>
+<td>Summoner 5th, not evil or true neutral; an alignment component opposing one of the summoner's; once a day, swift, a target in sight; on a match, +1d6 with one natural weapon, good-aligned, until the target dies or the eidolon is dismissed</td>
+<td>Evil (good summoner), chaos (lawful good or lawful neutral) or law (chaotic good or chaotic neutral), one of them; swift, long range, enemies only. The first natural weapon type that hits the target gets +1d6 of its own damage type and counts as good for DR, every hit, until the target dies or the eidolon dies or is gone. A second use for 1 point at 10th</td>
+<td>SRD</td>
+<td>Spent only on a match (item 9). Not on an already smitten target. Which natural weapon took the smite is kept through a save and load in the same game session; after the game is restarted and the save loaded, the smite settles again on the next natural weapon that hits. A summoner whose alignment changes keeps the evolution.</td>
+</tr>
+<tr>
+<td>Gore (2)</td>
+<td>A primary gore 1d6 (1d8 Large, 2d6 Huge)</td>
+<td>The game's 1d6 gore as a primary natural attack (the game scales it with size: 1d8 Large, 2d6 Huge); one more attack toward the max</td>
+<td>SRD</td>
+<td>Improved Damage (gore) is added with it, like the other forms.</td>
+</tr>
+<tr>
+<td>Trip (2)</td>
+<td>With a bite: on a bite hit, a free trip combat maneuver; a failed trip does not trip the eidolon; targets of its size or smaller</td>
+<td>The game's trip on a bite hit (its monsters' tripping bite), on a target of the eidolon's size or smaller</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Trample (2)</td>
+<td>Biped or quadruped; full-round; overrun creatures at least one size smaller with no check; 1d6 (1d8 Large, 2d6 Huge) + 1.5 x Str; the target may forgo an attack of opportunity at -4 for a Reflex save for half (DC 10 + 1/2 HD + Str); once per creature per round</td>
+<td>The game's overrun (the move through the path, full round in turn-based mode, a full-round action) with no check; each enemy in the path at least one size smaller takes the SRD damage, Reflex half, the SRD DC</td>
+<td>Game</td>
+<td>Item 12. Wrath's overrun has no attack of opportunity choice for the target. Size is the eidolon's Large or Huge evolution.</td>
+</tr>
+<tr>
+<td>Energy attacks (2)</td>
+<td>Summoner 5th; one energy (acid, cold, electricity, fire); all natural attacks +1d6 of it</td>
+<td>Same, one pick per energy and one of them only (the game's extra energy damage on natural attacks)</td>
+<td>SRD</td>
+<td>The game's component also adds it to an unarmed strike, which an eidolon makes only with a hand that has no natural weapon.</td>
+</tr>
+<tr>
+<td>Rend (2)</td>
+<td>Summoner 6th, with claws; two claw hits on the same target in one round deal one claw attack's damage again plus 1.5 x Str</td>
+<td>Two claw hits on the same target in one attack (a full attack, or the attacks of one round) rend once: the claw's dice as rolled for that size, again, plus 1.5 x Str, of the claw's damage type; it overcomes damage reduction as the claw hit did (Magic Attacks), and gets no energy attacks die (it is not an attack)</td>
+<td>Our choice</td>
+<td>The game's own rend fires only on an off-hand hit after a main-hand hit, which most eidolon claws are not. Attacks of opportunity do not count, and one in between does not restart the count. "The damage dealt by one claw attack" read as the claw's dice, with 1.5 x Str in place of the claw's own Strength. Taking it keeps the claws: they cannot then be replaced.</td>
+</tr>
+<tr>
+<td>Immunity (2)</td>
+<td>Summoner 7th; immunity to one energy (acid, cold, electricity, fire, sonic); repeatable for others</td>
+<td>The game's energy immunity, one pick per energy</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Minor magic (2, +2 for 3/day at 7th)</td>
+<td>Summoner 4th; eidolon Cha 11 and basic magic; burning hands, comprehend languages, cure light wounds, detect chaos/evil/good/law, magic missile, obscuring mist, silent image, vanish (self only), ventriloquism; once a day; caster level HD - 2, DC 10 + 1/2 HD + Cha</td>
+<td>Burning hands, cure light wounds, magic missile and vanish (on the eidolon itself), one pick each, spell-like copies of the game's spells on their own uses; 3/day for 2 points at summoner 7th</td>
+<td>Game</td>
+<td>Comprehend languages, the detects, obscuring mist, silent image and ventriloquism are not in Wrath. Caster level HD - 2 is at least 1. The Charisma is the eidolon's without items and temporary effects, with a Charisma evolution picked earlier in the same level-up counted; with no eidolon to read, the base form's 11 plus the summoner's Charisma evolutions.</td>
+</tr>
+<tr>
+<td>Major magic (3, +2 for 3/day at 10th)</td>
+<td>Summoner 7th; Cha 12 and minor magic; acid arrow, cure moderate wounds, darkness, daze monster, glide, invisibility (self only), lesser restoration, levitate, minor image, scorching ray, see invisibility, spider climb; once a day; as minor magic</td>
+<td>Acid arrow, cure moderate wounds, invisibility (on the eidolon itself), lesser restoration, scorching ray and see invisibility; 3/day for 2 points at summoner 10th</td>
+<td>Game</td>
+<td>Darkness, daze monster, glide, levitate, minor image and spider climb are not in Wrath.</td>
+</tr>
+<tr>
+<td>Ultimate magic (4)</td>
+<td>Summoner 11th; Cha 13 and major magic; arcane sight, create food and water, cure serious wounds, daylight, fireball, fly, gaseous form, lightning bolt, major image, stinking cloud, tongues, water breathing; once a day; as minor magic</td>
+<td>Cure serious wounds, daylight, fireball, lightning bolt and stinking cloud</td>
+<td>Game</td>
+<td>Arcane sight, create food and water, fly, gaseous form, major image, tongues and water breathing are not in Wrath.</td>
+</tr>
+<tr>
+<td>Web (3)</td>
+<td>Summoner 7th, needs climb; 8 a day, ranged touch, 50 ft (10 ft increments); entangles a creature up to one size larger; escape by Escape Artist or Str -4 against 10 + 1/2 HD + Con; webs with hardness 0 and HP; climbs its webs, pinpoints creatures touching them</td>
+<td>8 a day, ranged touch, 50 ft; the game's web (its shifter's spider web): entangled and held, 1 minute, a check to break free each round against 10 + 1/2 HD + Con; a creature up to one size larger</td>
+<td>Game</td>
+<td>Item 10. No climb prerequisite: the climb evolution is not built (Wrath has no climbing). No range increments, web objects, climbing or pinpointing. The check to break free is the game's.</td>
+</tr>
+<tr>
+<td>Damage reduction (3, +2 for DR 10 at 12th)</td>
+<td>Summoner 9th; DR 5 bypassed by one alignment opposite to one of the eidolon's; DR 10 at 12th</td>
+<td>One pick per alignment, one of them: evil for a good summoner, good for an evil one, chaotic for a lawful one, lawful for a chaotic one; the game's DR; DR 10 for 2 points at summoner 12th</td>
+<td>SRD</td>
+<td>The eidolon shares its summoner's alignment. A true neutral summoner has none to oppose. With other DR the game uses the best one.</td>
+</tr>
+<tr>
+<td>Breath weapon (4, +1 per extra use)</td>
+<td>Summoner 9th; one energy (acid, cold, electricity, fire); 30 ft cone or 60 ft line; 1d6 per HD; Reflex half, DC 10 + 1/2 HD + Con; once a day, +1 a day per point, 3 at most</td>
+<td>One pick per energy, one of them; a cone and a line ability sharing the uses; the game's dragon breath; two 1 point picks for the second and third use</td>
+<td>SRD</td>
+<td>The electricity cone shows the game's air cone (Wrath has no electricity cone).</td>
+</tr>
+<tr>
+<td>Spell resistance (4)</td>
+<td>Summoner 9th; SR 11 + the summoner's level; not against the summoner's spells</td>
+<td>Same; summoner levels only, set again at each of the summoner's level-ups, at a load and at each check</td>
+<td>SRD</td>
+<td>Nothing the summoner casts at the eidolon checks it, his spell-like abilities included.</td>
+</tr>
+<tr>
+<td>Frightful presence (3)</td>
+<td>Summoner 11th; with an offensive action; opponents within 30 ft, Will (10 + 1/2 HD + Cha) or shaken 3d6 rounds; frightened if the eidolon has 4 or more HD more; more HD than the eidolon: immune</td>
+<td>Same numbers, with the eidolon's first attack of each attack; enemies only; the game's shaken and frightened (fear, mind-affecting). One that saves is immune to this eidolon's presence for 24 hours, one already shaken or frightened is not tried again</td>
+<td>Our choice</td>
+<td>Item 11. The 24 hours is the universal monster rule for frightful presence (and the game's own dragon forms).</td>
+</tr>
+<tr>
+<td>Fast healing (4, +2 per point, 5 at most)</td>
+<td>Summoner 11th; fast healing 1, +1 per 2 more points, 5 at most; not when away from the summoner's plane</td>
+<td>The game's fast healing, 1 per pick, five picks</td>
+<td>Game</td>
+<td>There is no other plane to be on.</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

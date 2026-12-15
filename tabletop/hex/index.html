@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hexes and the coven • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Hexes and the coven.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/hex/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Hexes and the coven • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Hexes and the coven.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/hex/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#rules-that-apply-everywhere">Rules that apply everywhere</a></li><li><a href="#combat-hypnosis">Combat Hypnosis</a></li><li><a href="#coven-and-coven-initiate">Coven and Coven Initiate</a></li><li><a href="#disrupt-connection">Disrupt Connection</a></li><li><a href="#distraction">Distraction</a></li><li><a href="#flight">Flight</a></li><li><a href="#prehensile-hair">Prehensile Hair</a></li><li><a href="#summers-heat">Summer&#x27;s Heat</a></li><li><a href="#swamps-grasp">Swamp&#x27;s Grasp</a></li><li><a href="#retribution">Retribution</a></li><li><a href="#witchs-charge">Witch&#x27;s Charge</a></li><li><a href="#withering">Withering</a></li><li><a href="#abominate">Abominate</a></li><li><a href="#death-interrupted">Death Interrupted</a></li><li><a href="#dire-prophecy">Dire Prophecy</a></li><li><a href="#eternal-slumber">Eternal Slumber</a></li><li><a href="#witchs-dance">Witch&#x27;s Dance</a></li><li><a href="#silkstring-snare">Silkstring Snare</a></li><li><a href="#wings">Wings</a></li><li><a href="#witch-hex-shaman">Witch Hex (shaman)</a></li><li><a href="#hex-mastery">Hex Mastery</a></li><li><a href="#hex-vulnerability">Hex Vulnerability</a></li><li><a href="#patrons">Patrons</a></li><li><a href="#not-built-in-this-batch">Not built in this batch</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Hexes and the coven</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../witch-hexes/">Witch hexes</a></li></ul></aside>
+<p class="lede">A review sheet. For the hexes of batch 5 (Combat Hypnosis, Coven and the Coven Initiate feat, Disrupt Connection,
+Distraction, Flight, Prehensile Hair, Summer's Heat, Swamp's Grasp, the major hexes Retribution, Witch's Charge and
+Withering, and the grand hex Abominate), for those of batch 14 (the grand hexes Death Interrupted, Dire Prophecy and
+Eternal Slumber, Witch's Dance, the shaman hexes Silkstring Snare, Wings and Witch Hex, Hex Mastery, and the Hex
+Vulnerability spell), for the batch 14 witch patrons (Animals, Autumn, Light, Plague, Recovery), and the hex layer
+they share, it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear
+rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Hexes, the code in src/KitchenSink/Hexes (working tree,
+2026-12-13), the design notes docs/superpowers/specs/2026-12-13-batch05-hexes-design.md and
+docs/superpowers/specs/2026-12-13-batch14-grand-hexes-patrons-design.md, and the AoN pages linked in each section.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Witch's Charge gives reach to her beneficial touch spells on anyone while the charge is within 30 feet of her, not
+      only on the charge, and to the same spells when she casts them from another class's spellbook (a witch/cleric's
+      Cure Light Wounds from the cleric book). Limiting it to the charge, or to the hex class's book, needs a change to
+      how the game picks a spell's range (the game's AutoMetamagic matches by spell only), which means a Harmony patch;
+      the mod has none. If a patch becomes acceptable, this is the place for it. Only spells marked helpful to allies
+      count: a touch spell that can target a friend but does nothing for one is left out.</li>
+<li>The coven is any group of allies with the Coven hex or the Coven Initiate feat within 30 feet of each other. Coven
+      Initiate takes the hag bloodline (bloodrager), the hag-riven bloodrager archetype, or any hex class level; tabletop
+      has no such feat.</li>
+<li>The coven's hag spell list is cut down to animate dead, baleful polymorph and mind blank: the rest of a hag coven's
+      list is not in the game, and bestow curse is left out (the game's version is a touch spell that would not fit a
+      full-round coven casting).</li>
+<li>Abominate always makes a Large aberration with the nabasu's model. Tabletop lets the witch pick Small, Medium or
+      Large; the game has no aberration models and one form keeps the hex simple.</li>
+<li>Swamp's Grasp is a circle at the chosen point rather than separate squares.</li>
+<li>Disrupt Connection's cackle extension is not wired: cackle does not lengthen its confusion.</li>
+<li>A hex user is anyone with a level in a class whose hexes the game builds, checked in code rather than given as a
+      class fact.</li>
+<li>Death Interrupted brings a dead party member back at once, by touch, instead of holding the soul in the familiar
+      for up to an hour per level. The game has no soul to carry and a familiar is not always there; the hit points
+      (5d8 + caster level) and the once a day per creature are kept.</li>
+<li>Hex Mastery and the grand hexes: a 20th level shaman meets the grand hexes' prerequisite on her own (an "any of"
+      with the witch's Grand Hex feature), so Hex Mastery can list them. In practice this opens nothing else: character
+      level stops at 20 and mythic levels add no shaman levels, so only a pure shaman has 20 shaman levels, and she has
+      no witch hex pick to take a grand hex on. Recorded for completeness; nothing to revisit.</li>
+<li>Witch's Dance is a grand hex a 20th level witch picks, not a replacement of her 20th level grand hex: the game's
+      witch has no capstone slot to swap, and taking it costs her that level's hex pick, as the alternate capstone
+      costs the capstone. Its 5 foot step part is left out.</li>
+<li>Hex Vulnerability's "can target it again" is read as lifting the cooldowns of the caster's harmful hexes while
+      the spell lasts; when it ends, the creature is again out of reach of those hexes (and of any she used on it
+      meanwhile) until it rests.</li>
+<li>Shaman Witch Hex leaves out Cackle: the shaman's own Chant hex does the same for her hexes, and Witch Hex bars a
+      witch hex with the same effect as a shaman one only by name, so this is a reading, not a rule.</li>
+<li>Patron spells the game lacks are replaced, one for one, by a game spell of the same level and close to the
+      patron's theme (see Patrons).</li>
+</ol>
+<h2 id="rules-that-apply-everywhere">Rules that apply everywhere<a class="anchor" href="#rules-that-apply-everywhere" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hex DC</td>
+<td>10 + 1/2 witch level + Intelligence modifier</td>
+<td>The game's witch hex DC (10 + 1/2 the levels of its hex classes + the casting ability), or for a shaman 10 + 1/2 shaman level + Wisdom modifier; the higher path wins</td>
+<td>SRD</td>
+<td>The shaman reading follows the Advanced Class Guide's Witch Hex shaman option.</td>
+</tr>
+<tr>
+<td>Hex caster level</td>
+<td>Witch level</td>
+<td>The game's witch hex caster level (witch, winter witch, sylvan trickster, hexcrafter), or shaman level</td>
+<td>Game</td>
+<td>Same classes the game's own hexes count.</td>
+</tr>
+<tr>
+<td>Hex level</td>
+<td>Witch level</td>
+<td>The highest level over the hex paths (witch classes, shaman), whichever path sets the DC</td>
+<td>Game</td>
+<td>A witch/shaman's hex level never drops because a buff to one ability score moves the DC to the other path.</td>
+</tr>
+<tr>
+<td>Ability modifier</td>
+<td>Intelligence</td>
+<td>Intelligence on the witch path, Wisdom on the shaman path</td>
+<td>SRD</td>
+<td>Used for Swamp's Grasp rounds, Retribution rounds, Withering hours and Prehensile Hair's Strength. Retribution rounds and Withering hours are at least 1, as Swamp's Grasp's are.</td>
+</tr>
+<tr>
+<td>Hex DC bonuses</td>
+<td>None</td>
+<td>The coven's DC bonus counts an ability as a hex if it has the game's Hex descriptor or is granted by a feature on one of the game's witch or shaman hex selections</td>
+<td>Our choice</td>
+<td>A few of the game's own hexes lack the descriptor; the selection lists catch them.</td>
+</tr>
+<tr>
+<td>Who can take them</td>
+<td>The witch's hex list</td>
+<td>The game's six witch hex selections; the regular hexes also on the shaman's three hex selections; major and grand hexes on the witch selections, gated on the game's Major Hex and Grand Hex features; shaman hexes (batch 14) on the shaman selections only; grand hexes also through Hex Mastery</td>
+<td>Our choice</td>
+<td>Added as list entries only. The hexcrafter magus reuses the witch selections.</td>
+</tr>
+<tr>
+<td>Hex user check</td>
+<td>A class feature</td>
+<td>A code check on the classes (<code>HexUser</code>), used by Coven Initiate's prerequisite and the hex abilities</td>
+<td>Our choice</td>
+<td>Giving the base classes a new fact would mean editing their progressions.</td>
+</tr>
+<tr>
+<td>Cooldowns</td>
+<td>Cannot target the same creature again for 1 day (or 24 hours)</td>
+<td>A hidden permanent buff on the target that a rest removes, as the game's own hexes do (HiddenInUi, RemoveOnRest, applied permanent); applied whether or not the save succeeds, but not on a creature the hex cannot affect (an immune target, or Combat Hypnosis on a construct, an undead or a creature with too many Hit Dice)</td>
+<td>Game</td>
+<td>Allies cannot be targeted. A creature that never rests (most enemies) stays locked out, as with the game's hexes.</td>
+</tr>
+<tr>
+<td>Spell resistance</td>
+<td>Hexes are supernatural: no spell resistance</td>
+<td>Same: the hex abilities do not allow spell resistance</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Daily minutes</td>
+<td>Minutes per day equal to level, in 1 minute increments</td>
+<td>Uses per day equal to hex level, 1 minute each (Flight, Prehensile Hair)</td>
+<td>Game</td>
+<td>The game has no minute pool that pauses. A hex feature given before any hex level (a respec or a mod granting it) fills its uses at the first hex level only; later uses come back with rest.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="combat-hypnosis">Combat Hypnosis<a class="anchor" href="#combat-hypnosis" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Combat Hypnosis</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Effect</td>
+<td>Hypnotism on one creature, no combat save bonus</td>
+<td>The game's Hypnotism flow on one creature within 30 feet with up to 2d4 Hit Dice: fascinated until it takes damage or combat ends</td>
+<td>Game</td>
+<td>The game's hypnotism is a fascinate.</td>
+</tr>
+<tr>
+<td>Save</td>
+<td>Will negates</td>
+<td>Same, at the hex DC</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="coven-and-coven-initiate">Coven and Coven Initiate<a class="anchor" href="#coven-and-coven-initiate" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Coven</a>, <a href="https://aonprd.com/MonsterFamilies.aspx?ItemName=Hag" rel="noopener">hag covens</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Membership</td>
+<td>Counts as a hag for joining a coven</td>
+<td>Members are allies with the Coven hex or Coven Initiate; each member carries a 30 foot aura that links the others</td>
+<td>Our choice</td>
+<td>See items 2 and 3. Decided in DECISIONS Q1.</td>
+</tr>
+<tr>
+<td>Bonuses</td>
+<td>Can aid another coven witch's caster level</td>
+<td>+1 caster level on spells and hexes, and +1 hex DC for each other member within 30 feet, up to +3</td>
+<td>Our choice</td>
+<td>DECISIONS Q1.</td>
+</tr>
+<tr>
+<td>Coven spell-likes</td>
+<td>A hag coven's list, once per day, three hags within 10 feet, full-round</td>
+<td>Animate dead, baleful polymorph (DC 15 + highest Charisma modifier, at least 18) and mind blank, at caster level 9 (the hag coven's own caster level) or the highest hex level; three members within 30 feet; once between rests for the whole coven; full-round</td>
+<td>Our choice</td>
+<td>See item 3. Every linked member is marked as having used it until her next rest (the game's daily pattern), and no coven that includes a marked member can cast it, so two overlapping covens cannot share one member's use. A member who dies or loses the feat drops out at once.</td>
+</tr>
+<tr>
+<td>Coven Initiate</td>
+<td>No such feat</td>
+<td>A general feat with the prerequisites in item 2; cannot be taken alongside the Coven hex</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="disrupt-connection">Disrupt Connection<a class="anchor" href="#disrupt-connection" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Disrupt Connection</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Target</td>
+<td>A summoned creature</td>
+<td>A creature the game marks as summoned, within 30 feet</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Effect</td>
+<td>Confused 1d4 rounds; "attack nearest" means it acts as if the witch summoned it</td>
+<td>The game's confusion; on an attack nearest roll (also harm self from hex level 8, do nothing from 16) it acts normally that round on the witch's side</td>
+<td>Game</td>
+<td>The game's ChangeFaction to the caster, for 1 round.</td>
+</tr>
+<tr>
+<td>Cackle</td>
+<td>Cackle extends it</td>
+<td>Not wired</td>
+<td>Our choice</td>
+<td>See item 6.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="distraction">Distraction<a class="anchor" href="#distraction" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Distraction</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concentration</td>
+<td>Concentration check to cast or lose the spell</td>
+<td>The game's "spellcasting is very difficult" condition: a concentration check of DC 15 + twice the spell level for each spell or spell-like ability</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>1 round; 2 at 8th, 3 at 16th</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="flight">Flight<a class="anchor" href="#flight" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Flight</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lower levels</td>
+<td>Feather fall at 1st, +4 swim, levitate at 3rd</td>
+<td>Left out</td>
+<td>Game</td>
+<td>Nothing to act on in Wrath.</td>
+</tr>
+<tr>
+<td>Fly</td>
+<td>Fly, minutes per day equal to level, from 5th</td>
+<td>The game's Airborne feature for 1 minute per use, uses per day equal to hex level, from hex level 5</td>
+<td>Game</td>
+<td>DECISIONS Q2. Airborne makes her immune to ground effects such as difficult terrain and to tripping.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="prehensile-hair">Prehensile Hair<a class="anchor" href="#prehensile-hair" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Prehensile Hair</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attack</td>
+<td>Secondary natural attack, reach 10 feet, 1d3 bludgeoning (1d2 Small), Strength equal to Intelligence</td>
+<td>Same; attack and damage use the hex ability score</td>
+<td>SRD</td>
+<td>Small size dice follow the game's size scaling of the weapon type.</td>
+</tr>
+<tr>
+<td>Tool use</td>
+<td>Can manipulate objects</td>
+<td>Left out</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>Minutes per day equal to level</td>
+<td>Uses per day equal to hex level, 1 minute each</td>
+<td>Game</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summers-heat">Summer's Heat<a class="anchor" href="#summers-heat" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Summer's Heat</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Damage</td>
+<td>Nonlethal equal to level; Fortitude halves</td>
+<td>Same, on the game's nonlethal damage stat; healing removes it</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Recovery</td>
+<td>1 nonlethal hit point per hour per level</td>
+<td>All of it goes after 1 hour, or as it is healed</td>
+<td>Game</td>
+<td>Wrath has no hourly recovery of nonlethal damage.</td>
+</tr>
+<tr>
+<td>Fatigue</td>
+<td>Fatigued; Fortitude negates</td>
+<td>The game's Fatigued for 8 hours</td>
+<td>Game</td>
+<td>The game's Fatigued does not end with rest; 8 hours stands in for a night. Undead and other creatures immune to fatigue or nonlethal damage are unaffected.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="swamps-grasp">Swamp's Grasp<a class="anchor" href="#swamps-grasp" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Swamp's Grasp</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Area</td>
+<td>One 10 foot square per level within 90 feet</td>
+<td>A circle of difficult terrain at a point within 90 feet, about as large as her squares: radius 5 feet at hex level 1, 10 at 2, 15 at 5, 20 at 10, 25 at 16</td>
+<td>Our choice</td>
+<td>See item 5. The game's difficult terrain buff, with the soothing mud spell's look.</td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>3 rounds + Intelligence modifier</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Reuse</td>
+<td>Ends the previous use</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="retribution">Retribution<a class="anchor" href="#retribution" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Retribution</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trigger</td>
+<td>Whenever it deals damage to another creature in melee</td>
+<td>When it hits another creature with a melee weapon (natural weapons included) and deals damage</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Damage</td>
+<td>Half that damage, bypassing resistances, immunities and damage reduction</td>
+<td>Half, rounded down, as direct damage; the hexer deals it</td>
+<td>Game</td>
+<td>Direct damage is the game's untyped damage that nothing reduces. The hexer deals it, so it never sets the hex off again. Ranged hits give nothing back.</td>
+</tr>
+<tr>
+<td>Range, duration</td>
+<td>60 feet; rounds equal to Intelligence modifier</td>
+<td>Same, at least 1 round; Will negates</td>
+<td>SRD</td>
+<td>Witch hex lists only (a major hex).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="witchs-charge">Witch's Charge<a class="anchor" href="#witchs-charge" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Witch's Charge</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Choosing</td>
+<td>Once per day when she prepares spells</td>
+<td>A rest readies the hex (the rest end hook); she then designates an ally with the Witch's Charge ability, which spends it</td>
+<td>Game</td>
+<td>The game has no step in spell preparation for a choice.</td>
+</tr>
+<tr>
+<td>Reach</td>
+<td>Beneficial touch spells on the charge from 30 feet</td>
+<td>While the charge is within 30 feet, her beneficial touch spells (witch, shaman and magus lists, helpful to allies) reach 30 feet, on anyone, from any of her spellbooks</td>
+<td>Our choice</td>
+<td>See item 1.</td>
+</tr>
+<tr>
+<td>Knowing direction and condition</td>
+<td>Always</td>
+<td>Left out</td>
+<td>Game</td>
+<td>Nothing in the game would use it.</td>
+</tr>
+<tr>
+<td>One charge</td>
+<td>Until she designates another</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="withering">Withering<a class="anchor" href="#withering" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Withering</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aging</td>
+<td>One age category older, to venerable</td>
+<td>The target counts as an adult first: middle age (-1 Str, Dex, Con, +1 Int, Wis, Cha), old (-3, +2), venerable (-6, +3), for hours equal to hex level</td>
+<td>Game</td>
+<td>Wrath has no age categories.</td>
+</tr>
+<tr>
+<td>Witch's gain</td>
+<td>1d10 + level temporary hit points and +2 enhancement to a physical score for hours equal to Intelligence modifier</td>
+<td>Same, at least 1 hour; she picks the score as one of three variants</td>
+<td>SRD</td>
+<td>The AoN text gives the aging effects "hours equal to the witch's level" and the bonus hours equal to her Intelligence modifier; the temporary hit points go with the bonus. She gains them on a failed save even if the target is already venerable.</td>
+</tr>
+<tr>
+<td>Save</td>
+<td>Fortitude negates; once a creature has saved, it cannot be affected by it again</td>
+<td>Same: a permanent hidden immunity, not removed by rest</td>
+<td>SRD</td>
+<td>Checked against the AoN entry (Potions and Poisons).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="abominate">Abominate<a class="anchor" href="#abominate" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Abominate</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Form</td>
+<td>Small, Medium or Large aberration, monstrous physique IV</td>
+<td>Large only: +4 Strength, -2 Dexterity, +4 natural armor, a 1d8 bite, the nabasu model</td>
+<td>Our choice</td>
+<td>See item 4.</td>
+</tr>
+<tr>
+<td>Mind</td>
+<td>As baleful polymorph</td>
+<td>As the game's baleful polymorph: the creature loses its mind and cannot attack; the spell's Will part is not used</td>
+<td>Game</td>
+<td>The game's baleful polymorph handles the mind loss itself.</td>
+</tr>
+<tr>
+<td>Save</td>
+<td>Fortitude negates; 1 day cooldown either way</td>
+<td>Same, with the game's rest-based cooldown (see Cooldowns)</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Type</td>
+<td>Spell-like (Sp), unlike the other hexes here (Su)</td>
+<td>Spell-like</td>
+<td>SRD</td>
+<td>AoN lists Abominate as (Sp). The form is the game's baleful polymorph buff, so Dispel Magic can end it, as it can the spell.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="death-interrupted">Death Interrupted<a class="anchor" href="#death-interrupted" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Death Interrupted</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Soul</td>
+<td>The witch touches the remains, the soul goes into her familiar for up to 1 hour per level, then a standard action within 300 feet returns the creature</td>
+<td>One standard action touch on a dead party member returns it at once</td>
+<td>Our choice</td>
+<td>See item 8. The game's resurrection effect plays on the unit.</td>
+</tr>
+<tr>
+<td>Hit points</td>
+<td>5d8 + caster level</td>
+<td>Same, rolled through the game's dice rule; caster level is the hex caster level</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Who</td>
+<td>A dead creature</td>
+<td>A dead or dying (Death's Door) party member, the game's own Life Giver target rule</td>
+<td>Game</td>
+<td>The game raises only party members. Both are tested.</td>
+</tr>
+<tr>
+<td>Once a day</td>
+<td>Not again on the same creature for 24 hours</td>
+<td>The game's hex cooldown on it, removed by its rest</td>
+<td>Game</td>
+<td>See Cooldowns.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="dire-prophecy">Dire Prophecy<a class="anchor" href="#dire-prophecy" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Dire Prophecy</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Curse</td>
+<td>Will negates; -4 on AC, attack rolls, saves, ability checks and skill checks until it is removed</td>
+<td>Same, untyped; a curse (Remove Curse ends it) and permanent</td>
+<td>SRD</td>
+<td>Ability checks are the checks the game makes on an ability score (a Strength check to break free).</td>
+</tr>
+<tr>
+<td>Full force</td>
+<td>The witch ends it for a penalty equal to her caster level on AC, or on one roll she picks before it is made</td>
+<td>Dire Prophecy: Full Force, a free action at any range on a creature under her own curse: minus caster level to AC for 1 round, or on its next saving throw within 1 round</td>
+<td>Game</td>
+<td>The game has no way to step in before a roll; the save choice covers the save or lose use. One attack roll or opposed check is left out.</td>
+</tr>
+<tr>
+<td>One at a time</td>
+<td>A creature can have only one</td>
+<td>The curse replaces an earlier one</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Cooldown</td>
+<td>1 day either way</td>
+<td>The game's hex cooldown</td>
+<td>Game</td>
+<td>See Cooldowns.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="eternal-slumber">Eternal Slumber<a class="anchor" href="#eternal-slumber" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchHexes.aspx" rel="noopener">Eternal Slumber</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sleep</td>
+<td>Touch, Will negates; the creature sleeps and cannot be woken; wish or slaying the witch ends it</td>
+<td>Same: the game's sleeping condition that damage does not end, permanent, removed when the witch dies, and not dispellable (Dispel Magic does not end it)</td>
+<td>SRD</td>
+<td>Uses Slumber's descriptors (sleep, mind-affecting, compulsion), so a creature immune to sleep is untouched and not marked.</td>
+</tr>
+<tr>
+<td>Food</td>
+<td>The witch can put it into food or drink, and the eater saves when it eats</td>
+<td>Left out</td>
+<td>Game</td>
+<td>Nothing in the game feeds a creature a witch's food.</td>
+</tr>
+<tr>
+<td>Cooldown</td>
+<td>1 day either way</td>
+<td>The game's hex cooldown</td>
+<td>Game</td>
+<td>See Cooldowns.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="witchs-dance">Witch's Dance<a class="anchor" href="#witchs-dance" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Witch" rel="noopener">Witch</a> (alternate capstone, Chronicle of Legends)</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Slot</td>
+<td>Replaces the 20th level grand hex</td>
+<td>A grand hex on the witch hex lists that needs 20 witch levels</td>
+<td>Game</td>
+<td>See item 10.</td>
+</tr>
+<tr>
+<td>Effect</td>
+<td>Once a day, allies within 30 feet fly (as the flight hex) with +2 dodge AC for 1 round</td>
+<td>Same: airborne (the game's Airborne feature, as Flight) and +2 dodge AC for 1 round; the witch is one of the allies</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>5 foot step</td>
+<td>10 feet instead of 5</td>
+<td>Left out</td>
+<td>Game</td>
+<td>The game's 5 foot step is fixed.</td>
+</tr>
+<tr>
+<td>Cackle</td>
+<td>Cackle extends it</td>
+<td>Not wired</td>
+<td>Our choice</td>
+<td>As with Disrupt Connection (item 6).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="silkstring-snare">Silkstring Snare<a class="anchor" href="#silkstring-snare" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ShamanHexes.aspx" rel="noopener">Silkstring Snare</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Snare</td>
+<td>Reflex negates; entangled and anchored for 3 + Wisdom modifier rounds</td>
+<td>Same: entangled and unable to move, for 3 + Wisdom modifier rounds</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Numbers</td>
+<td>DC 10 + 1/2 shaman level + Wisdom modifier</td>
+<td>Shaman level and Wisdom only, not the hex level of a witch/shaman (see Hex level)</td>
+<td>SRD</td>
+<td>A witch 7 / shaman 2 snares at shaman level 2.</td>
+</tr>
+<tr>
+<td>Escape</td>
+<td>A standard action Escape Artist or Strength check at the hex DC, or 2 x shaman level damage to the silk</td>
+<td>A check at the start of each round at the hex DC with Mobility, Athletics or Strength, whichever is best (the game's web escape)</td>
+<td>Game</td>
+<td>The game has no action to break a snare; its web works this way. Damaging the silk is left out.</td>
+</tr>
+<tr>
+<td>Cooldown</td>
+<td>24 hours</td>
+<td>The game's hex cooldown</td>
+<td>Game</td>
+<td>See Cooldowns.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="wings">Wings<a class="anchor" href="#wings" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ShamanHexes.aspx" rel="noopener">Wings</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Duration</td>
+<td>Minutes per day equal to level, 1 minute increments</td>
+<td>Uses per day equal to shaman level, 1 minute each</td>
+<td>Game</td>
+<td>See Daily minutes. Wings counts shaman levels only, not the hex level of a witch/shaman: a witch 7 / shaman 2 has 2 uses and no flight.</td>
+</tr>
+<tr>
+<td>Attack</td>
+<td>A secondary 1d3 natural attack (1d2 for Small)</td>
+<td>A 1d3 secondary wing attack (bludgeoning, the game's wing weapon type) at every size</td>
+<td>Our choice</td>
+<td>Size steps the dice as the game's natural weapons do.</td>
+</tr>
+<tr>
+<td>Feather fall</td>
+<td>From 3rd level</td>
+<td>Left out</td>
+<td>Game</td>
+<td>Nothing to fall from.</td>
+</tr>
+<tr>
+<td>Flight</td>
+<td>From 7th level, fly 30 feet, poor maneuverability, land each turn</td>
+<td>From shaman level 7, airborne for the minute</td>
+<td>Game</td>
+<td>DECISIONS Q2. Maneuverability and landing have nothing to act on.</td>
+</tr>
+<tr>
+<td>Second pick</td>
+<td>At 8th level or higher, doubles the minutes, average maneuverability</td>
+<td>Wings (second time), from shaman level 8 with Wings: another shaman level of uses</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="witch-hex-shaman">Witch Hex (shaman)<a class="anchor" href="#witch-hex-shaman" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ShamanHexes.aspx" rel="noopener">Witch Hex</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Choice</td>
+<td>Any witch hex but major or grand hexes and those with a shaman hex's name; shaman level as witch level, Wisdom for Intelligence</td>
+<td>A selection on the shaman hex lists: the game's six shaman copies of witch hexes, Kitchen Sink's regular hexes, and Vulnerability Curse</td>
+<td>Game</td>
+<td>The game's other witch hexes count only witch levels; only those built on the hex numbers (foundation HEX) or copied for shamans work on a shaman.</td>
+</tr>
+<tr>
+<td>Vulnerability Curse</td>
+<td>The witch hex</td>
+<td>A copy of the game's witch hex on the shaman's numbers (shaman level, 10 + 1/2 shaman level + Wisdom), sharing its buff and cooldown</td>
+<td>SRD</td>
+<td>Shaman level as witch level, as the option says; a witch level does not raise it. The Kitchen Sink regular hexes on the list keep the hex level of the Rules table.</td>
+</tr>
+<tr>
+<td>Cackle</td>
+<td>A witch hex</td>
+<td>Left out</td>
+<td>Our choice</td>
+<td>See item 12.</td>
+</tr>
+<tr>
+<td>Hexes listed twice</td>
+<td></td>
+<td>The game's six shaman witch hexes and Kitchen Sink's regular hexes are also on the shaman lists directly, as before</td>
+<td>Game</td>
+<td>Witch Hex adds the Advanced Class Guide name; it changes no hex.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="hex-mastery">Hex Mastery<a class="anchor" href="#hex-mastery" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Shaman" rel="noopener">Shaman</a> (alternate capstone, Chronicle of Legends)</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Slot</td>
+<td>Replaces the 20th level spirit manifestation</td>
+<td>A selection on the shaman hex lists from 20th shaman level: she spends that level's hex on it</td>
+<td>Game</td>
+<td>The game's shaman capstone is not a slot to swap; a 20th level shaman gets a hex at 20th.</td>
+</tr>
+<tr>
+<td>List</td>
+<td>Any witch grand hex</td>
+<td>Kitchen Sink's grand hexes (Abominate, Death Interrupted, Dire Prophecy, Eternal Slumber)</td>
+<td>Game</td>
+<td>The game's grand hexes count only witch levels and would be useless to her. See item 9.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="hex-vulnerability">Hex Vulnerability<a class="anchor" href="#hex-vulnerability" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SpellDisplay.aspx?ItemName=Hex%20Vulnerability" rel="noopener">Hex Vulnerability</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Effect</td>
+<td>Harmful hexes can target the creature again despite "not again for a time"</td>
+<td>While it lasts, the caster's harmful hexes ignore their cooldowns on it: those it has are lifted, new ones are held back; all come back when it ends</td>
+<td>SRD</td>
+<td>See item 11. Ending it never ends a hex already on the creature.</td>
+</tr>
+<tr>
+<td>Recast</td>
+<td>Within 24 hours: +4 on the target's save, -4 on the caster level check against spell resistance</td>
+<td>Same, against any caster of it, for 24 hours from the last casting</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Lists</td>
+<td>Shaman 1, witch 1</td>
+<td>Same</td>
+<td>SRD</td>
+<td>Necromancy, curse, close range, 1 round per level, Will negates, spell resistance.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="patrons">Patrons<a class="anchor" href="#patrons" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/WitchPatrons.aspx" rel="noopener">Witch patrons</a></p>
+<p>Each patron is a progression like the game's own: at witch level 2, 4, ... 18 a hidden feature adds one spell to her
+witch spells known at the spell level the table gives. A gravewalker gets copies (her own five patron spells replace
+levels 4, 6, 12, 14 and 16). Patron spells the game does not have are replaced by a game spell of the same level near
+the patron's theme, as the game itself does for its patrons (item 13):</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Patron</th>
+<th>Witch level</th>
+<th>Tabletop spell</th>
+<th>Kitchen Sink spell</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Animals</td>
+<td>2</td>
+<td>Charm animal</td>
+<td>Summon Nature's Ally I</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Animals</td>
+<td>4</td>
+<td>Speak with animals</td>
+<td>Hold Animal</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Animals</td>
+<td>12</td>
+<td>Antilife shell</td>
+<td>Summon Nature's Ally VI</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Autumn</td>
+<td>6</td>
+<td>Gentle repose</td>
+<td>Ray of Exhaustion</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Autumn</td>
+<td>8</td>
+<td>Vitriolic mist</td>
+<td>Acid Pit</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Autumn</td>
+<td>10</td>
+<td>Major creation</td>
+<td>Cloudkill</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Light</td>
+<td>2</td>
+<td>Dancing lantern</td>
+<td>Faerie Fire</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Light</td>
+<td>4</td>
+<td>Continual flame</td>
+<td>Scorching Ray</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Plague</td>
+<td>2</td>
+<td>Detect undead</td>
+<td>Ray of Sickening</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Plague</td>
+<td>10</td>
+<td>Giant vermin</td>
+<td>Summon Nature's Ally V</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Recovery</td>
+<td>2</td>
+<td>Liberating command</td>
+<td>Remove Fear</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Recovery</td>
+<td>6</td>
+<td>Sacred bond</td>
+<td>Remove Blindness</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Recovery</td>
+<td>12</td>
+<td>Heroes' feast</td>
+<td>Heal</td>
+<td>Game</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every other spell is the tabletop one: Animals dominate animal, summon nature's ally IV, animal growth, beast shape IV,
+animal shapes, summon nature's ally IX; Autumn ray of enfeeblement, create pit, acid fog, caustic eruption, horrid
+wilting, wail of the banshee; Light daylight, rainbow pattern, fire snake, sirocco, sunbeam, sunburst, fiery body;
+Plague command undead, contagion, animate dead, create undead, control undead (Kitchen Sink's), create greater undead,
+energy drain; Recovery remove paralysis, freedom of movement, cleanse, joyful rapture, protection from spells, mass
+heal. Daylight is a game spell no class list has; the patron adds it to her witch spells known all the same.</p>
+<h2 id="not-built-in-this-batch">Not built in this batch<a class="anchor" href="#not-built-in-this-batch" title="Link to this heading">¶</a></h2>
+<p>Poison Touch is held back: it needs the poison template (foundation POISON). Accursed Hex and Hex Strike are not in
+the game at all (no blueprints), so nothing could be opened up; they stay "maybe" in the SRD.</p>
+<p>Batch 14 leaves out no hex of its rows. The game's own grand hexes stay witch only, so Hex Mastery does not offer them;
+the patron spells the game lacks are substituted, not built.</p>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

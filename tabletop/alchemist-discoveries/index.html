@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alchemist discoveries • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Alchemist discoveries.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/alchemist-discoveries/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Alchemist discoveries • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Alchemist discoveries.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/alchemist-discoveries/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#how-the-games-bombs-work-and-what-that-decides">How the game&#x27;s bombs work, and what that decides</a></li><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#bombs">Bombs</a></li><li><a href="#mutagens-and-other-discoveries">Mutagens and other discoveries</a></li><li><a href="#icons">Icons</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Alchemist discoveries</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../alchemist-discoveries/">Alchemist discoveries</a></li></ul></aside>
+<p class="lede">A review sheet. For the batch 10 content (the bomb discoveries Axiomatic, Concussive, Confusion, Directed, Grease,
+Healing, Madness, Poison, Stink, Strafe and Sunlight bombs; Explosive Missile; Aromatic Extract; Collective Memory;
+the Bone-Spike, Elemental, Fey, Greater Fey and Grand Fey mutagens; and the Vast Explosions grand discovery), it lists
+each place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Alchemist, the code in
+src/KitchenSink/Alchemist/AlchemistDiscoveries.cs, the design note
+docs/superpowers/specs/2026-12-13-batch10-bombs-design.md, and the AoN pages
+<a href="https://aonprd.com/AlchemistDiscoveries.aspx" rel="noopener">Alchemist Discoveries</a> and
+<a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Alchemist" rel="noopener">Alchemist</a> (Vast Explosions).</p>
+<h2 id="how-the-games-bombs-work-and-what-that-decides">How the game's bombs work, and what that decides<a class="anchor" href="#how-the-games-bombs-work-and-what-that-decides" title="Link to this heading">¶</a></h2>
+<p>Each bomb is its own ability on the action bar, as the game's own fire, frost, acid, shock, holy and blinding bombs
+are. Throwing one picks its modifier, so one throw has exactly one modifier, as the game enforces for its own: every
+bomb ability uses the shared bomb uses resource, and none can be combined with another. Our bombs join the game's bomb
+lists, so Fast Bombs, Bomber's Eye, the extra bomb dice and the class's caster binding treat them as bombs.</p>
+<p>The game's direct hit is one die plus one more for each rank of the bomb feature (the rank grows every odd alchemist
+level); splash damage is a flat amount equal to the number of dice plus the Intelligence bonus, as the game's bombs
+already do. The save DC is the game's bomb DC (10 + half the alchemist level + Intelligence modifier). A bomb use is
+spent when the throw is made, hit or miss, as with the game's bombs.</p>
+<p>Durations of "1 round per caster level" or "per level" use the alchemist level, as RAW. The game's own bomb caster
+level, (alchemist level - 1) / 2, is not used for them.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Healing Bomb needs no attack roll. It is thrown at a creature (an ally, the alchemist, or an enemy) and heals the
+      target as the cure extract would, and every other creature in the splash for the extract's minimum, a hostile
+      living creature in the splash included, as RAW. Rolling to hit an ally the alchemist wants to heal would be a pure
+      penalty in Wrath (allies are easy to hit, but a miss would still spend the extract). It uses up one prepared cure
+      extract of the chosen level (one variant per cure extract level; a metamagic one counts); potions can't be used.
+      An undead target is hit without an attack roll and takes the healing as positive energy damage, with a Will save
+      for half at the bomb DC; undead in the splash take it the same way.</li>
+<li>Explosive Missile uses a bomb whether the shot hits or misses, and the shot detonates a standard (fire) bomb, not
+      one of the alchemist's other bombs. It needs a bow or crossbow in the alchemist's hands (an alchemist isn't
+      proficient with longbows or shortbows unless something else gives it; crossbows are simple weapons). The firearm
+      clause is dropped: Wrath has no firearms.</li>
+<li>Aromatic Extract is a toggle. While it is on, every touch extract the alchemist uses becomes aromatic if he has a
+      prepared, unused extract two or more levels higher; that higher extract is used up and the touch extract's slot is
+      given back. RAW, the choice is made when the extract is made. Wrath has no step where extracts are made, so the
+      choice moves to the moment of use. For an extract whose touch is held (cure light wounds and the like), the extract
+      reaches the creatures within 10 feet of the target (every creature there, foes too, as RAW) as soon as the
+      alchemist readies the touch, and the touch he then
+      delivers is made at the same minimum caster level. The held touch keeps that caster level until it is delivered,
+      through a save and load too, even if the toggle is switched off meanwhile. A touch that ends without being
+      delivered (dropped, replaced by another cast, lost when the fight ends) leaves nothing behind: the next touch
+      extract is made as normal.</li>
+<li>Vast Explosions is three more ranks of the game's bomb feature, as the game's own Explosive Expert adds one. The
+      bombs get 3d6 more on a direct hit, and the splash and everything else that counts bomb dice also count the three.
+      RAW reads only "an additional 3d6 points of damage".</li>
+<li>Sunlight Bomb's +2 damage per die is on a direct hit against undead. Fungi, molds, oozes, slimes and other creatures
+      harmed by sunlight are not singled out: Wrath has no fact that marks a creature as harmed by sunlight, and few such
+      creatures. Every undead counts as harmed by sunlight for the stagger.</li>
+<li>Bone-Spike Mutagen's spikes are a 1d6 gore attack. Armor spikes are an armor property in tabletop; in Wrath they are
+      gear. The +2 natural armor is given only while the active mutagen gives natural armor.</li>
+<li>Grand Fey Mutagen drops the choice to be affected only by what affects both the alchemist's creature type and fey.
+      Wrath has no way to make a creature count as two types at once.</li>
+<li>Collective Memory covers the four knowledge skills Wrath has: Knowledge (Arcana), Knowledge (World), Lore (Nature)
+      and Lore (Religion). The untrained clause is not built. The perfect recall clause has nothing to apply to: Wrath has
+      no mindchemist archetype.</li>
+<li>Elemental Mutagen can be taken once for each element, as four discoveries. An alchemist with more than one switches
+      on the element his mutagens grant (a toggle for each, the newest one on). The element is chosen as he imbibes the
+      mutagen and lasts as long as it does, as RAW: switching the toggle meanwhile changes the next mutagen only. The
+      skills map to Wrath's: Fly and Acrobatics to Mobility, Climb and Swim to Athletics.</li>
+</ol>
+<h2 id="bombs">Bombs<a class="anchor" href="#bombs" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Discovery</th>
+<th>Difference</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All bombs</td>
+<td>One throw, one modifier: each discovery is its own bomb ability, as the game's bombs are.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>All bombs</td>
+<td>The splash damage is the game's flat splash (number of dice + Intelligence bonus).</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>All bombs</td>
+<td>Durations "per caster level" and "per level" use the alchemist level, as RAW (the alchemist's caster level is his alchemist level). The game's bomb caster level ((level - 1) / 2) is not used for them.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>All bombs</td>
+<td>The game gives the extra bomb dice (one per bomb feature rank) to the first creature the throw damages. All our bombs list the target first, so the target gets them, as RAW. The game's own bombs list the creatures in the splash in no set order and are left as they are: with another creature listed first, that creature takes the extra dice on top of its flat splash and the target gets only the first die.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>All bombs</td>
+<td>Bomber's Eye gives our bombs its +1 insight bonus on the attack roll, as it gives the game's bombs. Its reach metamagic applies to none of the bombs, the game's own included.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>All bombs</td>
+<td>The Intelligence bonus to bomb damage is the game's: its Throw Anything gives it to every bomb as it is cast, our bombs and Explosive Missile's blast included. Healing Bomb is left out of it: its damage to undead is the cure's alone.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Axiomatic Bombs</td>
+<td>Built on the game's Holy Bombs with the alignments swapped (lawful damage; chaotic creatures staggered on a failed Fortitude save; neutral ones take half; lawful ones take none). Staggered lasts 1 round.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Concussive Bomb</td>
+<td>Sonic damage in d4s, one die per bomb die. Deafened lasts 1 minute (10 rounds) on a failed Fortitude save.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Confusion Bomb</td>
+<td>Two dice fewer, at least one. The confusion lasts 1 round per alchemist level.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Madness Bomb</td>
+<td>Two dice fewer, at least one, plus 1d4 Wisdom damage less 1 for each madness bomb that hit the creature in the past 24 hours, at least 1. A hit that deals no Wisdom damage (immunity) doesn't count.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Directed Bomb</td>
+<td>The cone is 15 feet from the point of impact, 90 degrees wide, pointing away from the alchemist, hit or miss. A creature the point of impact can't see (behind a wall) is not in it, as with the game's splash. RAW lets the alchemist choose the direction and rolls it on a miss; Wrath's targeting gives one point, so the direction follows the throw. The explosive bomb discovery doesn't widen it (RAW: the two can't be combined).</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Strafe Bomb</td>
+<td>The line runs from the alchemist through the creature he throws at, 5 feet wide; the target must be within 40 feet. A creature the point of impact can't see is not in it, as with the game's splash. With the explosive bomb discovery every strafe bomb's line is 80 feet: Wrath's explosive bomb is a passive discovery, not a choice per bomb.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Grease Bomb</td>
+<td>The slick is the game's grease area at the bomb's splash size (8 feet, the game's scale for a 5 foot burst), for 1 round per alchemist level, at the bomb DC.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Poison Bomb</td>
+<td>The bomb bursts as normal and leaves a cloudkill cloud where it was thrown, at twice the splash (13 feet), for 1 round per alchemist level. Smoke bomb is not needed: Wrath has no smoke bomb discovery.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Stink Bomb</td>
+<td>As Poison Bomb, with stinking cloud for 1 round. Smoke bomb is not needed.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Sunlight Bomb</td>
+<td>See choice 5. The bomb is the game's blinding bomb, so it needs Blinding Bomb and alchemist level 10 as RAW.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Healing Bomb</td>
+<td>See choice 1.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Explosive Missile</td>
+<td>See choice 2.</td>
+<td>Our choice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="mutagens-and-other-discoveries">Mutagens and other discoveries<a class="anchor" href="#mutagens-and-other-discoveries" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Discovery</th>
+<th>Difference</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fey Mutagen</td>
+<td>A mutagen of its own (+2 alchemical Dexterity and Charisma, -2 Strength, DR 2/cold iron), drunk as the game's mutagens are, for the same duration. Drinking another mutagen or cognatogen (the true mutagen included) ends it, and it ends them, after a load too. Feral Mutagen's claws and bite come with it, as with the game's mutagens.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Greater Fey Mutagen</td>
+<td>+4, DR 5/cold iron and the druid's woodland stride, on the same fey mutagen.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Grand Fey Mutagen</td>
+<td>+6, DR 10/cold iron and woodland stride. See choice 7.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Bone-Spike Mutagen</td>
+<td>See choice 6.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Elemental Mutagen</td>
+<td>Resistance 5, 10, 15 or 20 and a competence bonus of 2, 4, 6 or 8 (one step for each of greater mutagen, grand mutagen and true mutagen), with any mutagen, the fey mutagen and cognatogens included (a cognatogen interacts with other effects as a mutagen). See choice 9.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Collective Memory</td>
+<td>Half the alchemist level, untyped, on the four knowledge skills while a cognatogen is active. See choice 8.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Aromatic Extract</td>
+<td>See choice 3. Also available to vivisectionists, as discoveries are.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Vast Explosions</td>
+<td>See choice 4. It is a grand discovery, offered at alchemist level 20.</td>
+<td>Our choice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="icons">Icons<a class="anchor" href="#icons" title="Link to this heading">¶</a></h2>
+<p>The image service was out of credits during this batch, so every new discovery, ability and buff uses a placeholder
+copied from one of our own earlier icons (never Owlcat art). docs/survey/ROADMAP.md section 3.4 has the command that
+regenerates them.</p>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

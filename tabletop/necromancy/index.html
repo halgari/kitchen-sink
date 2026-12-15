@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Necromancy • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Necromancy.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/necromancy/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Necromancy • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Necromancy.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/necromancy/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#rules-that-apply-everywhere">Rules that apply everywhere</a></li><li><a href="#raise-thrall-animate-dead">Raise Thrall (Animate Dead)</a></li><li><a href="#create-juju-zombie">Create Juju Zombie</a></li><li><a href="#desecrate">Desecrate</a></li><li><a href="#release">Release</a></li><li><a href="#minions-pools-binding-breaking-free-travel">Minions: pools, binding, breaking free, travel</a></li><li><a href="#command-undead-feat">Command Undead (feat)</a></li><li><a href="#control-undead-spell">Control Undead (spell)</a></li><li><a href="#undead-master">Undead Master</a></li><li><a href="#undead-lord-cleric">Undead Lord (cleric)</a></li><li><a href="#gravewalker-witch">Gravewalker (witch)</a></li><li><a href="#deliver-touch-spells-gravewalker">Deliver Touch Spells (Gravewalker)</a></li><li><a href="#possess-undead-gravewalker">Possess Undead (Gravewalker)</a></li><li><a href="#magic-jar">Magic Jar</a></li><li><a href="#channel-smite">Channel Smite</a></li><li><a href="#quick-channel">Quick Channel</a></li><li><a href="#improved-channel">Improved Channel</a></li><li><a href="#alignment-channel">Alignment Channel</a></li><li><a href="#count">Count</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Necromancy</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../feats/">Feats</a></li><li><a href="../../archetypes/">Archetypes</a></li><li><a href="../../undead-minions/">How undead minions work</a></li></ul></aside>
+<p class="lede">A review sheet. For every necromancy and channel rule in Kitchen Sink, it lists each place the mod differs from the
+Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the code and content JSON in src/KitchenSink (working tree, 2026-12-12), the user's rulings in the plan and
+ledger, and the AoN pages linked in each section. Control Undead and Deliver Touch Spells are described as the
+rulings set them.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Juju zombies obey automatically and fill the raised pool. In tabletop, create undead gives no control. The mod also
+      invents a limit: your caster level must be higher than the corpse's Hit Dice.</li>
+<li>Freed minions die. A released minion, one that breaks free and one over a lowered cap all die for good. In
+      tabletop they become free, uncontrolled undead. Raising past the cap is refused. In tabletop the new one is
+      controlled and older ones go free.</li>
+<li>Possess Undead is a reduced magic jar. The minion takes her Int, Wis, Cha and Will save only where hers are higher.
+      It doesn't take her BAB, Fort or Ref, and it can't cast her spells. Her body can't act but isn't helpless. The
+      possession has no duration, needs a minion that can act, and she is dazed when it ends.</li>
+<li>Command Undead (feat) is refused when the undead in range together exceed your free limit (user ruling). It only
+      takes undead you can attack (controller ruling).</li>
+<li>Undead Master is widened. It needs any 3rd level spells (tabletop: animate dead or command undead). It also adds 4
+      to the juju zombie limit and to the corpse companion.</li>
+<li>Control Undead gives no direct control. Controlled undead fight for you under the AI. The game's faction-change
+      buff could allow direct control.</li>
+<li>Quick Channel is narrower: it only works for the cleric's channel. Channel Smite works for every channel (batch 20
+      added the paladin's, the oracle's, the shaman's, the Spirit Warden's and the Witch Doctor's). Smite ignores channel
+      resistance and the channel's flat damage bonus. As in tabletop, the next melee attack roll spends the channel use, hit
+      or miss; against a creature the energy can't harm, nothing is spent.</li>
+<li>Gravewalker details. Bonethrall has a 1 day cooldown per target and a 40 foot range cap. Only allied undead get the
+      aura's channel resistance.</li>
+<li>Deliver Touch Spells costs one full round in all. Tabletop costs the cast plus a full round pin. A charge she
+      already holds can't be pinned.</li>
+<li>Undead Lord. The deity's Death domain isn't required. Her 10th level bonus feat ignores prerequisites. Skeleton
+        Summoner is missing.</li>
+<li>Smaller ones: Raise Thrall has close range instead of touch. The cap ignores temporary caster level. Undead corpses
+        can't be raised at all. Alignment Channel only harms evil outsiders. Desecrate isn't on the warpriest list.
+        Minions re-save without their bonuses against mind-affecting effects.</li>
+</ol>
+<h2 id="rules-that-apply-everywhere">Rules that apply everywhere<a class="anchor" href="#rules-that-apply-everywhere" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Material components</td>
+<td>Onyx gems, unholy water and the like</td>
+<td>None</td>
+<td>Game</td>
+<td>Wrath has no material components.</td>
+</tr>
+<tr>
+<td>"Each day" (new saves, daily limits)</td>
+<td>Once per day</td>
+<td>At each party rest</td>
+<td>Game</td>
+<td>Wrath refreshes daily things on rest (the game's RestController raises IRestFinishedHandler).</td>
+</tr>
+<tr>
+<td>Knowledge (religion)</td>
+<td>Knowledge (religion) 5 ranks</td>
+<td>Lore (Religion) 5</td>
+<td>Game</td>
+<td>Wrath merges the knowledge skills into Lore.</td>
+</tr>
+<tr>
+<td>Undead already controlled by someone else</td>
+<td>Opposed Charisma check when orders conflict</td>
+<td>Can't be targeted ("It is already under someone's control.")</td>
+<td>Game</td>
+<td>Wrath has no spoken orders that could conflict.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="raise-thrall-animate-dead">Raise Thrall (Animate Dead)<a class="anchor" href="#raise-thrall-animate-dead" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SpellDisplay.aspx?ItemName=Animate%20Dead" rel="noopener">Animate Dead</a>,
+<a href="https://aonprd.com/MonsterTemplates.aspx?ItemName=Skeleton" rel="noopener">Skeleton</a>,
+<a href="https://aonprd.com/MonsterTemplates.aspx?ItemName=Zombie" rel="noopener">Zombie</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The spell itself</td>
+<td>Animate Dead makes lasting skeletons and zombies</td>
+<td>A new spell, Raise Thrall. The game's Animate Dead stays a timed summon</td>
+<td>Our choice</td>
+<td>Design rule: don't change base game spells.</td>
+</tr>
+<tr>
+<td>Range</td>
+<td>Touch</td>
+<td>Close</td>
+<td>Our choice</td>
+<td>Wrath has touch spells. Nothing forces close range.</td>
+</tr>
+<tr>
+<td>Targets</td>
+<td>"One or more corpses touched"</td>
+<td>One corpse per casting</td>
+<td>Game</td>
+<td>Wrath has no way to pick several targets.</td>
+</tr>
+<tr>
+<td>Per casting limit</td>
+<td>Twice your caster level in Hit Dice of undead</td>
+<td>Counts the minion's final Hit Dice, the zombie's size bonus included</td>
+<td>SRD</td>
+<td>The text counts Hit Dice of undead made, not of the corpse.</td>
+</tr>
+<tr>
+<td>Total cap level</td>
+<td>4 HD of undead per caster level</td>
+<td>Highest caster level over your spellbooks, without temporary bonuses</td>
+<td>Our choice</td>
+<td>So a buff ending doesn't release minions.</td>
+</tr>
+<tr>
+<td>Raising past the cap</td>
+<td>The new undead are controlled; you pick older ones to go free</td>
+<td>Refused, the corpse is greyed out with the reason</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Cap lowered (level drain, lost feat)</td>
+<td>You pick which go uncontrolled</td>
+<td>The newest are released and die</td>
+<td>Our choice</td>
+<td>UnitPartThralls.Enforce.</td>
+</tr>
+<tr>
+<td>Undead corpses</td>
+<td>Only destroyed skeletons and zombies can't be animated again</td>
+<td>No undead corpse can be raised</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Constructs, incorporeal, summoned</td>
+<td>Need a body with bones or anatomy</td>
+<td>Refused</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Companions and story characters</td>
+<td>Any corpse</td>
+<td>Refused</td>
+<td>Game</td>
+<td>Quests and dialogue still need them.</td>
+</tr>
+<tr>
+<td>Racial Hit Dice</td>
+<td>Racial HD; class levels dropped</td>
+<td>Levels in the game's monster classes count; all other class levels (NPC Warrior too) drop</td>
+<td>Game</td>
+<td>Wrath has no racial HD; monster classes stand in (ThrallHitDice).</td>
+</tr>
+<tr>
+<td>Mythic ranks</td>
+<td>Not Hit Dice</td>
+<td>Don't count; stripped with other special abilities</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>The minion is a copy</td>
+<td>The body itself rises</td>
+<td>A fresh copy rises beside the corpse, which keeps its loot</td>
+<td>Game</td>
+<td>A unit that belongs to an area can't follow the party. The prototype proved only a pet in the party's state travels.</td>
+</tr>
+<tr>
+<td>The minion's gear</td>
+<td>Keeps its gear</td>
+<td>A copy of its gear, locked, crumbles when it dies</td>
+<td>Game</td>
+<td>Follows from the copy: otherwise the loot doubles.</td>
+</tr>
+<tr>
+<td>Spell lists</td>
+<td>Cleric, oracle, warpriest 3; wizard 4; and others</td>
+<td>The lists and levels of the game's own Animate Dead</td>
+<td>Game</td>
+<td>Game convention.</td>
+</tr>
+<tr>
+<td>Flight</td>
+<td>Maneuverability drops to clumsy</td>
+<td>Unchanged</td>
+<td>Game</td>
+<td>Wrath has no flight maneuverability.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="create-juju-zombie">Create Juju Zombie<a class="anchor" href="#create-juju-zombie" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://www.aonprd.com/MonsterTemplates.aspx?ItemName=JuJu%20Zombie" rel="noopener">Juju zombie template</a>,
+<a href="https://aonprd.com/SpellDisplay.aspx?ItemName=Create%20Undead" rel="noopener">Create Undead</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Control</td>
+<td>Created undead aren't under your control; you can command one as it forms</td>
+<td>It obeys at once and fills the raised pool</td>
+<td>Our choice</td>
+<td>Design call "for simplicity". The biggest power gain in the batch.</td>
+</tr>
+<tr>
+<td>The spell</td>
+<td>Create undead makes a ghoul, ghast, mummy or mohrg by caster level</td>
+<td>A separate spell at create undead's level that makes a juju zombie</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Caster level limit</td>
+<td>None</td>
+<td>Caster level must be higher than the corpse's Hit Dice</td>
+<td>Our choice</td>
+<td>A limiter we invented.</td>
+</tr>
+<tr>
+<td>Casting time</td>
+<td>1 hour, at night</td>
+<td>Standard action</td>
+<td>Game</td>
+<td>Combat paced; no night-only casting.</td>
+</tr>
+<tr>
+<td>Spells and class features</td>
+<td>"Retains the skills and abilities it possessed in life"; spells not mentioned</td>
+<td>Keeps its spellbooks, class features and feats</td>
+<td>SRD</td>
+<td>Unclear text; the user's table ruling.</td>
+</tr>
+<tr>
+<td>+8 Climb</td>
+<td>Racial bonus</td>
+<td>Left out</td>
+<td>Game</td>
+<td>Wrath has no Climb skill.</td>
+</tr>
+<tr>
+<td>Scripted enemy extras</td>
+<td>None</td>
+<td>Stripped (difficulty scaling, Aeon eyes, scripted immortality)</td>
+<td>Game</td>
+<td>Enemy-only game facts.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="desecrate">Desecrate<a class="anchor" href="#desecrate" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SpellDisplay.aspx?ItemName=Desecrate" rel="noopener">Desecrate</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Altar or shrine</td>
+<td>Doubles the bonuses, or curses another deity's fixture</td>
+<td>Not modelled</td>
+<td>Game</td>
+<td>Areas have no deity fixtures.</td>
+</tr>
+<tr>
+<td>+1 hit point per Hit Die</td>
+<td>Undead created or summoned in the area</td>
+<td>Only minions from Raise Thrall, Create Juju Zombie and Corpse Companion</td>
+<td>Our choice</td>
+<td>The game's undead summons don't get it.</td>
+</tr>
+<tr>
+<td>Spell lists</td>
+<td>Antipaladin, cleric, inquisitor, oracle, warpriest 2</td>
+<td>Cleric 2, inquisitor 2</td>
+<td>Our choice</td>
+<td>Wrath has a warpriest spell list; Desecrate isn't on it.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="release">Release<a class="anchor" href="#release" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SpellDisplay.aspx?ItemName=Animate%20Dead" rel="noopener">Animate Dead</a>,
+<a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Undead%20Lord" rel="noopener">Undead Lord</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Letting a minion go</td>
+<td>No such ability. A corpse companion can be dismissed "as a standard action, which destroys it"</td>
+<td>Release, a free action on every minion</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>What happens to it</td>
+<td>Undead over the cap become uncontrolled, not destroyed</td>
+<td>It dies for good and its body can't be raised again</td>
+<td>Our choice</td>
+<td>Same result for breaking free and a lowered cap.</td>
+</tr>
+<tr>
+<td>The caster is destroyed</td>
+<td>Not stated</td>
+<td>All their minions are released and die</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="minions-pools-binding-breaking-free-travel">Minions: pools, binding, breaking free, travel<a class="anchor" href="#minions-pools-binding-breaking-free-travel" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Command%20Undead" rel="noopener">Command Undead (feat)</a>,
+<a href="https://aonprd.com/SpellDisplay.aspx?ItemName=Animate%20Dead" rel="noopener">Animate Dead</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Separate limits</td>
+<td>Commanded undead don't count against animate dead's limit; Bonethrall has its own</td>
+<td>Four pools: raised, commanded, bonethralls, corpse companion</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Binding a living undead</td>
+<td>The creature itself obeys</td>
+<td>A copy takes its place as your minion; the original dies with no XP and no combat log line; its corpse and loot stay</td>
+<td>Game</td>
+<td>Same reason as the raised copy. The death uses the game's own scripted Kill (no XP, no log).</td>
+</tr>
+<tr>
+<td>Who is mindless</td>
+<td>Undead with no Intelligence score</td>
+<td>Intelligence below 3, or a skeleton or zombie by its unit type</td>
+<td>Game</td>
+<td>The game's own skeletons and zombies have Int 10 to 12.</td>
+</tr>
+<tr>
+<td>Breaking free</td>
+<td>It stops obeying</td>
+<td>It is released and dies</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Bonuses on the new save</td>
+<td>Full save</td>
+<td>Rolled without an ability context: bonuses against mind-affecting effects, hexes or spells don't apply</td>
+<td>Our choice</td>
+<td>ThrallResave.</td>
+</tr>
+<tr>
+<td>Who gets the new save</td>
+<td>Every intelligent controlled undead, daily</td>
+<td>Only if its caster is in the active party at the rest</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A minion raising or binding</td>
+<td>A juju zombie that kept its spells could cast animate dead</td>
+<td>Pets and minions can't raise or bind ("A servant can't bind the dead.")</td>
+<td>Game</td>
+<td>Their minion would be a pet of a pet: off the party bar, left behind between areas.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="command-undead-feat">Command Undead (feat)<a class="anchor" href="#command-undead-feat" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Command%20Undead" rel="noopener">Command Undead</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Too many undead in range</td>
+<td>Not stated; total Hit Dice can't exceed your cleric level</td>
+<td>Every eligible undead within 30 ft is taken; refused if their total exceeds your free limit</td>
+<td>Our choice</td>
+<td>User ruling 2026-12-12. The SRD doesn't say what happens.</td>
+</tr>
+<tr>
+<td>Which undead</td>
+<td>All undead within 30 feet</td>
+<td>Only undead you can attack (the game's CanAttack)</td>
+<td>Our choice</td>
+<td>Controller ruling: otherwise neutral bystanders get killed and replaced, or block the use.</td>
+</tr>
+<tr>
+<td>How long</td>
+<td>"Obey you as if under the effects of control undead"; intelligent ones save again daily</td>
+<td>A minion for good, until a new save frees it</td>
+<td>SRD</td>
+<td>The feat gives no duration; the daily save is the only way out.</td>
+</tr>
+<tr>
+<td>"Cleric level"</td>
+<td>Cleric level</td>
+<td>The level of the class that ranks your negative channel (cleric, warpriest, Hex Channeler witch, Flesh Eater barbarian)</td>
+<td>SRD</td>
+<td>Any negative channeler qualifies, but the text says cleric level.</td>
+</tr>
+<tr>
+<td>Save DC</td>
+<td>10 + 1/2 cleric level + Cha</td>
+<td>Your negative channel's actual DC, so Improved Channel, Desecrate (+3) and the aura (+1) apply</td>
+<td>SRD</td>
+<td>Unclear whether it counts as a channel save.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="control-undead-spell">Control Undead (spell)<a class="anchor" href="#control-undead-spell" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SpellDisplay.aspx?ItemName=Control%20Undead" rel="noopener">Control Undead</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Targets</td>
+<td>Up to 2 HD per caster level of undead, picked by you</td>
+<td>Every eligible undead in a 30 ft burst at the point you aim, up to 2 HD per caster level in total</td>
+<td>Game</td>
+<td>Wrath can't pick several targets. Its own Haste, Slow and Hold Person Mass became plain 30 ft areas. User ruling.</td>
+</tr>
+<tr>
+<td>Which ones first</td>
+<td>You choose</td>
+<td>Two variants of one spell: Weakest First (stops at the first that doesn't fit) and Strongest First (skips what doesn't fit)</td>
+<td>Game</td>
+<td>User ruling. Picking targets one by one, Call Lightning style, was rejected as exploitable.</td>
+</tr>
+<tr>
+<td>Spread</td>
+<td>"No two more than 30 ft. apart"</td>
+<td>30 ft radius, so up to 60 ft apart</td>
+<td>Game</td>
+<td>Same as the game's area versions of those spells.</td>
+</tr>
+<tr>
+<td>Orders</td>
+<td>You command them by voice</td>
+<td>They fight on your side under the AI; you can't control them</td>
+<td>Our choice</td>
+<td>Follows the game's mindless Command Undead buff. ChangeFaction can allow direct control.</td>
+</tr>
+<tr>
+<td>A target that saves</td>
+<td>Targets are chosen before the save</td>
+<td>Its Hit Dice still use up its share of the total</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="undead-master">Undead Master<a class="anchor" href="#undead-master" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Undead%20Master" rel="noopener">Undead Master</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prerequisite</td>
+<td>Able to cast animate dead or command undead</td>
+<td>Able to cast 3rd level spells (any), or the Command Undead feat</td>
+<td>Our choice</td>
+<td>Lets in casters with no undead spells. A wizard can cast the command undead spell two levels earlier than this asks.</td>
+</tr>
+<tr>
+<td>Raised pool</td>
+<td>"Count as four caster levels higher" for how many HD you animate; disputed whether the total rises</td>
+<td>Total rises by 16</td>
+<td>SRD</td>
+<td>Unclear text; the user wants hordes.</td>
+</tr>
+<tr>
+<td>Commanded pool</td>
+<td>Same wording, for the Command Undead feat</td>
+<td>+4</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Juju zombie limit</td>
+<td>Only animate dead and the Command Undead feat</td>
+<td>+4</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Corpse companion</td>
+<td>Not covered</td>
+<td>+4 to its Hit Dice limit</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Command undead (spell) duration</td>
+<td>Doubled</td>
+<td>The game's spell gets Extend through the game's AutoMetamagic, with no higher slot</td>
+<td>Game</td>
+<td>Same result; the mechanism is the game's.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="undead-lord-cleric">Undead Lord (cleric)<a class="anchor" href="#undead-lord-cleric" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Undead%20Lord" rel="noopener">Undead Lord</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deity</td>
+<td>Her deity must have the Death domain</td>
+<td>Not required; she takes Death or Undead whatever her deity grants</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>Not stated</td>
+<td>Any except good</td>
+<td>SRD</td>
+<td>Implied: a good cleric can't channel negative energy.</td>
+</tr>
+<tr>
+<td>Channel</td>
+<td>Not stated</td>
+<td>Always negative, no choice</td>
+<td>SRD</td>
+<td>Implied: her bonus Command Undead feat needs negative channel.</td>
+</tr>
+<tr>
+<td>Corpse companion ritual</td>
+<td>8 hours</td>
+<td>Full round action, not in combat</td>
+<td>Game</td>
+<td>Wrath has no long rituals; out of combat stands in.</td>
+</tr>
+<tr>
+<td>Unlife Healer and Empower</td>
+<td>"Does not stack with" Empower Spell or Maximize Spell</td>
+<td>Doesn't stack: an empowered heal gets Empower's +50% only; maximizing twice is the same as once</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>10th level bonus feat prerequisites</td>
+<td>Not stated</td>
+<td>Ignored</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Bonus feat list</td>
+<td>Includes Skeleton Summoner</td>
+<td>Not offered</td>
+<td>Our choice</td>
+<td>Not built: it changes summon monster.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="gravewalker-witch">Gravewalker (witch)<a class="anchor" href="#gravewalker-witch" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Witch%20Gravewalker" rel="noopener">Gravewalker</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spell poppet</td>
+<td>Holds her spells like a familiar</td>
+<td>Flavour only</td>
+<td>Game</td>
+<td>Wrath witches don't need a familiar to prepare spells.</td>
+</tr>
+<tr>
+<td>Aura size</td>
+<td>+5 ft at 3rd and every 2 levels, "to a maximum of 70 feet at 20th level"</td>
+<td>65 ft from 19th</td>
+<td>SRD</td>
+<td>The steps give 65; the text contradicts itself.</td>
+</tr>
+<tr>
+<td>Aura channel resistance</td>
+<td>"Turn resistance of undead by +1"</td>
+<td>Allied undead only</td>
+<td>Our choice</td>
+<td>Enemy undead would get it too in tabletop.</td>
+</tr>
+<tr>
+<td>Aura channel DC</td>
+<td>"Increases the DC of channeled negative energy by +1"</td>
+<td>+1 for anyone channelling while inside the aura, enemies too</td>
+<td>SRD</td>
+<td>Unclear whose channel.</td>
+</tr>
+<tr>
+<td>Bonethrall level</td>
+<td>Text says "At 1st level", but it replaces the 4th level hex</td>
+<td>4th level</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Bonethrall range</td>
+<td>Inside her aura</td>
+<td>Inside her aura and within medium range (40 ft)</td>
+<td>Our choice</td>
+<td>Game hex range. From 11th level her aura is bigger than 40 ft.</td>
+</tr>
+<tr>
+<td>Bonethrall limit</td>
+<td>"1 HD of undead creatures per caster level"</td>
+<td>Her witch spellbook's caster level (prestige and mythic levels count; temporary bonuses don't)</td>
+<td>SRD</td>
+<td>Her caster level as a witch, not her highest: it's a witch hex.</td>
+</tr>
+<tr>
+<td>Bonethrall retries</td>
+<td>Not stated</td>
+<td>A creature can't be targeted again for 1 day</td>
+<td>Our choice</td>
+<td>Game hex convention.</td>
+</tr>
+<tr>
+<td>Patron spells</td>
+<td>"These replace the patron spells." (she "replaces some of her patron spells")</td>
+<td>She picks her patron from a Gravewalker copy of the game's list (same patrons and names). Each copy grants its spells at 2, 8, 10 and 18; her five replace its spells at 4, 6, 12, 14 and 16</td>
+<td>SRD</td>
+<td>Her Winter copy counts for Winter Witch, as the game's Winter patron does. A gravewalker from an older save keeps the game's patron and all nine of its spells.</td>
+</tr>
+<tr>
+<td>Which patron spells</td>
+<td>Command undead, animate dead, create undead, control undead, create greater undead</td>
+<td>The game's Command Undead, Raise Thrall, Create Juju Zombie, our Control Undead, the game's Create Greater Undead</td>
+<td>Game</td>
+<td>The mod's or the game's versions stand in.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="deliver-touch-spells-gravewalker">Deliver Touch Spells (Gravewalker)<a class="anchor" href="#deliver-touch-spells-gravewalker" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Witch%20Gravewalker" rel="noopener">Gravewalker</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How it works</td>
+<td>After casting, a full round action to stab a pin in the poppet</td>
+<td>A toggle: while on, her touch spells are cast as ranged touch</td>
+<td>Game</td>
+<td>Wrath's casting has no step after the cast that fits a pin.</td>
+</tr>
+<tr>
+<td>Action cost</td>
+<td>The cast, then a full round for the pin</td>
+<td>One full round in all</td>
+<td>Our choice</td>
+<td>Faster than tabletop.</td>
+</tr>
+<tr>
+<td>On herself</td>
+<td>No pin needed</td>
+<td>Standard action as usual</td>
+<td>SRD</td>
+<td>User ruling.</td>
+</tr>
+<tr>
+<td>A charge she already holds</td>
+<td>Can be pinned</td>
+<td>Stays a melee touch</td>
+<td>Our choice</td>
+<td>Only casts made with the toggle on are delivered.</td>
+</tr>
+<tr>
+<td>Staggered</td>
+<td>No full round actions</td>
+<td>She can't deliver a touch spell to someone else (a full round); she can still cast it on herself</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Target leaves the aura during the cast</td>
+<td>Not stated</td>
+<td>The cast is interrupted</td>
+<td>Game</td>
+<td>The game's behaviour for a target that moves out of range.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="possess-undead-gravewalker">Possess Undead (Gravewalker)<a class="anchor" href="#possess-undead-gravewalker" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Witch%20Gravewalker" rel="noopener">Gravewalker</a>,
+<a href="https://aonprd.com/SpellDisplay.aspx?ItemName=Magic%20Jar" rel="noopener">Magic Jar</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Her body</td>
+<td>"As near as anyone can tell, dead": helpless</td>
+<td>Can't act or move (CantAct, CantMove), but not helpless: no coup de grace</td>
+<td>Our choice</td>
+<td>The game's Helpless can't be set directly (UnitHelplessController recomputes it). Paralyzed or Sleeping would make her helpless; avoided on purpose.</td>
+</tr>
+<tr>
+<td>Mental scores</td>
+<td>She keeps her own Int, Wis and Cha</td>
+<td>The minion's are raised to hers only where hers are higher</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Other numbers</td>
+<td>Her level, class, BAB and base save bonuses</td>
+<td>Only her Will save, where higher</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Spellcasting</td>
+<td>Magic jar is unclear</td>
+<td>None from the minion</td>
+<td>Our choice</td>
+<td>User picked the simple version.</td>
+</tr>
+<tr>
+<td>The minion's own abilities</td>
+<td>She can't activate the host's Ex or Su abilities</td>
+<td>The minion uses all of its own</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Mindless minions</td>
+<td>She brings her Intelligence</td>
+<td>Skeletons and zombies keep the game's disabled Int (10)</td>
+<td>Our choice</td>
+<td>Ruled out of scope. The game's DisableIntelligence could be paused while possessed.</td>
+</tr>
+<tr>
+<td>When it ends</td>
+<td>No effect</td>
+<td>Dazed for 1 round</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>The minion's hit points when it ends</td>
+<td>Not covered</td>
+<td>Its Charisma drops back (undead hit points come from Charisma), but it keeps at least 1 hit point</td>
+<td>Our choice</td>
+<td>Ending a possession never destroys the minion.</td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>1 hour per level</td>
+<td>Until it ends</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A host that can't act</td>
+<td>Not covered</td>
+<td>Refused ("It can't act right now."); ends at a round the minion can't act (paralysed, stunned, dazed, asleep, unconscious)</td>
+<td>Our choice</td>
+<td>Prone doesn't count.</td>
+</tr>
+<tr>
+<td>Leaving the aura</td>
+<td>Only the start needs the aura; magic jar reaches medium range</td>
+<td>Ends at a round the minion spends outside the aura</td>
+<td>SRD</td>
+<td>Unclear text.</td>
+</tr>
+<tr>
+<td>The minion is destroyed</td>
+<td>She returns to the poppet (the receptacle)</td>
+<td>She wakes in her body, dazed</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Her body dies</td>
+<td>She is stuck in the host or the receptacle</td>
+<td>The possession ends</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="magic-jar">Magic Jar<a class="anchor" href="#magic-jar" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/SpellDisplay.aspx?ItemName=Magic%20Jar" rel="noopener">Magic Jar</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Focus</td>
+<td>A gem or crystal receptacle worth 100 gp per Hit Die of the target</td>
+<td>None</td>
+<td>Game</td>
+<td>Wrath has no receptacle item system.</td>
+</tr>
+<tr>
+<td>Range</td>
+<td>100 feet plus 10 feet per level</td>
+<td>Medium range (40 feet) for the cast; the jar must stay within 40 feet of the host; the jar senses 10 feet per caster level</td>
+<td>Game</td>
+<td>The game's Medium range is 40 feet.</td>
+</tr>
+<tr>
+<td>The jar</td>
+<td>A separate gem within range</td>
+<td>Her own body: it can't move, attack, cast or use items, and her other activatable abilities are off</td>
+<td>Our choice</td>
+<td>Not helpless (the game derives Helpless), and not the game's CantAct, which in turn-based combat would end her turn at once and leave the jar abilities unreachable. She can still talk and use the world.</td>
+</tr>
+<tr>
+<td>First attempt</td>
+<td>A full-round action after casting</td>
+<td>The cast makes the first attempt; the jar abilities are full-round actions</td>
+<td>Our choice</td>
+<td>A saved cast leaves her in the jar.</td>
+</tr>
+<tr>
+<td>Choosing a host</td>
+<td>She picks a creature she can sense</td>
+<td>A stronger or weaker creature at random in range</td>
+<td>Our choice</td>
+<td>Stronger and weaker compare Hit Dice with her caster level; the rules leave it open.</td>
+</tr>
+<tr>
+<td>Saved creature</td>
+<td>Saves automatically on further attempts</td>
+<td>The same, for the rest of the spell</td>
+<td>Our choice</td>
+<td>The mark goes when the spell ends.</td>
+</tr>
+<tr>
+<td>Targets</td>
+<td>Living creatures</td>
+<td>Not pets or summons of anyone (the party could not direct them), constructs, mindless undead, the party's side, story characters, creatures in a dialogue or cutscene</td>
+<td>Game</td>
+<td>The game has no life force check; party and story units are kept out so the game keeps working.</td>
+</tr>
+<tr>
+<td>Protection from evil</td>
+<td>Blocks it</td>
+<td>The attempt fails (the creature can still be aimed at); evil casters only</td>
+<td>Game</td>
+<td>Read through the game's dominate immunity, so the circle, communal and aura forms all count.</td>
+</tr>
+<tr>
+<td>Host numbers</td>
+<td>Her Int, Wis, Cha, level, class, BAB and base saves; its Str, Dex, Con, hit points and natural abilities</td>
+<td>The same, plus her alignment; an undead host keeps its own Charisma</td>
+<td>Our choice</td>
+<td>An undead creature's hit points come from Charisma.</td>
+</tr>
+<tr>
+<td>Host abilities</td>
+<td>She can't use its Ex, Su or Sp abilities; extra limbs give nothing</td>
+<td>Its spells, spell-like abilities, activated Ex and Su abilities and activatable abilities are off; extra non-natural limb weapons give no attacks</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Her own spells</td>
+<td>She can cast them in the host</td>
+<td>She can't in this version</td>
+<td>Our choice</td>
+<td>A host can be given a temporary copy of her spellbook without Harmony (see the spike in .superpowers/sdd/magic-jar-report.md); it is not built yet.</td>
+</tr>
+<tr>
+<td>Control</td>
+<td>She controls the host</td>
+<td>The party controls it; it is her pet meanwhile</td>
+<td>Game</td>
+<td>The game directs only companions and their pets.</td>
+</tr>
+<tr>
+<td>Out of range</td>
+<td>The spell ends or she dies</td>
+<td>She dies when the host is slain or the spell ends more than 40 feet from the jar; the host dies with her at the end</td>
+<td>Our choice</td>
+<td>The game has no range for a soul; the 40 feet is the cast's range.</td>
+</tr>
+<tr>
+<td>Dialogues, cutscenes, area change</td>
+<td>Not covered</td>
+<td>The spell ends; a dialogue is checked at every line (the game has no event for a speaker joining), a cutscene when it starts or resumes</td>
+<td>Game</td>
+<td>Units in them can't be controlled or moved safely. A cutscene that takes the host over later is not seen.</td>
+</tr>
+<tr>
+<td>Unconscious host</td>
+<td>Not covered</td>
+<td>Her soul goes back to the jar</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Her body dies in the jar</td>
+<td>She dies</td>
+<td>The spell ends</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Alchemist list</td>
+<td>Alchemist extract, personal only</td>
+<td>Not on the list</td>
+<td>Game</td>
+<td>Wrath extracts are ordinary ranged spells; the list can't enforce drinker-only.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="channel-smite">Channel Smite<a class="anchor" href="#channel-smite" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Channel%20Smite" rel="noopener">Channel Smite</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Who can take it</td>
+<td>Any channel energy</td>
+<td>Every channel the game has: cleric, warpriest (Shieldbearer too), Hex Channeler, Flesh Eater, paladin (Hospitaler and Empyreal Knight too), Life oracle, Life spirit shaman, Spirit Warden and Witch Doctor</td>
+<td>SRD</td>
+<td>Batch 20 added the paladin and the others. A paladin's use costs two uses of lay on hands, as his channel does.</td>
+</tr>
+<tr>
+<td>When it applies</td>
+<td>Swift action "before you make a melee attack roll"</td>
+<td>A charge lasting 1 round; your next melee weapon attack roll uses it</td>
+<td>Game</td>
+<td>The game's way: a buff holding a charge. In turn-based mode the round runs into the enemies' turns, so an attack of opportunity can use it.</td>
+</tr>
+<tr>
+<td>Melee touch spells</td>
+<td>"Melee attack roll"</td>
+<td>Don't use the charge; only melee weapon attacks do</td>
+<td>Game</td>
+<td>The game delivers a touch spell with a bare attack roll, not a weapon attack, so the smite never sees it.</td>
+</tr>
+<tr>
+<td>Channel resistance</td>
+<td>Applies to saves against channel energy</td>
+<td>Doesn't apply</td>
+<td>Our choice</td>
+<td>No channel descriptor on the save.</td>
+</tr>
+<tr>
+<td>Flat channel bonuses</td>
+<td>Extra damage equal to your channel damage</td>
+<td>The channel's dice only; its flat damage bonus is ignored</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Wrong kind of target</td>
+<td>Only undead (positive) or living (negative) take damage</td>
+<td>The charge is used up with no effect; no channel use is spent</td>
+<td>Our choice</td>
+<td>Tabletop gives nothing to spend on: the smite can never apply to that creature.</td>
+</tr>
+<tr>
+<td>A miss</td>
+<td>"The channel energy ability is still expended with no effect"</td>
+<td>The charge is used up and the channel use is spent</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>No uses left</td>
+<td>Can't be used</td>
+<td>The charge does nothing and nothing is spent</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>A disabled channel</td>
+<td></td>
+<td>A channel the character can't use (a Merciful Healer's harm undead channel) gives no smite</td>
+<td>Our choice</td>
+<td>The smite uses the best channel she can use.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="quick-channel">Quick Channel<a class="anchor" href="#quick-channel" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Quick%20Channel" rel="noopener">Quick Channel</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Who can take it</td>
+<td>Any channel energy</td>
+<td>The cleric's channel only, positive or negative</td>
+<td>Our choice</td>
+<td>Warpriests, paladins, oracles and Hex Channelers can't.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="improved-channel">Improved Channel<a class="anchor" href="#improved-channel" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Improved%20Channel" rel="noopener">Improved Channel</a></p>
+<p>Matches tabletop. Command Undead and Channel Smite use the channel's DC, so it raises those too (see Command Undead).</p>
+<h2 id="alignment-channel">Alignment Channel<a class="anchor" href="#alignment-channel" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Alignment%20Channel" rel="noopener">Alignment Channel</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Choice</td>
+<td>Pick an alignment subtype; heal or harm those outsiders</td>
+<td>Harm evil outsiders only</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Who</td>
+<td>Any channel energy</td>
+<td>The cleric's positive channel only</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="count">Count<a class="anchor" href="#count" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Why</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD</td>
+<td>23</td>
+</tr>
+<tr>
+<td>Game</td>
+<td>29</td>
+</tr>
+<tr>
+<td>Our choice</td>
+<td>49</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>101</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wizard focused schools • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Wizard focused schools.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/wizard-schools/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Wizard focused schools • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Wizard focused schools.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/wizard-schools/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#differences-the-game-forces">Differences the game forces</a></li><li><a href="#spending-rule">Spending rule</a></li><li><a href="#left-out">Left out</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Wizard focused schools</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../wizard-focused-schools/">Wizard focused schools</a></li></ul></aside>
+<p class="lede">A review sheet. For the batch 11 content (the focused arcane school template and the Banishment, Teleportation,
+Prophecy, Controller, Manipulator, Admixture, Phantasm and Shadow schools), it lists each place the mod differs from
+the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Wizard/Schools, the code in src/KitchenSink/Wizard/WizardSchools.cs,
+the design note docs/superpowers/specs/2026-12-13-batch11-wizard-schools-design.md, and the AoN pages
+<a href="https://aonprd.com/WizardSchools.aspx" rel="noopener">Arcane Schools</a> (Advanced Player's Guide 143 to 147; Prophecy from Disciple's
+Doctrine 10).</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Shift and Shadow Step are built on the game's dimensional steps (the Conjuration school's 8th level power). They move
+      only the wizard: Shadow Step takes no other creatures, and neither lands off target. Shadow Step's daily distance
+      (30 feet per wizard level) becomes a number of steps equal to the wizard level, each up to 30 feet, so a short step
+      costs as much as a long one.</li>
+<li>Shape Emotions, Aura of Banishment, Bedeviling Aura and Elemental Manipulation are toggles that spend one round of
+      their daily rounds each round they are on, as the game's own school auras do.</li>
+<li>Versatile Evocation is four toggles, one per energy, one on at a time. While one is on, every evocation spell of
+      another energy cast from a spellbook is changed and costs a use, until the uses run out; a spell already of the
+      chosen energy is left alone and costs nothing. The SRD has the choice made per spell. The use is spent the first
+      time the spell's damage is changed (once per spell, however many creatures it hits), so a spell that fizzles, misses
+      or deals no damage costs nothing; a lasting area or a damage over time effect of the spell stays changed in later
+      rounds, even if the toggle is turned off. A spell with several energies has all of them changed for one use.</li>
+<li>Elemental Manipulation's energy pair is chosen with a separate ability before the aura is turned on, and the change
+      is made on the damage each creature inside the aura takes, not on the effect as a whole. An effect that started
+      outside the aura is changed for the creatures inside it.</li>
+<li>In Accordance with the Prophecy is a free action that readies the next spell cast from a spellbook. The fizzle is the
+      game's spell failure roll (d100), so it shows in the log as spell failure. It cannot be declared again while a
+      declared prophecy waits, and spells from scrolls, wands and other items leave it waiting.</li>
+<li>Inspiring Prediction's bonus lasts until it is used or until the ally rests. The SRD gives no duration. Every ally
+      within 50 feet gets it: the game has no notion of who can hear, so a deafened ally gets it too.</li>
+<li>Terror's attack of opportunity comes from the wizard if she threatens the creature, otherwise from the nearest ally
+      that does. The SRD lets her pick any one creature that threatens it. If nobody threatens it, the touch has no effect
+      and costs nothing (the nightmares still come in the SRD, with no one to make the attack).</li>
+<li>Aura of Banishment's Will save DC is 10 + 1/2 wizard level + Intelligence modifier, as Wrath's other school powers.
+      The SRD does not state it.</li>
+<li>Aura of Banishment: the first failed save is remembered only while the creature stays inside the aura. A creature
+      that leaves it, or an aura switched off, starts over (no longer staggered, two failed saves needed again). The SRD
+      staggers it "as long as it remains inside" and does not say whether the count survives leaving.</li>
+<li>Unstable Bonds and Binding Darkness skip a creature their conditions cannot touch (immune to both shaken and
+        staggered, or to entanglement) and spend nothing on it. The SRD spends the use on the attempt.</li>
+</ol>
+<h2 id="differences-the-game-forces">Differences the game forces<a class="anchor" href="#differences-the-game-forces" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Power</th>
+<th>Difference</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All</td>
+<td>School powers count wizard levels only, so a wizard with levels in other classes gets the powers of her wizard level.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>All</td>
+<td>Archetypes that give up the school choice (Exploiter Wizard, Thassilonian Specialist) cannot take a focused school. Thassilonian schools have their own list.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>All</td>
+<td>Opposition schools are picked from our own list, which leaves out the associated school; the game's list only knows the base schools.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Unstable Bonds, Aura of Banishment</td>
+<td>Work on summoned creatures only. Wrath has no called creatures apart from its summons.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Aura of Banishment</td>
+<td>Affects enemy summons only, so the wizard's and her allies' summons are safe. Sent home is the game's own end of a summon.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Shift</td>
+<td>Needs a line of sight to the space, as the SRD says; the game's dimensional steps ignore it, ours do not.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Binding Darkness</td>
+<td>There are no light levels or darkvision in the game: the duration is never halved, and the concealment applies to every creature.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Irresistible Demand</td>
+<td>No concentration: the domination lasts while the wizard has rounds left and the creature keeps failing its save each round. A dead wizard ends it.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Irresistible Demand</td>
+<td>Uses the game's dominate (the creature fights on the wizard's side); it takes no other commands.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Shape Emotions</td>
+<td>Fear one step weaker: frightened becomes shaken, shaken has no effect. The game has one frightened state for frightened and panicked, so panicked also becomes shaken.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Shape Emotions</td>
+<td>The penalty mode affects enemies in the aura, the ward mode the wizard and her allies.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Bedeviling Aura</td>
+<td>Half speed is the game's difficult terrain condition. Flanked applies to melee attacks only.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Elemental Manipulation</td>
+<td>Supernatural abilities count when the creature that made them has no more Hit Dice than the wizard's caster level (her wizard spellbook's), as the SRD says; spells and spell-like abilities count by their caster level against her wizard level. Checked against AoN and d20pfsrd in the fix round.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Beguiling Touch</td>
+<td>Hostile means an enemy of the wizard; in combat is the game's combat state. The charm is the game's Charm buff (the creature becomes neutral to the party), which is what the game's charm spells give.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Shift</td>
+<td>Range: 5 feet per two wizard levels (at least 5 feet), checked by our restriction; the ability's own range is the most it can ever be (50 feet at wizard 20).</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Prophecy</td>
+<td>Has no 8th level power. The game's Foretell (its 8th level Divination power, which stands in for scrying adept) is removed with nothing in its place, and forewarned is removed with its 20th level part, as the SRD removes scrying adept and forewarned.</td>
+<td>SRD</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="spending-rule">Spending rule<a class="anchor" href="#spending-rule" title="Link to this heading">¶</a></h2>
+<p>Every power that spends a use spends it only once its effect takes hold: a missed touch or ray, a made save or an
+immune target costs nothing. The SRD spends the use on the attempt.</p>
+<h2 id="left-out">Left out<a class="anchor" href="#left-out" title="Link to this heading">¶</a></h2>
+<ul>
+<li>Force of Will (Controller): the telepathy does nothing in Wrath, and the 20th level rider is too small for its own
+    mechanism. The enchanting smile it replaces is gone, as in the SRD, so the Controller has nothing at 1st level in its
+    place. It keeps dazing touch, as the SRD says.</li>
+</ul>
+<p>Beguiling Touch (Manipulator) was left out at first and is built in the fix round: a touch that charms a living,
+non-hostile creature out of combat with no more Hit Dice than the wizard level (Will negates, school DC) for half the
+wizard level in rounds, 3 + Int times a day. It replaces dazing touch, so the Manipulator is not weaker than a plain
+enchanter.</p>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>
