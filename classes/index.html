@@ -205,11 +205,28 @@ reach, tail, tail slap.</p>
 <p>Tabletop rules: <a href="https://aonprd.com/EidolonBaseForms.aspx" rel="noopener">Eidolon base forms</a></p>
 <h3 id="evolution-pool"><img class="ico" src="../icons/EvolutionPool.png" alt="" width="64" height="64" loading="lazy"> Evolution Pool<a class="anchor" href="#evolution-pool" title="Link to this heading">¶</a></h3>
 <p>The eidolon receives a pool of evolution points, based on the summoner's class level, that can be used to give it
-different abilities and powers. At each level up, each unspent point shows as one Evolution step. Picking an
-evolution spends its cost; one that costs more than 1 point uses up the steps after it. Its tooltip shows the cost and
-the points left. An evolution stays with the eidolon once bought (until a respec). Points not spent are never lost:
-they show as extra steps at the next level. "Your Points: Done for This Level" closes the steps left at this level,
-and the Evolution steps can also be left empty.</p>
+different abilities and powers.</p>
+<p>On the level-up screen (also character creation and a respec) a summoner level adds a step, Shape Eidolon, after the
+feature steps. It lists every evolution of the summoner's pool in groups: first the ones this eidolon has for free
+(from its base form or subtype, shown as chosen and locked), then the rest by cost. Each row shows the evolution's icon,
+name, what the next rank costs, and the ranks the eidolon has. Click a row to buy or sell a one-rank evolution; a
+repeatable one has plus and minus buttons. The header shows the points spent of the points the pool gives. The side
+panel shows the eidolon, and hovering a row shows the evolution's description. An evolution you cannot take is greyed
+and its tooltip says why (the level, the base form or subtype, the alignment, a missing evolution, not enough points).
+An evolution another one needs cannot be sold until the other is: its tooltip names it.</p>
+<p>Each summoner level gives one reshape, so on every level-up you may sell evolutions bought before and spend the points
+again, from the whole pool, as the SRD allows at each level. A reshape not used is kept, but there is never more than
+one. A character made before the page existed has one waiting too, and starts from the evolutions he already has.
+Points not spent are never lost: they carry over, and finishing the level-up shows a warning ("3 evolution points
+unspent") without stopping you. Leaving the screen with Cancel changes nothing. The changes show at once on the
+character's preview and on the Result step, and are saved with the level.</p>
+<p>A level-up made without the screen (the companion's auto level-up, a max level-up, a plan) keeps the evolutions as
+they are and leaves the reshape and the new points for the next time. The eidolon's own level-up has no Shape Eidolon
+step. With a gamepad the page is not offered, and the level-up keeps its older steps, one Evolution step per unspent
+point ("Your Points: Done for This Level" closes the steps left).</p>
+<p>The older steps are hidden only in a level-up that offers the page: a summoner level (level-up, character creation or
+respec) with a mouse and keyboard. A Mythic level-up, a level-up of another class, a gamepad (also one plugged in while
+the screen is open) and a page that failed to build all show the older steps, so unspent points can still be spent there.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
 <thead>
 <tr>
@@ -430,12 +447,20 @@ sacrificed in this way prevents 1 point of damage done to the eidolon. While thi
 from 1 hit point or more to 0 or below, the summoner gives up the hit points that bring it back to 1, as long as he
 stays at 1 hit point or more himself. A toggle, on by default. The sacrificed hit points are lost, not damage: damage
 reduction, resistances and temporary hit points do not reduce them.</p>
-<h3 id="summon-monster"><img class="ico" src="../icons/SummonerSummonMonster.png" alt="" width="64" height="64" loading="lazy"> Summon Monster<a class="anchor" href="#summon-monster" title="Link to this heading">¶</a></h3>
+<h3 id="summon-monster">Summon Monster<a class="anchor" href="#summon-monster" title="Link to this heading">¶</a></h3>
 <p>The summoner can cast summon monster as a spell-like ability a number of times per day equal to 3 + his Charisma
 modifier. He can cast this spell as a standard action and the creatures remain for 1 minute per level (instead of 1
 round per level). At 3rd level, and every 2 levels thereafter, the power of this ability increases by one spell
 level, to a maximum of summon monster IX at 17th level. A summoner cannot have more than one summon monster active in
 this way at one time: a new one dismisses the last.</p>
+<p>Each summon monster level is a list of creatures to pick from, as the game's own summon monster spells offer variants:
+one creature of that level's SRD summon monster list, or 1d3 of a creature of the list one level below, or 1d4+1 of a
+creature of the list two levels below (the elementals too). Summon monster I offers the dog and the pony, II
+the wolf, giant frog, giant spider, giant centipede and the small elementals, up to IX with the astral deva, ghaele
+azata, glabrezu and nalfeshnee. A creature the SRD marks with an asterisk (an animal, vermin or dinosaur) has the
+celestial template for a good or neutral summoner and the fiendish template for an evil one. Only creatures the game
+has a unit for are offered; <a href="../tabletop/summoner/">The Summoner</a> lists the ones left
+out. The ability shows the game's own icon for its summon monster level.</p>
 <h3 id="grand-eidolon"><img class="ico" src="../icons/GrandEidolon.png" alt="" width="64" height="64" loading="lazy"> Grand Eidolon<a class="anchor" href="#grand-eidolon" title="Link to this heading">¶</a></h3>
 <p>At 20th level, the summoner's eidolon becomes an absolute monstrosity. The summoner gains 4 additional evolution
 points to spend as he likes.</p>

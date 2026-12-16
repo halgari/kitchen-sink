@@ -33,7 +33,7 @@
   </div>
 </header>
 <div class="layout has-toc">
-<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#summoner">Summoner</a></li><li><a href="#eidolon">Eidolon</a></li><li><a href="#base-forms">Base forms</a></li><li><a href="#evolutions">Evolutions</a></li></ol></details></nav>
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#summoner">Summoner</a></li><li><a href="#eidolon">Eidolon</a></li><li><a href="#base-forms">Base forms</a></li><li><a href="#evolutions">Evolutions</a></li><li><a href="#summon-monster-creatures">Summon monster creatures</a></li><li><a href="#the-games-own-summon-monster-spells">The game&#x27;s own summon monster spells</a></li></ol></details></nav>
 <main id="main">
 <article class="prose">
 <header class="pagehead">
@@ -54,10 +54,14 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
 <h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
 <p>Most consequential first.</p>
 <ol>
-<li>Evolutions are kept, not rebought. On tabletop the summoner can change every evolution each time he gains a level,
-      and must spend the whole pool. Here an evolution, once bought, stays until a respec, and points not spent carry
-      over to the next level. The "Your Points: Done for This Level" pick only closes the steps left at this level; the
-      steps can also be left empty.</li>
+<li>Evolutions are kept unless the player reshapes, and points may be left unspent. The SRD lets the summoner change
+      every evolution each time he gains a level, and here too each summoner level gives one reshape: on the Shape Eidolon
+      step of the level-up screen the player sells and buys evolutions from the whole pool, within the points he has (the
+      rules model in <code>EvolutionModel</code>). It differs from the SRD in three ways. Nothing forces a reshape, and one not used is
+      kept (never more than one). Points need not all be spent: they carry over, and the screen warns when some are left.
+      An evolution another one needs cannot be sold until that one is (the page does not sell both at once). With a
+      gamepad, and in a level-up made without the screen (auto level-up, plans), there is no page: the evolutions stay as
+      they are, and the gamepad's level-up keeps the older per-point steps.</li>
 <li>The eidolon is a permanent party follower in the animal companion slot. It is not called by ritual, is not sent
       home when it drops or when the summoner falls unconscious, and heals like any other party member.</li>
 <li>Summon Monster does not need the eidolon to be away, because the eidolon is always out.</li>
@@ -152,9 +156,16 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
 <tr>
 <td>Summon Monster</td>
 <td>Spell-like, 3 + Cha a day, standard action, 1 minute per level, one level higher every 2 levels, only one summon at a time, only while the eidolon is not summoned</td>
-<td>Copies of the game's summon monster I to IX as spell-like abilities on one pool of 3 + Cha uses: standard action, 1 minute per level, caster level = summoner level; each use dismisses the creatures of the last one</td>
+<td>Summon monster I to IX as spell-like abilities on one pool of 3 + Cha uses: standard action, 1 minute per level, caster level = summoner level; each use dismisses the creatures of the last one. Each level is a list of variants: one creature of that level's SRD summon monster list, 1d3 of a creature of the list one level below, 1d4+1 of a creature of the list two levels below (3 + Cha uses are shared by all)</td>
 <td>SRD</td>
-<td>The eidolon condition is dropped (item 3). Gate at 19th is not built; summon monster IX stays the top. The last group is dismissed when the new cast starts, so a cast whose creatures find no room still ends the old group (and spends the use, as the game's own summon spells do).</td>
+<td>The eidolon condition is dropped (item 3). Gate at 19th is not built; summon monster IX stays the top. The last group is dismissed when the new cast starts, so a cast whose creatures find no room still ends the old group (and spends the use, as the game's own summon spells do). Only the creatures the game has a unit for are offered (see "Summon monster creatures" below). The game's own summon monster spells stay as they are for the wizard, cleric and every other class, with the same creature choices added to II to IX as extra variants (see "The game's own summon monster spells" below).</td>
+</tr>
+<tr>
+<td>Summon monster templates</td>
+<td>Celestial if the summoner is good, entropic if chaotic, fiendish if evil, resolute if lawful; a neutral caster chooses</td>
+<td>Celestial for a good or neutral summoner, fiendish for an evil one; no entropic or resolute template</td>
+<td>Our choice</td>
+<td>The game's summon monster spells have only the celestial and fiendish templates and choose fiendish for an evil caster, celestial for any other; a neutral caster has no prompt to choose with, so it gets the celestial template, as with the game's spells.</td>
 </tr>
 <tr>
 <td>Life Link</td>
@@ -308,7 +319,7 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
 <tr>
 <td>Biped</td>
 <td>Medium, 30 ft, +2 natural armor, good Fort and Will, Str 16, Dex 12, Con 13, Int 7, Wis 10, Cha 11; claws, limbs (arms), limbs (legs)</td>
-<td>Same; two claws in the hands; a babau's model and portrait</td>
+<td>Same; two claws in the hands; the model of a babau with free hands (the game's other babau model carries a spear) and a babau's portrait</td>
 <td>SRD</td>
 <td></td>
 </tr>
@@ -324,7 +335,7 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
 <td>Medium, 20 ft, climb 20 ft, +2 natural armor, good Ref and Will, Str 12, Dex 16, Con 13, Int 7, Wis 10, Cha 11; bite, climb, reach (bite), tail, tail slap</td>
 <td>Same scores, a primary bite and a secondary tail slap; a salamander's model and portrait</td>
 <td>Game</td>
-<td>Reach is 5 feet more for all its attacks (Wrath's reach belongs to the unit, not one weapon). No climb speed. Its tail carries the tail slap, so a sting needs the tail evolution. A serpentine eidolon made in an earlier version keeps a primary tail slap (the unit's limbs are made with it).</td>
+<td>Reach is 5 feet more for all its attacks (Wrath's reach belongs to the unit, not one weapon). No climb speed. Its tail carries the tail slap, so a sting needs the tail evolution. Its model is the salamander without the spear that the game's salamander fighters hold (the model of Salamander_Slave), and an earlier serpentine eidolon gets it too. A serpentine eidolon made in an earlier version keeps a primary tail slap (the unit's limbs are made with it).</td>
 </tr>
 <tr>
 <td>Aquatic, avian</td>
@@ -358,9 +369,9 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
 <tr>
 <td>Evolution pool</td>
 <td>3 at 1st to 26 at 20th (table)</td>
-<td>Same; at level up, one Evolution step per unspent point; points not spent carry over, and a pick closes the steps left</td>
+<td>Same; spent on the Shape Eidolon step of the level-up screen (a gamepad keeps one Evolution step per unspent point); points not spent carry over</td>
 <td>SRD</td>
-<td>Item 1. An evolution that costs more than 1 point uses up the steps after it.</td>
+<td>Item 1.</td>
 </tr>
 <tr>
 <td>Max attacks</td>
@@ -658,6 +669,117 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
 </tr>
 </tbody>
 </table></div>
+<h2 id="summon-monster-creatures">Summon monster creatures<a class="anchor" href="#summon-monster-creatures" title="Link to this heading">¶</a></h2>
+<p>The summoner's summon monster abilities offer the creatures of the SRD summon monster lists (the core table, checked
+against the d20pfsrd.com page for summon monster; Archives of Nethys was not reachable) for which the game has a unit.
+One creature of list N is a variant of summon monster N; 1d3 creatures of the same kind from list N-1 are a variant of
+summon monster N, and 1d4+1 of the same kind from list N-2. This holds for every creature, the elementals of each size
+included. A creature the SRD marks with an asterisk (animals, vermin and dinosaurs) has the celestial template if the
+summoner is good or neutral and the fiendish template if the summoner is evil. Any summoner may call any creature of
+the lists, whatever its alignment: the SRD lists alignment subtypes next to some creatures (Evil, Lawful, Good) and this
+does not limit the caster.</p>
+<p>Summon monster I (KS_SummonMonsterISla) and the other levels (KS_SummonMonsterIIBase to KS_SummonMonsterIXBase) are
+variant holders: the ability on the action bar opens the list and each creature is a variant of it. Before this
+change KS_SummonMonsterISla cast a Dog directly; a slot that points at it now opens the list.</p>
+<p>The game's own summon monster spells give the creature the fiendish buff when the caster is evil and the celestial buff
+otherwise (a conditional on the caster's alignment in the spawn action); they have no choice for a neutral caster, and
+no entropic or resolute template. The mod does the same.</p>
+<p>The creatures use the game's summoned units where the game has them (Dog, Pony, Wolf, Giant frog, Giant spider,
+Leopard, Monitor lizard, Dire boar, Dire wolf, Grizzly bear, Hell hound, Babau, Bralani azata, Lillend azata, Vrock,
+Mastodon, Astral deva, Ghaele azata and the summoned elementals of the game). For the others the mod makes a summoned
+copy of the game's monster (the Summoned faction, no loot and no experience, as the game makes its summoned units):
+Giant centipede, Boar, Dretch, Salamander, Shadow demon, Succubus, Dire bear, Triceratops, Glabrezu and Nalfeshnee. The
+creatures keep the game's own statistics, abilities and challenge rating, which differ from the tabletop ones in
+places.</p>
+<p>Menu sizes: summon monster I has 2 variants, II 10, III 14, IV 20, V 19, VI 24, VII 22, VIII 19, IX 14. The long menus
+are the SRD rule applied to the elementals too (four elements at every size).</p>
+<p>The SRD lists name these creatures that the game has no unit for (or only an unused test unit that no spell
+calls, which is not safe to call), so they are left out:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>List</th>
+<th>Left out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td>Dire rat, Dolphin, Eagle, Fire beetle, Poisonous frog, Viper</td>
+</tr>
+<tr>
+<td>II</td>
+<td>Giant ant (worker), Goblin dog, Horse, Hyena, Lemure, Octopus, Squid</td>
+</tr>
+<tr>
+<td>III</td>
+<td>Giant ant (soldier), Ape, Aurochs, Cheetah, Constrictor, Crocodile, Dire bat, Electric eel, Lantern archon, Shark, Wolverine</td>
+</tr>
+<tr>
+<td>IV</td>
+<td>Giant ant (drone), Bison, Deinonychus, Dire ape, Giant scorpion, Giant wasp, Hound archon, Lion, Mephit (any), Pteranodon, Rhinoceros</td>
+</tr>
+<tr>
+<td>V</td>
+<td>Ankylosaurus, Bearded devil, Dire lion, Giant moray eel, Kyton, Orca, Woolly rhinoceros, Xill</td>
+</tr>
+<tr>
+<td>VI</td>
+<td>Dire tiger, Elasmosaurus, Elephant, Erinyes, Giant octopus, Invisible stalker, Shadow mastiff</td>
+</tr>
+<tr>
+<td>VII</td>
+<td>Bebelith, Bone devil, Brachiosaurus, Dire crocodile, Dire shark, Giant squid, Roc, Tyrannosaurus</td>
+</tr>
+<tr>
+<td>VIII</td>
+<td>Barbed devil, Hezrou</td>
+</tr>
+<tr>
+<td>IX</td>
+<td>Ice devil, Trumpet archon</td>
+</tr>
+</tbody>
+</table></div>
+<p>Summon monster VIII offers the Elder elementals and the groups from the VI and VII lists, because the game has no unit
+for a barbed devil or a hezrou. The SRD lists give an elemental of each size in every element (Small at II, Medium at
+IV, Large at V, Huge at VI, Greater at VII, Elder at VIII); the game has all four elements at every size and all are
+offered, singly and in groups. A group of Elder elementals would be a summon monster IX or X ability: only the 1d3 group is
+offered (at IX). The names of groups of creatures with no plural of their own read "Babau (1d3)".</p>
+<p>Characters from the first release hold the old Dog-only summon monster I and the game's single, 1d3 and 1d4+1 variants
+(Wolf, Redcap, Bogeyman and so on) as facts, each with an action bar slot. The old variants stay in the game files and are
+hidden, and the summoner features no longer add them: on the next load the feature drops them (the game's AddFacts takes
+off what it no longer lists), the holders stay with their slots and their uses, and the slots of the old abilities are left
+empty on the bar. A slot that held the old summon monster I now opens the list of creatures. Checked in the game with a
+save made by the 0.1.0-beta.1 package.</p>
+<h2 id="the-games-own-summon-monster-spells">The game's own summon monster spells<a class="anchor" href="#the-games-own-summon-monster-spells" title="Link to this heading">¶</a></h2>
+<p>The summon monster II to IX spells that wizards, sorcerers, clerics, bards, witches, warpriests and others cast from
+spell slots offer the same creature choices as the summoner's abilities, added after the game's own variants. The
+creature table is shared (tools/summoner/gen_summon_monster.py writes both), so the two cannot drift: a creature of list
+N is a choice of summon monster N, 1d3 of a creature of list N-1 a choice of summon monster N, and 1d4+1 of a creature
+of list N-2 a choice of summon monster N. Summon monster I is one spell with no variant list (the game's Dog) and is not
+changed: the SRD list gives it only the dog and the pony, which is not worth a second spell.</p>
+<p>Each added choice is a copy of the game's variant of the same spell and count kind (single, 1d3, 1d4+1), so the casting
+and everything the game's spell does with it are the game's: the spell's own slot, the conjuration school, the summoning
+descriptor (so Augment Summoning applies), rounds per level of the caster level, the summon pool (the game's, so a new
+cast does not dismiss the last group, as with the game's choices), the metamagic the game's variant takes, and the
+Superior Summoning bonus on groups. Only the creature, the count and the template are ours. The template is the game's
+rule: the fiendish buff for an evil caster and the celestial buff for any other, for the creatures the SRD marks with an
+asterisk; the game's buff tier is I for creatures of lists up to III and II above. The summoner's abilities differ in the
+summon pool, the duration (minutes) and the uses (3 + Cha a day), as the table above says.</p>
+<p>The game's variants are kept as they are and are listed first. What the game offers to every caster is not listed again:
+Dog (1d3 at II, 1d4+1 at III), Wolf (single at II, 1d3 at III, 1d4+1 at IV), Monitor lizard (single at III, 1d3 at IV,
+1d4+1 at V) and Dire wolf (single at IV, 1d3 at V, 1d4+1 at VI), 11 choices in all. Some of the game's variants give an
+evil caster one creature and any other caster another (a Redcap or a Bralani azata at V, a Soul eater or an Axiomite at
+VI, and so on up to a Thanadaemon or a Ghaele azata at IX). Those are left as they are. Of their creatures the SRD lists
+have the Bralani azata (single at V, 1d3 at VI, 1d4+1 at VII) and the Ghaele azata (single at IX), which the game already
+gives to every caster who is not evil, so they are not added (4 more choices left out, 15 in all); an evil caster is left
+with the game's own choice there (a Redcap, a Thanadaemon). The game's Redcap, Axiomite and Soul eater are not on the SRD lists.</p>
+<p>Menu sizes (the game's choices plus ours): summon monster II has 10 (2 and 8), III 14 (3 and 11), IV 20 (3 and 17), V 19
+(3 and 16), VI 25 (3 and 22), VII 24 (3 and 21), VIII 22 (3 and 19) and IX 16 (3 and 13). Scrolls and wands each cast one
+of the game's own variants and are unchanged. A game creature that picks a variant of summon monster IX at random (the
+Salamander's spell casting) still picks only among the game's three: its list of choices is filled with them, so ours are
+never rolled for an enemy.</p>
 
 </article>
 
