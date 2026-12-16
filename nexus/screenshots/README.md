@@ -1,0 +1,16 @@
+# Screenshots
+
+Kitchen Sink 0.1.0-beta.3, for the Nexus Mods page.
+
+- 01-mod-settings.png: Enabled in the Game. Kitchen Sink shows up in the game's own mod manager, ready to play.
+- 02-juju-zombie.png: Juju Zombie in Battle. A fallen marilith rises as a juju zombie and fights beside the party.
+- 03-undead-fight.png: Raised Undead Fight. Raise Thrall skeletons and zombies take on a frost giant.
+- 04-magic-jar.png: Magic Jar Possession. The caster's soul takes over a frost giant while her body waits.
+- 05-desecrate.png: Desecrated Ground. Desecrate darkens the ground around a freshly raised zombie.
+- 06-class-screen.png: Gravewalker Witch. A new witch archetype on the level-up screen, built around undead.
+- 07-shape-eidolon.png: Shape Your Eidolon. The new level-up page lets you pick evolutions in one place.
+- 08-greyed-evolution.png: Clear Requirements. A greyed evolution tells you exactly why you cannot take it yet.
+- 09-angel-eidolon.png: Angel Eidolon. An Unchained summoner and her angel fight side by side.
+- 10-elemental-eidolon.png: Elemental Eidolon. A fire elemental eidolon burns through a frost giant.
+- 11-summon-monster-menu.png: Summon Monster Choices. Every Summon Monster spell offers the tabletop creature list.
+- 12-summoned-fight.png: Summoned Allies. A celestial dire wolf joins the fight against a frost giant.
