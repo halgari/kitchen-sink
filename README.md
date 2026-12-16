@@ -11,10 +11,10 @@ Owlcat brought a huge amount of Pathfinder into the game, but some options never
 
 ## Status
 
-The first release, 0.1.0, is in beta. It contains:
+The first release, 0.1.0, is in beta. The latest beta is [0.1.0-beta.2](https://github.com/halgari/kitchen-sink/releases/tag/v0.1.0-beta.2). It contains:
 
 - Necromancy: Raise Thrall, Create Juju Zombie, Control Undead, Command Undead, Undead Master and Desecrate, the Undead Lord cleric archetype, the Gravewalker witch archetype and the Magic Jar spell, with the channel energy feats they use.
-- The Summoner and the Unchained Summoner, with their eidolons and evolutions.
+- The Summoner and the Unchained Summoner, with their eidolons and evolutions, a Shape Eidolon page in the level up screen, and the tabletop creature lists for Summon Monster, including the game's own Summon Monster II to IX spells.
 
 The documentation site describes only what is in this release. The full mod has much more (feats, class options, archetypes, the Mesmerist class), and parts of it will come in later releases. Later releases keep the same mod ID, so saves carry over.
 
