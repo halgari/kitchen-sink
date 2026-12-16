@@ -41,20 +41,16 @@
 <h1>The Summoner</h1>
 </header>
 <aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../classes/">Classes</a></li></ul></aside>
-<p class="lede">A review sheet. For the Summoner class of batch 2 (the class, its spells, the eidolon and its three base forms, the
-evolution point buy with the evolutions built so far, Life Link, Summon Monster and Grand Eidolon) and the evolutions
-of batches 8 and 12, it lists each
-place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p class="lede">A review sheet. For the Summoner class (the class, its spells, the eidolon and its three base forms, the
+evolution point buy with the evolutions built so far, Life Link, Summon Monster and Grand Eidolon) and its evolutions,
+it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
 <p>The Why column says where each difference comes from:</p>
 <ul>
 <li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
 <li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
 <li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
 </ul>
-<p>Sources: the content JSON in src/KitchenSink/Content/Summoner, the code in src/KitchenSink/Summoner (working tree,
-2026-12-13), the design notes docs/superpowers/specs/2026-12-12-batch02-summoner-design.md and
-docs/superpowers/specs/2026-12-13-batch08-evolutions-design.md and
-docs/superpowers/specs/2026-12-13-batch12-evolutions-design.md, and the AoN pages linked in each section.</p>
+<p>Sources: the AoN pages linked in each section.</p>
 <h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
 <p>Most consequential first.</p>
 <ol>
@@ -78,9 +74,9 @@ docs/superpowers/specs/2026-12-13-batch12-evolutions-design.md, and the AoN page
       the game does for a druid who takes a ranger level.</li>
 <li>Grand Eidolon is the only capstone (it is an alternate capstone on tabletop; twin eidolon is not built).</li>
 <li>Not built yet, each its own SRD row: Shield Ally, Greater Shield Ally, Maker's Call, Life Bond, Transposition, the
-      aspects, Merge Forms, Bond Senses, the avian and aquatic base forms, and the evolutions not in batch 2, 8 or 12.
+      aspects, Merge Forms, Bond Senses, the avian and aquatic base forms, and some evolutions.
       The evolutions follow the summoner of the Advanced Player's Guide (with Ultimate Magic's additions), not the
-      Unchained list. The Unchained Summoner is a class of its own (batch 18, its own sheet:
+      Unchained list. The Unchained Summoner is a class of its own (its own sheet:
       summoner-unchained-tabletop-differences.md).</li>
 <li>Repeatable evolutions have a cap of ours: two of hooves, pincers, slam, tail, sting and tail slap, three tentacles,
       one Improved Damage per attack form, one Resistance per energy, one Basic Magic per spell, one Immunity per energy,
@@ -135,7 +131,7 @@ docs/superpowers/specs/2026-12-13-batch12-evolutions-design.md, and the AoN page
 <tr>
 <td>Spells per day and known</td>
 <td>Tables, Charisma, spontaneous, 1st to 6th level</td>
-<td>Same numbers (the bard's tables are the summoner's); a test checks every cell</td>
+<td>Same numbers (the bard's tables are the summoner's)</td>
 <td>SRD</td>
 <td>Spells known can be swapped as the game allows for the bard.</td>
 </tr>
@@ -215,7 +211,7 @@ docs/superpowers/specs/2026-12-13-batch12-evolutions-design.md, and the AoN page
 <td>A creature of its own, called and dismissed</td>
 <td>The animal companion slot, as the game's companions; it cannot be had with an animal companion</td>
 <td>Our choice</td>
-<td>User ruling. See item 5.</td>
+<td>Design decision. See item 5.</td>
 </tr>
 <tr>
 <td>Hit Dice</td>
@@ -285,7 +281,7 @@ docs/superpowers/specs/2026-12-13-batch12-evolutions-design.md, and the AoN page
 <td>The summoner's ally</td>
 <td>The player's faction from the moment it is made, as the game's party members; enemies target it, allies do not, and the game's difficulty scaling for enemies is never put on it</td>
 <td>Game</td>
-<td>The units copied the wolf companion's Neutrals faction, so before batch 8 an eidolon was briefly a masterless neutral while it was made and the game gave it the difficulty setting's enemy scaling (a hit point penalty on the lower difficulties). An eidolon from an older save loses that scaling and is moved to its summoner's faction when the save loads. The tests check the sides (enemy of the enemies, ally of the party, an enemies-only ability refused on it) and the pet and party lists; the in-game scene shows it in the player's faction and on the party bar. Which unit an enemy's combat AI picks is the game's own choice among its enemies and is not tested.</td>
+<td>The units copied the wolf companion's Neutrals faction, so in an earlier version an eidolon was briefly a masterless neutral while it was made and the game gave it the difficulty setting's enemy scaling (a hit point penalty on the lower difficulties). An eidolon from an older save loses that scaling and is moved to its summoner's faction when the save loads. Which unit an enemy's combat AI picks is the game's own choice among its enemies and is not tested.</td>
 </tr>
 <tr>
 <td>Treated as summoned, banished when the summoner falls, no natural healing</td>
@@ -328,7 +324,7 @@ docs/superpowers/specs/2026-12-13-batch12-evolutions-design.md, and the AoN page
 <td>Medium, 20 ft, climb 20 ft, +2 natural armor, good Ref and Will, Str 12, Dex 16, Con 13, Int 7, Wis 10, Cha 11; bite, climb, reach (bite), tail, tail slap</td>
 <td>Same scores, a primary bite and a secondary tail slap; a salamander's model and portrait</td>
 <td>Game</td>
-<td>Reach is 5 feet more for all its attacks (Wrath's reach belongs to the unit, not one weapon). No climb speed. Its tail carries the tail slap, so a sting needs the tail evolution. A serpentine eidolon made before batch 8 keeps a primary tail slap (the unit's limbs are made with it).</td>
+<td>Reach is 5 feet more for all its attacks (Wrath's reach belongs to the unit, not one weapon). No climb speed. Its tail carries the tail slap, so a sting needs the tail evolution. A serpentine eidolon made in an earlier version keeps a primary tail slap (the unit's limbs are made with it).</td>
 </tr>
 <tr>
 <td>Aquatic, avian</td>
@@ -392,7 +388,7 @@ docs/superpowers/specs/2026-12-13-batch12-evolutions-design.md, and the AoN page
 <td>Two primary claws 1d4; needs arms or legs without claws; on legs only once</td>
 <td>Two 1d4 claws, twice at most; they fit on arms or once on a pair of legs (shared with the other limb attacks, see below)</td>
 <td>SRD</td>
-<td>Before batch 8 the second pair of claws gave claws the game marked unused (its cap of two added claws); every claw now attacks, an eidolon from an older save too.</td>
+<td>Earlier the second pair of claws gave claws the game marked unused (its cap of two added claws); every claw now attacks, an eidolon from an older save too.</td>
 </tr>
 <tr>
 <td>Improved natural armor (1)</td>

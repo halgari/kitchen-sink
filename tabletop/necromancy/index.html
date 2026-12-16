@@ -49,9 +49,7 @@ Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
 <li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
 <li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
 </ul>
-<p>Sources: the code and content JSON in src/KitchenSink (working tree, 2026-12-12), the user's rulings in the plan and
-ledger, and the AoN pages linked in each section. Control Undead and Deliver Touch Spells are described as the
-rulings set them.</p>
+<p>Sources: the AoN pages linked in each section.</p>
 <h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
 <p>Most consequential first.</p>
 <ol>
@@ -63,14 +61,14 @@ rulings set them.</p>
 <li>Possess Undead is a reduced magic jar. The minion takes her Int, Wis, Cha and Will save only where hers are higher.
       It doesn't take her BAB, Fort or Ref, and it can't cast her spells. Her body can't act but isn't helpless. The
       possession has no duration, needs a minion that can act, and she is dazed when it ends.</li>
-<li>Command Undead (feat) is refused when the undead in range together exceed your free limit (user ruling). It only
-      takes undead you can attack (controller ruling).</li>
+<li>Command Undead (feat) is refused when the undead in range together exceed your free limit (a design decision). It only
+      takes undead you can attack (a design decision).</li>
 <li>Undead Master is widened. It needs any 3rd level spells (tabletop: animate dead or command undead). It also adds 4
       to the juju zombie limit and to the corpse companion.</li>
 <li>Control Undead gives no direct control. Controlled undead fight for you under the AI. The game's faction-change
       buff could allow direct control.</li>
-<li>Quick Channel is narrower: it only works for the cleric's channel. Channel Smite works for every channel (batch 20
-      added the paladin's, the oracle's, the shaman's, the Spirit Warden's and the Witch Doctor's). Smite ignores channel
+<li>Quick Channel is narrower: it only works for the cleric's channel. Channel Smite works for every channel (the
+      paladin's, the oracle's, the shaman's, the Spirit Warden's and the Witch Doctor's included). Smite ignores channel
       resistance and the channel's flat damage bonus. As in tabletop, the next melee attack roll spends the channel use, hit
       or miss; against a creature the energy can't harm, nothing is spent.</li>
 <li>Gravewalker details. Bonethrall has a 1 day cooldown per target and a 40 foot range cap. Only allied undead get the
@@ -273,7 +271,7 @@ rulings set them.</p>
 <td>Created undead aren't under your control; you can command one as it forms</td>
 <td>It obeys at once and fills the raised pool</td>
 <td>Our choice</td>
-<td>Design call "for simplicity". The biggest power gain in the batch.</td>
+<td>Design call "for simplicity". The biggest power gain of the two.</td>
 </tr>
 <tr>
 <td>The spell</td>
@@ -301,7 +299,7 @@ rulings set them.</p>
 <td>"Retains the skills and abilities it possessed in life"; spells not mentioned</td>
 <td>Keeps its spellbooks, class features and feats</td>
 <td>SRD</td>
-<td>Unclear text; the user's table ruling.</td>
+<td>Unclear text; we followed one reading.</td>
 </tr>
 <tr>
 <td>+8 Climb</td>
@@ -475,14 +473,14 @@ rulings set them.</p>
 <td>Not stated; total Hit Dice can't exceed your cleric level</td>
 <td>Every eligible undead within 30 ft is taken; refused if their total exceeds your free limit</td>
 <td>Our choice</td>
-<td>User ruling 2026-12-12. The SRD doesn't say what happens.</td>
+<td>Design decision. The SRD doesn't say what happens.</td>
 </tr>
 <tr>
 <td>Which undead</td>
 <td>All undead within 30 feet</td>
 <td>Only undead you can attack (the game's CanAttack)</td>
 <td>Our choice</td>
-<td>Controller ruling: otherwise neutral bystanders get killed and replaced, or block the use.</td>
+<td>Design decision: otherwise neutral bystanders get killed and replaced, or block the use.</td>
 </tr>
 <tr>
 <td>How long</td>
@@ -525,14 +523,14 @@ rulings set them.</p>
 <td>Up to 2 HD per caster level of undead, picked by you</td>
 <td>Every eligible undead in a 30 ft burst at the point you aim, up to 2 HD per caster level in total</td>
 <td>Game</td>
-<td>Wrath can't pick several targets. Its own Haste, Slow and Hold Person Mass became plain 30 ft areas. User ruling.</td>
+<td>Wrath can't pick several targets. Its own Haste, Slow and Hold Person Mass became plain 30 ft areas. Design decision.</td>
 </tr>
 <tr>
 <td>Which ones first</td>
 <td>You choose</td>
 <td>Two variants of one spell: Weakest First (stops at the first that doesn't fit) and Strongest First (skips what doesn't fit)</td>
 <td>Game</td>
-<td>User ruling. Picking targets one by one, Call Lightning style, was rejected as exploitable.</td>
+<td>Design decision. Picking targets one by one, Call Lightning style, was rejected as exploitable.</td>
 </tr>
 <tr>
 <td>Spread</td>
@@ -795,7 +793,7 @@ rulings set them.</p>
 <td>No pin needed</td>
 <td>Standard action as usual</td>
 <td>SRD</td>
-<td>User ruling.</td>
+<td>Design decision.</td>
 </tr>
 <tr>
 <td>A charge she already holds</td>
@@ -1093,7 +1091,7 @@ rulings set them.</p>
 <td>Any channel energy</td>
 <td>Every channel the game has: cleric, warpriest (Shieldbearer too), Hex Channeler, Flesh Eater, paladin (Hospitaler and Empyreal Knight too), Life oracle, Life spirit shaman, Spirit Warden and Witch Doctor</td>
 <td>SRD</td>
-<td>Batch 20 added the paladin and the others. A paladin's use costs two uses of lay on hands, as his channel does.</td>
+<td>The paladin and the others are included. A paladin's use costs two uses of lay on hands, as his channel does.</td>
 </tr>
 <tr>
 <td>When it applies</td>
@@ -1147,7 +1145,7 @@ rulings set them.</p>
 <tr>
 <td>A disabled channel</td>
 <td></td>
-<td>A channel the character can't use (a Merciful Healer's harm undead channel) gives no smite</td>
+<td>A channel the character can't use (such as a harm undead channel an archetype removes) gives no smite</td>
 <td>Our choice</td>
 <td>The smite uses the best channel she can use.</td>
 </tr>

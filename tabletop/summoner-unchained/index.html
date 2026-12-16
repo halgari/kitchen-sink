@@ -41,7 +41,7 @@
 <h1>The Unchained Summoner</h1>
 </header>
 <aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../classes/">Classes</a></li></ul></aside>
-<p class="lede">A review sheet. For the Unchained Summoner of batches 18 and 24 (the class, its spells, the eidolon subtypes angel,
+<p class="lede">A review sheet. For the Unchained Summoner (the class, its spells, the eidolon subtypes angel,
 azata, demon, devil and elemental, the Unchained evolution pool, Blood Frenzy, and the 20th level abilities), it lists
 each place the mod
 differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way. Everything the Unchained
@@ -54,10 +54,7 @@ Link, Summon Monster, the evolution effects) differs from tabletop as the APG su
 <li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
 <li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
 </ul>
-<p>Sources: the content JSON in src/KitchenSink/Content/Summoner/Unchained, the code in src/KitchenSink/Summoner
-(Unchained.cs, Unchained2Twentieth.cs, EvolutionPointBuy.cs, Evolutions.cs; working tree, 2026-12-14), the design notes
-docs/superpowers/specs/2026-12-13-batch18-unchained-summoner-design.md and
-docs/superpowers/specs/2026-12-14-batch24-unchained-summoner-design.md, and the AoN pages linked in each section.</p>
+<p>Sources: the AoN pages linked in each section.</p>
 <h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
 <p>Most consequential first.</p>
 <ol>
@@ -222,11 +219,32 @@ docs/superpowers/specs/2026-12-14-batch24-unchained-summoner-design.md, and the 
 <td></td>
 </tr>
 <tr>
+<td>Angel's model</td>
+<td>An outsider of the higher planes.</td>
+<td>The biped angel eidolon has the astral deva's model, portrait and barks, with a female voice. Its biped form is its own feature (KS_UCAngelBiped), otherwise the plain biped.</td>
+<td>Our choice</td>
+<td>The model has wings from 1st level, before the flight evolution at 8th. The game has no wingless celestial of Medium size.</td>
+</tr>
+<tr>
+<td>Devil's model</td>
+<td>An outsider of the lawful evil planes.</td>
+<td>The biped devil eidolon has the erinyes' model, portrait and barks, with a female voice. Its biped form is its own feature (KS_UCDevilBiped).</td>
+<td>Our choice</td>
+<td>The model has wings from 1st level. The game has no barbed, bone or horned devil model.</td>
+</tr>
+<tr>
+<td>Characters made before the new models</td>
+<td>Not applicable.</td>
+<td>A character who took the plain biped as an angel or devil, or the plain elemental biped as an elemental, keeps that form and the old model (the babau's). It levels and gets Trample as before.</td>
+<td>Our choice</td>
+<td>There is no change of model for an existing character.</td>
+</tr>
+<tr>
 <td>Elemental's models</td>
 <td>A creature of the chosen element.</td>
-<td>The existing base form models (biped, quadruped, serpentine), with the element shown by its name and icon only.</td>
+<td>The biped has the model of the medium air, earth, fire or water elemental, by element (the element is chosen before the base form). The quadruped and serpentine keep the hell hound and salamander models for every element.</td>
 <td>Our choice</td>
-<td>No elemental models are made.</td>
+<td>The game has no quadruped or serpentine elemental models.</td>
 </tr>
 <tr>
 <td>Elemental's 8th level</td>
