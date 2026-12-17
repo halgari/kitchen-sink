@@ -33,7 +33,7 @@
   </div>
 </header>
 <div class="layout has-toc">
-<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#summoner">Summoner</a></li><li><a href="#eidolon">Eidolon</a></li><li><a href="#base-forms">Base forms</a></li><li><a href="#evolutions">Evolutions</a></li><li><a href="#summon-monster-creatures">Summon monster creatures</a></li><li><a href="#the-games-own-summon-monster-spells">The game&#x27;s own summon monster spells</a></li></ol></details></nav>
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#summoner">Summoner</a></li><li><a href="#eidolon">Eidolon</a></li><li><a href="#base-forms">Base forms</a></li><li><a href="#evolutions">Evolutions</a></li><li><a href="#summon-monster-creatures">Summon monster creatures</a></li><li><a href="#the-games-own-summon-monster-spells">The game&#x27;s own summon monster spells</a></li><li><a href="#synthesist">Synthesist</a></li><li><a href="#archetypes">Archetypes</a></li></ol></details></nav>
 <main id="main">
 <article class="prose">
 <header class="pagehead">
@@ -64,7 +64,8 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
       they are, and the gamepad's level-up keeps the older per-point steps.</li>
 <li>The eidolon is a permanent party follower in the animal companion slot. It is not called by ritual, is not sent
       home when it drops or when the summoner falls unconscious, and heals like any other party member.</li>
-<li>Summon Monster does not need the eidolon to be away, because the eidolon is always out.</li>
+<li>Summon Monster does not need the eidolon to be away, because the eidolon is always out. (A synthesist cannot use it
+      while fused; see Synthesist.)</li>
 <li>Life Link is a toggle, on by default, that pays automatically. When a hit takes the eidolon from 1 hit point or
       more to 0 or below, the summoner gives up the hit points that bring it back to 1, as long as he stays at 1 himself;
       what he cannot give still drops the eidolon. Tabletop lets him choose how much to give each time, and the minimum
@@ -780,6 +781,226 @@ with the game's own choice there (a Redcap, a Thanadaemon). The game's Redcap, A
 of the game's own variants and are unchanged. A game creature that picks a variant of summon monster IX at random (the
 Salamander's spell casting) still picks only among the game's three: its list of choices is filled with them, so ours are
 never rolled for an enemy.</p>
+<h2 id="synthesist">Synthesist<a class="anchor" href="#synthesist" title="Link to this heading">¶</a></h2>
+<p>The Synthesist (Ultimate Magic 81) is a Summoner archetype that fuses with the eidolon instead of calling it beside him.
+There is no eidolon unit: the fused buff gives the summoner the eidolon's sheet. Pet numbers (hit points, natural
+armor, base attack bonus, ability scores) are checked against a real eidolon of the same form and level by the tests.</p>
+<p>What is built: Fused Eidolon (a Fuse ability and an Unfuse ability), Fused Link (replaces Life Link), Shielded Meld at 4th
+level and Greater Shielded Meld at 12th, Maker's Jump at 6th, and the spell Rejuvenate Eidolon on the summoner's list.</p>
+<p>How it plays:</p>
+<ol>
+<li>Fusing is a standard action that can only be used out of combat, as the SRD's summon takes a minute. Unfusing is a
+      standard action. The fused form uses the eidolon's Strength, Dexterity and Constitution, its base attack bonus when
+      it is higher than his own, its natural armor and its evolutions. He keeps his own Intelligence, Wisdom and Charisma.</li>
+<li>He keeps his weapons, shield and other gear. His armor gives no benefit while he is fused (it is switched off, not
+      taken off).</li>
+<li>The eidolon's hit points are temporary hit points for him. When they are gone the eidolon is sent back and he
+      cannot fuse again until he rests. This is one setting in the code (<code>FusedTemporaryHitPoints.LockUntilRest</code>).
+      Unfusing and fusing again out of combat gives a full pool; the SRD's half hit points on return is not built. A
+      dismissed eidolon is not a slain one, and the SRD returns it at full hit points.</li>
+<li>Fused Link is the Life Link toggle: when the temporary hit points would hit 0 he pays from his own hit points
+      instead, down to 1, and the eidolon stays fused.</li>
+<li>The eidolon must be at least his size. The check includes the form's size and the size evolutions he picked; the
+      Fuse ability cannot be used when it is smaller.</li>
+<li>The ability increases the eidolon gets at 4, 8 and 12 Hit Dice all go to Strength.</li>
+<li>Natural attacks come from the form and the evolutions he picked, as the eidolon's would. The biped's claws are
+      limbs next to his own hands. A slam, hooves or pincers take the claws' place as limbs.</li>
+<li>A level gained while fused works the new numbers out again; the temporary hit points are full.</li>
+<li>Maker's Jump is the game's caster-only dimension door as a standard action, with one use a day and one more at 12th
+      and 18th level, only while fused. The SRD names no action type; dimension door's own is standard. Maker's Call and
+      Transposition (the replaced features) are not built.</li>
+<li>Rejuvenate Eidolon, 3d10 plus the caster level (up to 15): on a fused summoner it refills the eidolon's temporary
+        hit points up to full (other temporary hit points are not touched); on a summoner's eidolon it heals it.</li>
+<li>He cannot use summon monster while fused. The SRD says he "cannot use his summon monster ability while the eidolon
+        is present", and that neither he nor the eidolon can be targeted separately, as they are fused into one creature.
+        The first line could be read as allowing it (the eidolon is not "present" as a separate being), but the second says
+        the pair is one creature, so the ability is blocked while he is fused.</li>
+<li>His own hit points are never changed by fusing: the eidolon's Constitution replaces his, and the change in his
+        Constitution bonus is cancelled in his maximum hit points, so fusing or unfusing while wounded cannot lower or kill
+        him. The eidolon's hit points are the temporary pool, worked out from the eidolon's Hit Dice and its own
+        Constitution, so a Constitution spell on him does not change the pool. The pool is its own kind of temporary hit
+        points, apart from false life and the like.</li>
+<li>His racial adjustments to Strength, Dexterity and Constitution do not add to the eidolon's scores.</li>
+<li>Evolution prerequisites are the summoner's, as the picks are made on the level-up screen: an evolution that needs
+        another (or a level) is checked there as for any summoner. Nothing is checked again when he fuses.</li>
+<li>A synthesist's evolutions are for him. A druid or hunter animal companion he has from another class gets none of
+        them.</li>
+<li>Fusing needs the eidolon to be at least his size and no other polymorph on him. If a polymorph lands while he is
+        fused, the fusion ends (he is not sent back, and he can fuse again later) and the polymorph applies.</li>
+<li>Free pool by design: unfusing on purpose and fusing again out of combat refills the pool. This is the SRD's rule for
+        a dismissed eidolon, and the lock after being sent back (until rest) is the SRD's penalty for a slain one.</li>
+</ol>
+<p>Not built: Split Forms; an Unchained Summoner version (the archetype is for the Summoner only); the rule that the eidolon needs limbs for somatic components; banishment affecting the eidolon
+instead of him. The SRD says he counts as an outsider or as his own type, whichever is worse for an effect that hits by
+type. The game cannot choose the worse, so the fused form adds the outsider type to his own: he counts as both.</p>
+<h2 id="archetypes">Archetypes<a class="anchor" href="#archetypes" title="Link to this heading">¶</a></h2>
+<p>The three archetypes are for the Summoner only. The SRD gives the Unchained Summoner its own archetype list, and these
+three are not on it, so they are not offered to the Unchained Summoner. Wrath lets a character have one archetype of a
+class, so the Master Summoner and the Naturalist, which both replace Summon Monster I, cannot be combined.</p>
+<h3 id="evolutionist">Evolutionist<a class="anchor" href="#evolutionist" title="Link to this heading">¶</a></h3>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Summoner%20Evolutionist" rel="noopener">Evolutionist</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mutate Eidolon</td>
+<td>6th level, replaces Maker's Call: a 24 hour ritual, material components worth 200 gp per summoner level, changes the eidolon's evolutions as if he had gained a level</td>
+<td>6th level, once per day, a standard action out of combat, no gold; it opens the Shape Eidolon window, where he rebuilds the evolutions from the pool he has now. Confirm keeps the changes and uses the day's use; cancel, or confirming no change, uses nothing. It cannot be opened in combat, a dialog or a cutscene, and closes if combat starts</td>
+<td>Our choice</td>
+<td>The ritual and its gold are left out, and the once a day limit is ours: the SRD has none. The window works on the evolution points the eidolon has at its current level (a Lesser Eidolon's halved level counts), like the level-up page. It needs no reshape and gives none, so the level-up reshape is left alone.</td>
+</tr>
+<tr>
+<td>Evolve Base Form</td>
+<td>8th level, replaces Transposition: the base form can change on every level</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>The base form is the eidolon's unit and free evolutions, picked at 1st level; only a respec changes it, and a swap in the Shape Eidolon page or the Mutate Eidolon window would need a new Harmony patch and a swap of the pet unit.</td>
+</tr>
+<tr>
+<td>Transmogrify</td>
+<td>12th level, replaces Greater Shield Ally: casts transmogrify once a day, no components, in a minute</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>It would be a second use of the Mutate Eidolon window with its own daily use.</td>
+</tr>
+<tr>
+<td>Replaced features</td>
+<td>Maker's Call, Transposition, Greater Shield Ally</td>
+<td>Nothing is removed</td>
+<td>Our choice</td>
+<td>The mod has none of them (item 7).</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="master-summoner">Master Summoner<a class="anchor" href="#master-summoner" title="Link to this heading">¶</a></h3>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Summoner%20Master%20Summoner" rel="noopener">Master Summoner</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lesser Eidolon</td>
+<td>Replaces the eidolon class feature: the summoner's level counts as half (at least 1) for the eidolon's Hit Dice, evolution pool and other abilities</td>
+<td>Same: the eidolon's Hit Dice and evolution points come from half the level, and the level an evolution needs is halved, on the Shape Eidolon page and on the game's own level prerequisites (the gamepad and mythic steps)</td>
+<td>SRD</td>
+<td>The page and the game's prerequisites round down.</td>
+</tr>
+<tr>
+<td>Grand Eidolon</td>
+<td>An alternate capstone, not part of the archetype</td>
+<td>Removed with the lesser eidolon</td>
+<td>Our choice</td>
+<td>The capstone adds points the lesser eidolon does not have.</td>
+</tr>
+<tr>
+<td>Summoning Mastery</td>
+<td>1st level, replaces Summon Monster I and Shield Ally: summon monster as a spell-like ability 5 + Cha times a day. He can use it while his eidolon is summoned, but only one summon monster spell can be active at a time while the eidolon is out. If the eidolon isn't summoned, the number of creatures he can summon is limited only by his daily uses</td>
+<td>5 + Cha uses on the shared pool at every level. While his eidolon is out a cast dismisses his last group, as for any summoner; while it is away the groups stay</td>
+<td>SRD</td>
+<td>Shield Ally is not in the mod.</td>
+</tr>
+<tr>
+<td>Cap on summoned creatures</td>
+<td>None</td>
+<td>While his eidolon is away, a cast is refused if his own creatures out plus the most the cast can bring (1, 3 for 1d3, 5 for 1d4+1) would be more than 12</td>
+<td>Our choice</td>
+<td>The cap keeps the game's performance in hand with many summons. Only creatures he summoned count, and a cast dismisses only his own, so another summoner in the party neither counts nor is cleared.</td>
+</tr>
+<tr>
+<td>Augment Summoning</td>
+<td>2nd level, replaces Bond Senses</td>
+<td>The game's Augment Summoning feat at 2nd level</td>
+<td>SRD</td>
+<td>Bond Senses is not in the mod.</td>
+</tr>
+<tr>
+<td>Summon monster text</td>
+<td></td>
+<td>The description of the shared summon monster abilities says 3 + Cha for the summoner and 5 + Cha for a master summoner, and one group at a time, with the master summoner's exception</td>
+<td>Our choice</td>
+<td>The shared abilities are also the Unchained Summoner's.</td>
+</tr>
+<tr>
+<td>Dismiss Eidolon, Summon Eidolon</td>
+<td>An eidolon is summoned and dismissed (a ritual, then a standard action)</td>
+<td>Two abilities of the master summoner's: Dismiss Eidolon (standard action) sends it away, Summon Eidolon (standard action, out of combat) brings it back beside him</td>
+<td>Our choice</td>
+<td>The mod's eidolon is always out, so without them the master summoner could never have more than one group. A dismissed eidolon is hidden by the game's own pet hiding; its focuses stay on.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="naturalist">Naturalist<a class="anchor" href="#naturalist" title="Link to this heading">¶</a></h3>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Summoner%20Naturalist" rel="noopener">Naturalist</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nature's Call</td>
+<td>1st level, replaces Summon Monster I: summon nature's ally as a spell-like ability 3 + Cha times a day, animals, magical beasts and vermin only, 1 minute per level, rising one level every 2 levels</td>
+<td>summon nature's ally I to IX on a pool of 3 + Cha uses, with one cast dismissing the last, by the same variants as Summon Monster</td>
+<td>SRD</td>
+<td>Only SRD animals, magical beasts and vermin the game has a usable unit for are offered (51 variants): the game's Horse, Owlbear, Roc, Purple Worm and Bulette units sit in its unused folder. The Smilodon stands in for the dire tiger. The game's summon nature's ally buffs give the tier. Creatures take no template.</td>
+</tr>
+<tr>
+<td>Summon monster levels</td>
+<td>Replaces each of Summon Monster I to IX</td>
+<td>The same levels</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Animal Focus</td>
+<td>4th level: as the hunter's animal focus, hunter level = summoner level minus 2, for the eidolon, a swift action; it lasts until the eidolon is dismissed or sent back to its home plane</td>
+<td>The game's eight aspect features on the eidolon at the summoner level minus 2 (+2, +4 from 10th, +6 from 17th); a swift action; lasts until the player turns it off</td>
+<td>Game</td>
+<td>The game's toggles have no duration. The focus uses an activatable group of its own, so a multiclass hunter's own focus is a separate one (and, as in the game, also reaches the eidolon).</td>
+</tr>
+<tr>
+<td>Second and Third Animal Focus</td>
+<td>10th and 18th level: two and three focuses; the third one lasts until changed</td>
+<td>Two and three focuses on at once</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Shared Focus</td>
+<td>14th level: the summoner gains one of the aspects the eidolon has</td>
+<td>Eight toggles of his own, one at a time, each with the eidolon's bonus</td>
+<td>Our choice</td>
+<td>He chooses the aspect himself, not the eidolon's. They use an activatable group of their own, not the shifter's aspect group, so only one is on at a time.</td>
+</tr>
+<tr>
+<td>Replaced features</td>
+<td>Shield Ally, Greater Shield Ally, Aspect, Greater Aspect, Life Bond</td>
+<td>Nothing is removed</td>
+<td>Our choice</td>
+<td>The mod has none of them (item 7). Life Link is the 1st level feature, not Life Bond.</td>
+</tr>
+</tbody>
+</table></div>
 
 </article>
 
