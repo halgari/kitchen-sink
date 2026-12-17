@@ -1,6 +1,6 @@
 # Screenshots
 
-Kitchen Sink 0.1.0-beta.3, for the Nexus Mods page.
+Kitchen Sink 0.1.0-beta.4, for the Nexus Mods page.
 
 - 01-mod-settings.png: Enabled in the Game. Kitchen Sink shows up in the game's own mod manager, ready to play.
 - 02-juju-zombie.png: Juju Zombie in Battle. A fallen marilith rises as a juju zombie and fights beside the party.
