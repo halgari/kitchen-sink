@@ -1,6 +1,6 @@
 # Screenshots
 
-Kitchen Sink 0.1.0-beta.4, for the Nexus Mods page.
+Kitchen Sink 0.2.0, for the Nexus Mods page. Shots 01 to 12 were taken on 0.1.0-beta.4, 13 to 19 on 0.2.0 (there is no 17).
 
 - 01-mod-settings.png: Enabled in the Game. Kitchen Sink shows up in the game's own mod manager, ready to play.
 - 02-juju-zombie.png: Juju Zombie in Battle. A fallen marilith rises as a juju zombie and fights beside the party.
@@ -14,3 +14,9 @@ Kitchen Sink 0.1.0-beta.4, for the Nexus Mods page.
 - 10-elemental-eidolon.png: Elemental Eidolon. A fire elemental eidolon burns through a frost giant.
 - 11-summon-monster-menu.png: Summon Monster Choices. Every Summon Monster spell offers the tabletop creature list.
 - 12-summoned-fight.png: Summoned Allies. A celestial dire wolf joins the fight against a frost giant.
+- 13-synthesist-fight.png: Synthesist. The summoner fuses with the eidolon and fights a frost giant in its form.
+- 14-master-summoner.png: Master Summoner. With the eidolon sent away, a pack of summoned dogs swarms a frost giant.
+- 15-mutate-eidolon.png: Mutate Eidolon. The Evolutionist rebuilds the eidolon's evolutions in a window of its own.
+- 16-evolution-search.png: Search the Evolutions. Type a name to filter the list; the point cost headers stay in place.
+- 18-summoner-archetypes.png: Four New Summoner Archetypes. Synthesist, Master Summoner, Evolutionist and Naturalist on the class screen.
+- 19-ability-bar.png: New Abilities. Summon Eidolon and Dismiss Eidolon, with their own icons, for the Master Summoner.

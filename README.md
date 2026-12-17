@@ -7,14 +7,15 @@ Kitchen Sink is a content mod for Pathfinder: Wrath of the Righteous. It brings 
 Owlcat brought a huge amount of Pathfinder into the game, but some options never made it in. This mod fills in those gaps. Everything comes from the Pathfinder rules (the SRD), so it is about as balanced as anything in Pathfinder is. The goal is more ways to play, not more power.
 
 - Documentation: https://halgari.github.io/kitchen-sink/
-- Downloads: [Releases](https://github.com/halgari/kitchen-sink/releases), and the Nexus Mods page once it is up.
+- Downloads: [Nexus Mods](https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/5304) and [Releases](https://github.com/halgari/kitchen-sink/releases).
 
 ## Status
 
-The first release, 0.1.0, is in beta. The latest beta is [0.1.0-beta.4](https://github.com/halgari/kitchen-sink/releases/tag/v0.1.0-beta.4). It contains:
+The latest release is [0.2.0](https://github.com/halgari/kitchen-sink/releases/tag/v0.2.0). It contains:
 
 - Necromancy: Raise Thrall, Create Juju Zombie, Control Undead, Command Undead, Undead Master and Desecrate, the Undead Lord cleric archetype, the Gravewalker witch archetype and the Magic Jar spell, with the channel energy feats they use.
-- The Summoner and the Unchained Summoner, with their eidolons and evolutions, a Shape Eidolon page in the level up screen, and the tabletop creature lists for Summon Monster, including the game's own Summon Monster II to IX spells.
+- The Summoner and the Unchained Summoner, with their eidolons and evolutions, a Shape Eidolon page in the level up screen, and the tabletop creature lists for Summon Monster, including the game's own Summon Monster II to IX spells. The evolution page has a search field.
+- Four summoner archetypes, new in 0.2.0: Synthesist, Master Summoner, Evolutionist and Naturalist, with the Rejuvenate Eidolon spell.
 
 The documentation site describes only what is in this release. The full mod has much more (feats, class options, archetypes, the Mesmerist class), and parts of it will come in later releases. Later releases keep the same mod ID, so saves carry over.
 
