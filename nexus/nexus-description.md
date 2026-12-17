@@ -1,12 +1,18 @@
 # Kitchen Sink
 
-Kitchen Sink is a large content mod for Pathfinder: Wrath of the Righteous. It brings options from the tabletop Pathfinder rules to the game, and it is released in parts. This is the first part, version 0.1.0.
+Kitchen Sink is a large content mod for Pathfinder: Wrath of the Righteous. It brings options from the tabletop Pathfinder rules to the game, and it is released in parts. This is the second part, version 0.2.0.
 
 Owlcat brought a huge amount of Pathfinder into the game, but some options never made it in, for whatever reason. This mod fills in those gaps. I started it because there are things I like to do at the tabletop, such as raising undead servants or playing a summoner, that the game does not support. Everything here comes from the Pathfinder rules (the SRD), so it is about as balanced as anything in Pathfinder is. The goal is more ways to play, not more power.
 
-## What is in 0.1.0
+## What is in 0.2.0
 
-### Necromancy
+### New in 0.2.0
+
+Four archetypes for the Summoner (not the Unchained Summoner). The Synthesist fuses with his eidolon instead of calling it: he wears its form, uses its Strength, Dexterity and Constitution and its natural attacks, and its hit points are temporary hit points for him. It comes with Fused Link, Shielded Meld and Greater Shielded Meld, Maker's Jump, and the Rejuvenate Eidolon spell. The Master Summoner gives up most of his eidolon for many more summons. The Evolutionist's Mutate Eidolon opens the evolution window outside of level-up so he can reshape his eidolon. The Naturalist casts summon nature's ally as Nature's Call and gives his eidolon, and later himself, animal focus aspects.
+
+The Shape Eidolon evolution page has a search field, and keeps its point cost headings ("1 Point" and so on). All of these have new icons. Saves from 0.1.0 load in 0.2.0.
+
+### Necromancy (since 0.1.0)
 
 Raise the dead and keep them. Raise Thrall turns a corpse into a skeleton or a zombie that fights for you, and Create Juju Zombie makes a stronger servant. Control Undead and the Command Undead feat take over undead that are still fighting. Undead Master lets you hold more of them, and Desecrate makes the ground around you favor the dead. Minions follow you, travel with the party and stay through saving and loading. The documentation explains the limits on how many you can keep.
 
@@ -16,7 +22,7 @@ The Magic Jar spell sends your soul into a jar, which in the game is your own bo
 
 Four channel energy feats are included: Channel Smite, Quick Channel, Improved Channel and Alignment Channel.
 
-### The Summoner
+### The Summoner (since 0.1.0)
 
 The Summoner is a full class with an eidolon that grows with you. You shape the eidolon from a pool of evolution points and choose its base form. The Unchained Summoner is a second version of the class, with its own evolutions and eidolon subtypes: angel, azata, demon, devil and elemental. The angel, devil, azata and elemental eidolons have their own look in the game.
 
