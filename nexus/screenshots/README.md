@@ -20,3 +20,11 @@ Kitchen Sink 0.2.0, for the Nexus Mods page. Shots 01 to 12 were taken on 0.1.0-
 - 16-evolution-search.png: Search the Evolutions. Type a name to filter the list; the point cost headers stay in place.
 - 18-summoner-archetypes.png: Four New Summoner Archetypes. Synthesist, Master Summoner, Evolutionist and Naturalist on the class screen.
 - 19-ability-bar.png: New Abilities. Summon Eidolon and Dismiss Eidolon, with their own icons, for the Master Summoner.
+- 20-ogre-race-page.png: Ogre Race. Ogres join character creation as a Large giant, listed with the other new races.
+- 21-wyrwood-race-page.png: Wyrwood Race. The wyrwood preview doll shows carved wood skin on the race page.
+- 22-four-races.png: Four New Races. Wyrwood, svirfneblin, munavri and ogre stand together with a gnome.
+- 23-wyrwood.png: Wyrwood. A wyrwood stands next to a gnome, its skin carved from wood.
+- 24-svirfneblin.png: Svirfneblin. The deep gnome has grey stone skin and no hair.
+- 25-munavri.png: Munavri. White skin, white hair and violet eyes mark the munavri.
+- 26-ogre-in-plate.png: Ogre in Full Plate. A Large ogre with a greataxe stands beside a human.
+- 27-huge-ogre.png: Enlarged Ogre. Enlarge Person makes the ogre Huge, towering over the party.
