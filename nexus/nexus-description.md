@@ -116,7 +116,7 @@ Kitchen Sink is an Owlcat modification for Pathfinder: Wrath of the Righteous.
 
 ## Compatibility and saves
 
-This is version 0.5.0. Later releases keep the same mod ID, so saves carry over as the mod grows. Install only one Kitchen Sink at a time.
+This is version 0.5.1. Later releases keep the same mod ID, so saves carry over as the mod grows. Install only one Kitchen Sink at a time.
 
 Saves made with Kitchen Sink may not load without it. Characters with anything from the mod (an archetype, a Summoner level, its feats or patrons) and saves with minions or an active Magic Jar are the likely cases. Release every minion before you uninstall, and keep a save from before you installed the mod. Corpses that were raised are marked in their area's save, and a save whose areas hold such corpses may still fail to load without the mod.
 

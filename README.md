@@ -18,7 +18,7 @@ Owlcat brought a huge amount of Pathfinder into the game, but some options never
 
 ## Status
 
-The current version is 0.5.0. It adds the Oracle (three curses, three mysteries and four archetypes), the Bloatmage prestige class, archetypes for the cleric (5), fighter (13) and rogue (25), 20 witch hexes, variant channeling, wizard focused schools, bloodrager bloodlines, alchemist discoveries, five anti-magic rage powers, combat, stamina, style and teamwork feats, and 320 new icons, on top of the Psychic, the Mesmerist, the Gunslinger, the Summoner, necromancy and the four races. Report problems on the issues page. Download it from [Releases](https://github.com/halgari/kitchen-sink/releases); the documentation is at https://halgari.github.io/kitchen-sink/.
+The current version is 0.5.1, which fixes the game hanging on the start screen when another mod has changed the gnome race or the alchemist's mutagens. 0.5.0 It adds the Oracle (three curses, three mysteries and four archetypes), the Bloatmage prestige class, archetypes for the cleric (5), fighter (13) and rogue (25), 20 witch hexes, variant channeling, wizard focused schools, bloodrager bloodlines, alchemist discoveries, five anti-magic rage powers, combat, stamina, style and teamwork feats, and 320 new icons, on top of the Psychic, the Mesmerist, the Gunslinger, the Summoner, necromancy and the four races. Report problems on the issues page. Download it from [Releases](https://github.com/halgari/kitchen-sink/releases); the documentation is at https://halgari.github.io/kitchen-sink/.
 
 ## Installing
 
