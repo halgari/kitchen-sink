@@ -210,3 +210,16 @@ td .ico { width: 1.6rem; height: 1.6rem; vertical-align: -0.4rem; }
   .layout { padding-top: 1.1rem; }
 }
 @media print { .running, .toc, .search, .anchor, .colophon, .pager { display: none; } body { background: #fff; color: #000; } }
+
+/* SRD link line under an entry */
+.srd { margin: 0.2rem 0 1rem; font-size: 0.85rem; color: var(--ink-soft); }
+.srd-label { font-variant-caps: all-small-caps; letter-spacing: 0.08em; font-weight: 600; color: var(--teal); }
+.small-note { margin: 0.8rem 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+
+/* differences from tabletop, closed at the end of a guide page */
+.differences { margin: 2.5rem 0 1rem; max-width: var(--measure); border-top: 3px double var(--rule); padding-top: 0.5rem; }
+.differences > summary { cursor: pointer; font-family: var(--serif); font-weight: 600; font-size: 1rem; color: var(--ink-soft); padding: 0.3rem 0; }
+.differences[open] > summary { color: var(--ink); }
+.differences .diff-page { margin-top: 1.2rem; }
+.differences .diff-page > h3 { margin-top: 0.4rem; }
+.differences .diff-link { font-size: 0.85rem; margin: 0 0 0.6rem; }

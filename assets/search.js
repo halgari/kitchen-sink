@@ -78,3 +78,15 @@
   var toc = document.querySelector("nav.toc details");
   if (toc && window.matchMedia && !window.matchMedia("(min-width: 62em)").matches) toc.removeAttribute("open");
 })();
+
+// A link to something inside the closed "Differences from tabletop" section opens it first.
+(function () {
+  function openFor() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var el = id && document.getElementById(id);
+    for (var d = el && el.closest("details"); d; d = d.parentElement && d.parentElement.closest("details")) d.open = true;
+    if (el) el.scrollIntoView();
+  }
+  window.addEventListener("hashchange", openFor);
+  if (location.hash) openFor();
+})();

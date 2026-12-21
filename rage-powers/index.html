@@ -24,7 +24,7 @@
 <header class="running">
   <div class="running-in">
     <a class="mark" href="../">Kitchen Sink</a>
-    <nav class="sitenav" aria-label="Site"><a href="../">Home</a><a href="../#guide" aria-current="page">Guide</a><a href="../tabletop/">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <nav class="sitenav" aria-label="Site"><a href="../">Home</a><a href="../#guide" aria-current="page">Guide</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
     <form class="search" role="search" data-index="../assets/search-index.json" data-root="../" hidden>
       <label for="q">Search the guide</label>
       <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
@@ -40,7 +40,7 @@
 <p class="kicker"><a href="../#guide">The guide</a></p>
 <h1>Rage powers</h1>
 </header>
-<aside class="seealso" aria-label="Tabletop differences"><p class="aside-title">Tabletop differences</p><ul><li><a href="../tabletop/rage-powers/">Rage powers</a></li><li><a href="../tabletop/slayer-rage/">Anti-magic rage powers</a></li></ul></aside>
+
 <p class="lede">These rage powers are on the rage power lists in the game (Terrifying Howl and Savage Intuition are left off some of them, as noted below): the barbarian's (which Primalist bloodragers also
 take theirs from), the Instinctual Warrior's, the skald's, the Battle Scion skald's Battle Prowess list, and the Extra
 Rage Power feat.</p>
@@ -59,16 +59,16 @@ be a willing target of any spell and must make saving throws to resist all spell
 or buff of a spell (a Stinking Cloud's save each round). It is a morale bonus, so it doesn't add to Heroism or other
 morale bonuses, but it does add to rage's own bonus on Will saves, which the game gives as a different kind of bonus.
 Saves against a supernatural ability that reaches her without an ability behind it, such as some auras, get no bonus.</p>
-<p>The second sentence is built as the tabletop rule reads. While she rages, every spell that affects her from anyone who
-isn't her enemy, her own spells included, makes her roll the save its tabletop entry lists, at the spell's DC, before
+<p>While she rages, every spell that affects her from anyone who
+isn't her enemy, her own spells included, makes her roll the save listed for that spell, at the spell's DC, before
 the spell takes effect. Her Superstition bonus applies to that save.</p>
 <ul>
 <li>A spell whose save is "negates" does nothing to her if she makes the save: its buffs don't land, its healing is lost,
     and the conditions, curses, poisons, diseases and ability damage it would have removed stay.</li>
 <li>A spell whose save is "half" heals her half as much on a successful save. Its other effects land in full.</li>
 <li>A spell whose save is "none", or that has no save line, lands.</li>
-<li>Potions she drinks and scrolls and wands used on her count as spells. Their DC is at least the tabletop minimum for
-    an item (10 + the spell level + half the spell level, rounded down), because the game gives harmless items no DC.</li>
+<li>Potions she drinks and scrolls and wands used on her count as spells. Their DC is at least the minimum
+    for an item (10 + the spell level + half the spell level, rounded down), because the game gives harmless items no DC.</li>
 <li>If the game already rolls a save for the spell, that save is the one she makes, and she doesn't roll a second.</li>
 <li>A touch spell (Cure Light Wounds, for example) rolls one save, when the touch is delivered.</li>
 <li>Removing negative levels isn't resisted: Restoration and similar spells take them even if she makes the save.</li>
@@ -76,12 +76,12 @@ the spell takes effect. Her Superstition bonus applies to that save.</p>
 <li>Abilities from worn items and class features aren't spells. Neither are the spell abilities of allied creatures
     that have them without a spellbook (some allied NPCs and summons), so those land.</li>
 </ul>
-<p>The saves come from Archives of Nethys, matched by name to the game's spells. A spell the game has and tabletop
-doesn't (most mythic and game-only spells) has no save line, so it lands. A buff that a resisted spell would have
+<p>The saves are the ones the spells list in the Pathfinder rules, matched by name to the game's spells. A spell with no
+save listed (most mythic and game-only spells) lands. A buff that a resisted spell would have
 removed is put back as a fresh copy: a poison or disease starts its course over, and anything that happens when the buff
 starts happens again.</p>
 <p>A skald with Superstition gives the drawback to every ally under his inspired rage, along with the bonus.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Superstition</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Superstition</a></p>
 <h3 id="witch-hunter"><img class="ico" src="../icons/WitchHunter.png" alt="" width="64" height="64" loading="lazy"> Witch Hunter<a class="anchor" href="#witch-hunter" title="Link to this heading">¶</a></h3>
 <p>Prerequisite: Superstition.</p>
 <p>While raging, the barbarian gains a +1 bonus on damage rolls against creatures possessing spells or spell-like
@@ -91,7 +91,7 @@ superstition rage power to select this rage power.</p>
 possesses spells if it has a spellbook with a caster level, or a spell or spell-like ability of its own; spells it can
 only use from an item (a potion, scroll or wand in a quick slot, a worn item's spell) don't count. When she gets the
 power from two sources (her own rage and a skald's song), only the higher bonus applies.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Witch Hunter</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Witch Hunter</a></p>
 <h3 id="eater-of-magic"><img class="ico" src="../icons/EaterOfMagic.png" alt="" width="64" height="64" loading="lazy"> Eater of Magic<a class="anchor" href="#eater-of-magic" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Superstition, 10th level in barbarian, skald, shifter or Primalist bloodrager.</p>
 <p>Once per rage, when a barbarian fails a saving throw against a spell, supernatural ability, or spell-like ability, she
@@ -113,7 +113,7 @@ up by damage and the rest last until the minute is up. A creature with no CR giv
 after her last Eater of Magic from any source is gone. It comes back at once if that happens out of combat, or when the
 fight ends, but if she is still raging when the fight ends it stays spent until that rage ends. Stepping out of the
 song's area and back doesn't give it back, and neither does a new rage in the same fight within those 10 rounds.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Eater of Magic</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Eater of Magic</a></p>
 <h3 id="spell-sunder"><img class="ico" src="../icons/SpellSunder.png" alt="" width="64" height="64" loading="lazy"> Spell Sunder<a class="anchor" href="#spell-sunder" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Witch Hunter, 6th level in barbarian, skald, shifter or Primalist bloodrager.</p>
 <p>Once per rage, the barbarian can attempt to sunder an ongoing spell effect by succeeding at a combat maneuver check.
@@ -131,84 +131,741 @@ spells. It doesn't leave the game's Sunder Armor penalty on the target, and a Su
 stays. Spell effects that aren't on a creature, and spells on allies, can't be sundered.</p>
 <p>Once used, it stays spent until 10 rounds after her last Spell Sunder from any source is gone, or at once out of
 combat, or when the fight ends (but if she is still raging then, until that rage ends), the same as Eater of Magic. Under a skald's song as well as her own rage she sees one Spell Sunder ability.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Spell Sunder</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Spell Sunder</a></p>
 <h3 id="elemental-rage-lesser"><img class="ico" src="../icons/ElementalRageLesser.png" alt="" width="64" height="64" loading="lazy"> Elemental Rage, Lesser<a class="anchor" href="#elemental-rage-lesser" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Barbarian, skald, shifter or Primalist bloodrager level 4.</p>
 <p>As a swift action, the barbarian can cause her melee attacks to deal an additional 1d6 points of energy damage (acid, cold, electricity, or fire) for 1 round. A barbarian must be at least 4th level to select this rage power. This power can only be used once per rage.</p>
 <p>In this game, the energy type is the variant of the ability she uses, and she can't pick the energy type her Elemental Rage is using. Once used, it stays spent until 10 rounds after her last Elemental Rage, Lesser is gone, or at once out of combat or when the fight ends (but if she is still raging when the fight ends, until that rage ends).</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Elemental Rage, Lesser</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Elemental Rage, Lesser</a></p>
 <h3 id="elemental-rage"><img class="ico" src="../icons/ElementalRage.png" alt="" width="64" height="64" loading="lazy"> Elemental Rage<a class="anchor" href="#elemental-rage" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Elemental Rage, Lesser, and level 8.</p>
 <p>While raging, all of the barbarian's melee attacks deal an additional 1d6 points of energy damage (acid, cold, electricity, or fire). The type is chosen when the barbarian begins her rage. A barbarian must have the lesser elemental rage power to select this rage power. A barbarian must be at least 8th level to select this rage power. Note that the barbarian can still use her lesser elemental rage power while using this rage power, but she must select a different energy type.</p>
 <p>In this game, the type is the switch she turns on (one at a time) and can change during the rage. The ability Elemental Rage, Lesser can't use the type her Elemental Rage has on.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Elemental Rage</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Elemental Rage</a></p>
 <h3 id="elemental-stance"><img class="ico" src="../icons/ElementalStance.png" alt="" width="64" height="64" loading="lazy"> Elemental Stance<a class="anchor" href="#elemental-stance" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Level 4.</p>
 <p>Stance. When the barbarian adopts this stance, she chooses an energy type (acid, cold, electricity, or fire). Her melee attacks deal 1 additional point of damage of that type. At 8th level, this increases to 1d6. At 12th level, her critical hits deal an additional 1d10 points of damage of that type (2d10 if the weapon has a x3 critical multiplier, 3d10 if x4). A barbarian must be at least 4th level to select this rage power.</p>
 <p>In this game, the type is the stance switch she turns on (a stance switch, so one stance at a time). The level is the barbarian, skald, bloodrager and shifter levels added together.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Elemental Stance</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianUnchainedRagePowers.aspx?Type=Stance" rel="noopener">Elemental Stance</a></p>
 <h3 id="knockback"><img class="ico" src="../icons/Knockback.png" alt="" width="64" height="64" loading="lazy"> Knockback<a class="anchor" href="#knockback" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: None.</p>
 <p>Once per round, the barbarian can make a bull rush attempt against one target in place of a melee attack, using her full CMB regardless of the attack it replaces. If the bull rush succeeds, the target takes damage equal to the barbarian's Strength modifier and is moved back as normal. The barbarian does not need to move with the target if successful. This does not provoke an attack of opportunity.</p>
 <p>In this game, it is a switch (on by default): the first melee attack that hits each round is followed by the bull rush attempt, in addition to the attack's own damage.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Knockback</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Knockback</a></p>
 <h3 id="mighty-swing"><img class="ico" src="../icons/MightySwing.png" alt="" width="64" height="64" loading="lazy"> Mighty Swing<a class="anchor" href="#mighty-swing" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Level 12.</p>
 <p>The barbarian automatically confirms a critical hit. This power is used as an immediate action once a critical threat has been determined. A barbarian must be at least 12th level before selecting this power. This power can only be used once per rage.</p>
 <p>In this game, it is used on the first critical threat each rage, without asking, whether or not the confirmation roll would have succeeded. Once used, it stays spent until 10 rounds after her last Mighty Swing is gone, or at once out of combat or when the fight ends (but if she is still raging when the fight ends, until that rage ends).</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Mighty Swing</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Mighty Swing</a></p>
 <h3 id="penetrating-bite"><img class="ico" src="../icons/PenetratingBite.png" alt="" width="64" height="64" loading="lazy"> Penetrating Bite<a class="anchor" href="#penetrating-bite" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Animal Fury and level 4.</p>
 <p>When using the animal fury rage power while raging, the barbarian's bite is able to pierce most resistances. At 4th level, her bite is treated as a magic weapon for the purpose of overcoming damage reduction. At 7th level, her bite is also treated as cold iron and silver for the purpose of overcoming damage reduction. At 10th level, her bite is also treated as a chaotic weapon for the purpose of overcoming damage reduction. At 16th level, her bite is treated as an adamantine weapon for the purpose of overcoming damage reduction and bypassing hardness. A barbarian must have the animal fury rage power and be at least 4th level to select this rage power.</p>
 <p>In this game, it works on every bite attack she makes, and it doesn't bypass hardness.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Penetrating Bite</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Penetrating Bite</a></p>
 <h3 id="quick-reflexes"><img class="ico" src="../icons/QuickReflexes.png" alt="" width="64" height="64" loading="lazy"> Quick Reflexes<a class="anchor" href="#quick-reflexes" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: None.</p>
-<p>While raging, the barbarian can make one additional attack of opportunity per round.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Quick Reflexes</a></p>
+<p>While raging, the barbarian can make one additional attack of opportunity per round. The extra attack adds to the
+attacks of opportunity she already gets each round, such as those from Combat Reflexes. A skald who has this power gives
+it to every ally under his inspired rage. Two sources of it give one extra attack.</p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Quick Reflexes</a></p>
 <h3 id="terrifying-howl"><img class="ico" src="../icons/TerrifyingHowl.png" alt="" width="64" height="64" loading="lazy"> Terrifying Howl<a class="anchor" href="#terrifying-howl" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Barbarian, skald, shifter or Primalist bloodrager level 8.</p>
 <p>The barbarian unleashes a terrifying howl as a standard action. All shaken enemies within 30 feet must make a Will save (DC equal to 10 + 1/2 the barbarian's level + the barbarian's Strength modifier) or be panicked for 1d4+1 rounds. Once an enemy has made a save versus terrifying howl (successful or not), it is immune to this power for 24 hours. A barbarian must have the intimidating glare rage power to select this rage power. A barbarian must be at least 8th level before selecting this power.</p>
 <p>In this game, the power has no Intimidating Glare prerequisite (that power isn't in this list), the DC uses her barbarian levels, a skald can't take it, and panicked is the game's frightened condition.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Terrifying Howl</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Terrifying Howl</a></p>
 <h3 id="energy-resistance"><img class="ico" src="../icons/EnergyResistance.png" alt="" width="64" height="64" loading="lazy"> Energy Resistance<a class="anchor" href="#energy-resistance" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: None.</p>
 <p>While raging, the barbarian gains resistance to the chosen energy type equal to half her barbarian level (minimum 1). The energy type is chosen when the rage power is chosen: acid, cold, electricity, fire or sonic. A barbarian can select this rage power more than once, choosing a different energy type each time. The effects do not stack.</p>
 <p>In this game, each energy type is its own rage power, and the level is the barbarian, skald, bloodrager and shifter levels added together.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Energy Resistance</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Energy Resistance</a></p>
 <h3 id="unrestrained-rage"><img class="ico" src="../icons/UnrestrainedRage.png" alt="" width="64" height="64" loading="lazy"> Unrestrained Rage<a class="anchor" href="#unrestrained-rage" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Level 12.</p>
 <p>While raging, the barbarian is immune to paralysis. If an effect would paralyze her, she can start a rage as an immediate action, provided she has rounds of rage left. A barbarian must be at least 12th level to select this rage power.</p>
 <p>In this game, the immunity is the whole power: she can't start her rage in response to being targeted.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Unrestrained Rage</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Unrestrained Rage</a></p>
 <h3 id="disruptive"><img class="ico" src="../icons/RageDisruptive.png" alt="" width="64" height="64" loading="lazy"> Disruptive<a class="anchor" href="#disruptive" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Superstition and level 8.</p>
 <p>When raging, the barbarian gains Disruptive as a bonus feat. A barbarian must have the superstition rage power and be at least 8th level to select this rage power.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Disruptive</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Misc" rel="noopener">Disruptive</a></p>
 <h3 id="savage-intuition"><img class="ico" src="../icons/SavageIntuition.png" alt="" width="64" height="64" loading="lazy"> Savage Intuition<a class="anchor" href="#savage-intuition" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: None.</p>
 <p>When combat begins, if the barbarian has rounds of rage remaining, she may automatically enter a rage without using an action, even if she isn't aware that combat has begun.</p>
 <p>In this game, she enters the rage when her combat begins, if her rage is available (rounds left, not fatigued or exhausted).</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Savage Intuition</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Misc" rel="noopener">Savage Intuition</a></p>
 <h3 id="abyssal-blood-lesser"><img class="ico" src="../icons/AbyssalBloodLesser.png" alt="" width="64" height="64" loading="lazy"> Abyssal Blood, Lesser<a class="anchor" href="#abyssal-blood-lesser" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: None.</p>
 <p>While raging, the barbarian gains two claw attacks. These attacks are treated as primary attacks and deal 1d4 points of damage each (1d3 if Small).</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Abyssal Blood, Lesser</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Blood" rel="noopener">Abyssal Blood, Lesser</a></p>
 <h3 id="abyssal-blood"><img class="ico" src="../icons/AbyssalBlood.png" alt="" width="64" height="64" loading="lazy"> Abyssal Blood<a class="anchor" href="#abyssal-blood" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: Abyssal Blood, Lesser, and level 6.</p>
 <p>Once per day, when entering a rage, the barbarian can grow one size category larger than her base size, as enlarge person, even if she is not humanoid. The growth lasts as long as the rage. A barbarian must have the lesser abyssal blood rage power and be at least 6th level to select this rage power.</p>
 <p>In this game, it is a free action she uses while raging, once per day. A skald's allies don't get it.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">Abyssal Blood</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Blood" rel="noopener">Abyssal Blood</a></p>
 <h3 id="world-serpent-totem"><img class="ico" src="../icons/WorldSerpentTotem.png" alt="" width="64" height="64" loading="lazy"> World Serpent Totem<a class="anchor" href="#world-serpent-totem" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: None.</p>
 <p>While raging, the barbarian gains a +1 insight bonus to Armor Class against outsiders and aberrations. This bonus increases by +1 for each world serpent rage power the barbarian possesses, excluding this one.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">World Serpent Totem</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Totem" rel="noopener">World Serpent Totem</a></p>
 <h3 id="world-serpent-spirit"><img class="ico" src="../icons/WorldSerpentSpirit.png" alt="" width="64" height="64" loading="lazy"> World Serpent Spirit<a class="anchor" href="#world-serpent-spirit" title="Link to this heading">¶</a></h3>
 <p>Prerequisites: World Serpent Totem and level 6.</p>
 <p>While raging, the barbarian considers her weapons to be chaotic-, evil-, good-, and lawful-aligned for the purposes of overcoming damage reduction. She also gains a +1 resistance bonus on saving throws against spells and effects that have an alignment descriptor or come from an outsider or aberration. This bonus increases by +1 for each world serpent rage power the barbarian possesses, excluding this one. A barbarian must have the world serpent totem rage power and be at least 6th level before selecting this rage power.</p>
-<p>Tabletop rules: <a href="https://aonprd.com/BarbarianRagePowers.aspx" rel="noopener">World Serpent Spirit</a></p>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Totem" rel="noopener">World Serpent Spirit</a></p>
 <h3 id="rage-powers-where-they-work">Rage powers: where they work<a class="anchor" href="#rage-powers-where-they-work" title="Link to this heading">¶</a></h3>
-<p>All of them follow the rules above, and the Unchained barbarian's versions share them: one Kitchen Sink power serves both books. A skald with one gives it to every ally under his inspired rage at his level, except Abyssal Blood's once-a-day growth, which stays with the one who took it. Terrifying Howl is not on the skald's lists (it takes a standard action), and Savage Intuition is only on the barbarian's own lists and the Extra Rage Power feat (it spends rounds of rage), which also keeps it off the Instinctual Warrior's. Where this game differs from the tabletop text, see <a href="../tabletop/rage-powers/">Rage powers</a>.</p>
+<p>All of them follow the rules above, and the Unchained barbarian's versions share them: one Kitchen Sink power serves both books. A skald with one gives it to every ally under his inspired rage at his level, except Abyssal Blood's once-a-day growth, which stays with the one who took it. Terrifying Howl is not on the skald's lists (it takes a standard action), and Savage Intuition is only on the barbarian's own lists and the Extra Rage Power feat (it spends rounds of rage), which also keeps it off the Instinctual Warrior's. Differences from tabletop: <a href="../tabletop/rage-powers/">Rage powers</a>.</p><details class="differences"><summary>Differences from tabletop</summary>
+<section class="diff-page" aria-labelledby="diff-rage-powers">
+<h3 id="diff-rage-powers">Rage powers</h3>
+<p class="diff-link"><a href="../tabletop/rage-powers/">Standalone page</a></p>
+<p>A review sheet. For the barbarian rage powers listed below, it lists each place the mod differs from the
+Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the code and content JSON in src/KitchenSink and the AoN pages for the Core and
+Unchained barbarian rage powers.</p>
+<h4 id="diff-rage-powers-our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#diff-rage-powers-our-choices-to-revisit" title="Link to this heading">¶</a></h4>
+<p>Most consequential first.</p>
+<ol>
+<li>Mighty Swing is spent on the first critical threat of a rage, even when the confirmation roll would have succeeded
+      anyway. Tabletop lets her decide after the threat. It follows the Core once per rage rule, not the Unchained once per day.</li>
+<li>Knockback is a switch, on by default. The first melee attack that hits each round is followed by a bull rush with her
+      full CMB, in addition to that attack. Tabletop replaces an attack with the bull rush.</li>
+<li>Unrestrained Rage gives the paralysis immunity only. Starting a rage as an immediate action in answer to a paralysis
+      effect is left out.</li>
+<li>Terrifying Howl has no Intimidating Glare prerequisite (that power is not in the list), and its DC uses barbarian
+      levels only.</li>
+<li>Abyssal Blood is a free action she uses while raging, once per day, instead of happening as the rage begins. A
+      skald's allies don't get it.</li>
+<li>World Serpent Totem Unity (the ally sharing part) is not built.</li>
+<li>Penetrating Bite changes every bite attack she makes, not only the Animal Fury bite, and doesn't bypass hardness.</li>
+<li>Elemental Rage and Elemental Rage, Lesser can't use the same energy type, but this is enforced in one direction only:
+      the Lesser ability is blocked while the same type of Elemental Rage is on.</li>
+</ol>
+<h4 id="diff-rage-powers-rules-that-apply-everywhere">Rules that apply everywhere<a class="anchor" href="#diff-rage-powers-rules-that-apply-everywhere" title="Link to this heading">¶</a></h4>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source of the rage</td>
+<td>Barbarian rage</td>
+<td>Barbarian rage, bloodrager bloodrage or focused rage, and a skald's inspired rage on allies</td>
+<td>Game</td>
+<td>Other rage-like effects don't count</td>
+</tr>
+<tr>
+<td>Level</td>
+<td>Barbarian level</td>
+<td>Barbarian, skald, shifter and Primalist bloodrager levels added together, for prerequisites and for scaling</td>
+<td>Game</td>
+<td>The skald's levels, for his allies</td>
+</tr>
+<tr>
+<td>Rage power that costs a standard action or rounds of rage</td>
+<td>Allowed</td>
+<td>Not on the skald lists (Terrifying Howl, Savage Intuition)</td>
+<td>SRD</td>
+<td>Savage Intuition is also off the Instinctual Warrior list</td>
+</tr>
+<tr>
+<td>Two sources of one power</td>
+<td>Don't stack</td>
+<td>One effect, one ability, one use</td>
+<td>Our choice</td>
+<td>The same for every power here</td>
+</tr>
+<tr>
+<td>Once per rage</td>
+<td>Per rage</td>
+<td>Stays spent until 10 rounds after the last copy is gone, or out of combat, or when the fight ends</td>
+<td>Game</td>
+<td>The same rule as the other once per rage powers</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="diff-rage-powers-power-by-power">Power by power<a class="anchor" href="#diff-rage-powers-power-by-power" title="Link to this heading">¶</a></h4>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Power</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Elemental Rage</td>
+<td>Energy type chosen when the rage begins</td>
+<td>A switch per type, one at a time, changeable during the rage</td>
+<td>Game</td>
+<td>The first type is fire</td>
+</tr>
+<tr>
+<td>Elemental Rage, Lesser</td>
+<td>Swift action, one type</td>
+<td>One ability per type, swift, once per rage</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Elemental Stance</td>
+<td>Chosen on entering the stance</td>
+<td>A stance switch per type</td>
+<td>Game</td>
+<td>Stance group: one stance at a time</td>
+</tr>
+<tr>
+<td>Elemental Stance</td>
+<td>Critical hits add (multiplier minus 1) d10</td>
+<td>The same, from 12th level</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Knockback</td>
+<td>See above</td>
+<td>See above</td>
+<td>Our choice</td>
+<td>The damage on a success is her Strength modifier</td>
+</tr>
+<tr>
+<td>Mighty Swing</td>
+<td>Immediate action</td>
+<td>Automatic</td>
+<td>Our choice</td>
+<td>See above</td>
+</tr>
+<tr>
+<td>Penetrating Bite</td>
+<td>Overcomes damage reduction by level</td>
+<td>Magic at 4, cold iron and silver at 7, chaotic at 10, adamantine at 16</td>
+<td>SRD</td>
+<td>No hardness bypass</td>
+</tr>
+<tr>
+<td>Quick Reflexes</td>
+<td>One more attack of opportunity each round</td>
+<td>The same, as +1 to the attacks of opportunity stat</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Terrifying Howl</td>
+<td>Shaken enemies within 30 feet, Will save, panicked for 1d4+1 rounds, immune 24 hours</td>
+<td>The same; panicked is the game's frightened condition</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Energy Resistance</td>
+<td>One power, a type chosen</td>
+<td>Five powers, one per type (acid, cold, electricity, fire, sonic)</td>
+<td>Game</td>
+<td>Resistance is half her level, at least 1</td>
+</tr>
+<tr>
+<td>Unrestrained Rage</td>
+<td>Immune to paralysis, and immediate rage</td>
+<td>Immune to paralysis</td>
+<td>Our choice</td>
+<td>See above</td>
+</tr>
+<tr>
+<td>Savage Intuition</td>
+<td>Enters rage when combat begins</td>
+<td>Enters rage when her combat begins, if the rage is available</td>
+<td>SRD</td>
+<td>Not if fatigued, exhausted or out of rounds</td>
+</tr>
+<tr>
+<td>Abyssal Blood, Lesser</td>
+<td>Two claws while raging</td>
+<td>Two claws (1d4, or 1d3 if Small) as primary attacks</td>
+<td>SRD</td>
+<td>Added because Abyssal Blood needs it</td>
+</tr>
+<tr>
+<td>Abyssal Blood</td>
+<td>Grow one size larger when entering a rage, once per day</td>
+<td>A free action while raging, once per day, as Enlarge Person</td>
+<td>Our choice</td>
+<td>The growth ends with the rage</td>
+</tr>
+<tr>
+<td>World Serpent Totem</td>
+<td>+1 insight AC against outsiders and aberrations</td>
+<td>The same, +1 more with World Serpent Spirit</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>World Serpent Spirit</td>
+<td>Weapons count as chaotic, evil, good and lawful; saves against alignment effects and outsiders and aberrations</td>
+<td>The same</td>
+<td>SRD</td>
+<td>The save bonus counts against the alignment descriptors and those creature types</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="diff-page" aria-labelledby="diff-slayer-rage">
+<h3 id="diff-slayer-rage">Anti-magic rage powers</h3>
+<p class="diff-link"><a href="../tabletop/slayer-rage/">Standalone page</a></p>
+<p>A review sheet. For the four anti-magic rage powers in Kitchen Sink, it lists each place the mod
+differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the code and content JSON in src/KitchenSink (working tree, 2026-12-12), the user's rulings in the plan and
+ledger, and the AoN pages linked in each section.</p>
+<h4 id="diff-slayer-rage-our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#diff-slayer-rage-our-choices-to-revisit" title="Link to this heading">¶</a></h4>
+<p>Most consequential first.</p>
+<ol>
+<li>Superstition's drawback reads each spell's save from a table of Archives of Nethys save lines, matched by name. A
+      game spell with no match (most mythic and game-only spells) gets no save and lands. A "half" save only halves
+      healing. A buff put back after a resisted removal is a fresh copy that has lost its internal state.</li>
+<li>Superstition's drawback also reaches allies under a skald's inspired rage, and anyone not hostile to her counts as
+      an ally. Allied NPCs and summons whose spells are granted abilities rather than a spellbook aren't resisted.</li>
+<li>A used Spell Sunder or Eater of Magic stays spent until she has had no effect of that power, from any source, for 1
+      minute, or until her combat ends. A new rage in the same fight within that minute has no new use.</li>
+<li>Spell Sunder only works on spell effects on enemy creatures, and the game picks the strongest effect for her. Spell
+      effects on allies and effects that aren't on a creature can't be sundered.</li>
+<li>Witch Hunter adds only to weapon damage. Spells from items don't make a creature a caster.</li>
+<li>Two sources of the same rage power (her own rage and a skald's song) count once: Witch Hunter takes the higher
+      bonus, Eater of Magic and Spell Sunder keep one use and Spell Sunder shows one ability.</li>
+<li>Left out: Sunder Enchantment, and Spell Sunder against effects that aren't on a creature.</li>
+</ol>
+<h4 id="diff-slayer-rage-rules-that-apply-everywhere">Rules that apply everywhere<a class="anchor" href="#diff-slayer-rage-rules-that-apply-everywhere" title="Link to this heading">¶</a></h4>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>When rage powers work</td>
+<td>While raging</td>
+<td>While she has the game's barbarian rage, bloodrage or focused rage buff (StandartRageBuff, BloodragerStandartRageBuff, StandartFocusedRageBuff)</td>
+<td>Game</td>
+<td>The game gates its own rage powers on these buffs. RagePowerEffect does the same from the power's side. A Primalist bloodrager's bloodrage is BloodragerStandartRageBuff, the buff the game's own Primalist rage powers wait for (PrimalistRagePowersFeature).</td>
+</tr>
+<tr>
+<td>Other rage-like effects</td>
+<td>Count as rage only where a rule says so</td>
+<td>Demon Rage and other rage-like buffs don't turn the powers on</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A skald's rage powers</td>
+<td>Allies under his inspired rage gain them</td>
+<td>Every ally under his inspired rage (mythic version too) gets them, at his level</td>
+<td>Game</td>
+<td>The game applies a skald's own rage powers to his allies the same way. A raging barbarian who receives the song stops her own rage, as in the game.</td>
+</tr>
+<tr>
+<td>Levels that count</td>
+<td>Barbarian level; skald and bloodrager use theirs</td>
+<td>Barbarian, skald and bloodrager levels added together</td>
+<td>Our choice</td>
+<td>Only a multiclass character sees the sum.</td>
+</tr>
+<tr>
+<td>Level prerequisites (Eater of Magic, Spell Sunder)</td>
+<td>Barbarian level</td>
+<td>10th or 6th level in barbarian, skald, shifter or Primalist bloodrager</td>
+<td>Game</td>
+<td>As the game's own level-gated rage powers (Internal Fortitude).</td>
+</tr>
+<tr>
+<td>Rage power lists</td>
+<td>Barbarian rage powers</td>
+<td>Barbarian (Primalist bloodragers take theirs from it), Instinctual Warrior, skald, Battle Scion and Extra Rage Power lists</td>
+<td>Game</td>
+<td>Every rage power list in the game.</td>
+</tr>
+<tr>
+<td>Two sources of one power</td>
+<td>Not covered</td>
+<td>Count once: Superstition's morale bonus doesn't add to itself, Witch Hunter takes the higher bonus, Eater of Magic and Spell Sunder have one use between them, and each power shows one icon or ability</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>"Once per rage" (Eater of Magic, Spell Sunder)</td>
+<td>Once per rage</td>
+<td>A use stays spent until 10 rounds after her last effect of that power from any source is gone. It comes back at once if that happens out of combat, or when the fight ends (but if she is still raging when the fight ends, it stays spent until that rage ends)</td>
+<td>Our choice</td>
+<td>User ruling. Stepping out of a skald's song area and back in doesn't give a new use. A new rage in the same fight within the minute doesn't either; a new rage in a new fight does. Out of combat the use comes back when the rage ends.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="diff-slayer-rage-superstition">Superstition<a class="anchor" href="#diff-slayer-rage-superstition" title="Link to this heading">¶</a></h4>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Superstition</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bonus type</td>
+<td>Morale, which overlaps rage's morale bonus on Will saves</td>
+<td>Morale; adds to rage's Will bonus, which the game gives as a rage bonus</td>
+<td>Game</td>
+<td>Ruling: stays morale, so it still doesn't add to Heroism. More generous than tabletop on Will saves.</td>
+</tr>
+<tr>
+<td>Supernatural effects without an ability</td>
+<td>Bonus applies</td>
+<td>No bonus against a supernatural effect that reaches her without an ability behind it (some auras)</td>
+<td>Game</td>
+<td>The game's save bonus needs the ability.</td>
+</tr>
+<tr>
+<td>The drawback</td>
+<td>Can't be a willing target of any spell; must save against all spells, allies' too</td>
+<td>Built as written: while raging she saves against every spell that affects her from anyone not hostile, her own included</td>
+<td>SRD</td>
+<td>User ruling.</td>
+</tr>
+<tr>
+<td>Who is an ally</td>
+<td>Allies</td>
+<td>Anyone not hostile to her, neutrals included</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>What counts as a spell</td>
+<td>Spells</td>
+<td>A spell cast from a spellbook, potion, scroll or wand</td>
+<td>SRD</td>
+<td>Abilities from worn items and class features aren't spells.</td>
+</tr>
+<tr>
+<td>Allied NPCs and summons</td>
+<td>Their spells count</td>
+<td>Spell abilities granted without a spellbook (some NPCs and summons) aren't resisted</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Which save</td>
+<td>The save in the spell's entry</td>
+<td>The save line from Archives of Nethys, matched to the game's spell by name</td>
+<td>Our choice</td>
+<td>The game's own save lines leave out every "(harmless)" save.</td>
+</tr>
+<tr>
+<td>Spells with no tabletop match</td>
+<td>Not covered</td>
+<td>No save; they land</td>
+<td>Our choice</td>
+<td>Most mythic and game-only spells.</td>
+</tr>
+<tr>
+<td>Unclear save lines</td>
+<td>Read case by case</td>
+<td>"none", "partial", two different saves and "see text" alternatives (Breath of Life) give no save</td>
+<td>Our choice</td>
+<td>Fail safe: the spell lands.</td>
+</tr>
+<tr>
+<td>A spell the game already saves against</td>
+<td>One save</td>
+<td>The game's save is the one she makes</td>
+<td>Game</td>
+<td>No second save.</td>
+</tr>
+<tr>
+<td>"Negates"</td>
+<td>The spell has no effect</td>
+<td>Its buffs don't land, its healing is lost, and conditions, curses, poisons, diseases and ability damage it would remove stay</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>"Half"</td>
+<td>Half effect</td>
+<td>Healing halved; other effects land in full</td>
+<td>Our choice</td>
+<td>A buff or a condition removal can't be halved.</td>
+</tr>
+<tr>
+<td>Negative levels</td>
+<td>A resisted Restoration doesn't remove them</td>
+<td>Removed even on a successful save</td>
+<td>Game</td>
+<td>They live outside the buff list and can't be put back faithfully.</td>
+</tr>
+<tr>
+<td>Restored conditions</td>
+<td>Never removed</td>
+<td>Put back as fresh copies: a poison or disease starts over, on-apply effects run again, duration reducers apply again, and in turn-based mode the time left is short by the part of the turn that passed</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Other effects</td>
+<td>Resisted</td>
+<td>Teleport, dispelling something that isn't a buff, and raising land</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Item DC</td>
+<td>10 + spell level + minimum ability modifier</td>
+<td>At least 10 + spell level + half the spell level</td>
+<td>SRD</td>
+<td>The game gives harmless potions, scrolls and wands no DC.</td>
+</tr>
+<tr>
+<td>When she saves</td>
+<td>Before the spell takes effect, after spell resistance</td>
+<td>Before the effect, but before spell resistance; a spell whose actions can roll their own save rolls when it first does something to her; a touch spell rolls when the touch is delivered, not when it is cast</td>
+<td>Game</td>
+<td>A save her spell resistance makes pointless has no effect beyond a line in the log. Eater of Magic doesn't reroll it.</td>
+</tr>
+<tr>
+<td>Skald's allies</td>
+<td>Not covered</td>
+<td>Allies under a skald's inspired rage get the drawback with the bonus</td>
+<td>Our choice</td>
+<td>Follows from the shared rage power gate.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="diff-slayer-rage-witch-hunter">Witch Hunter<a class="anchor" href="#diff-slayer-rage-witch-hunter" title="Link to this heading">¶</a></h4>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Witch Hunter</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numbers</td>
+<td>+1, +1 for every four levels</td>
+<td>+1 at 1st to 3rd level, +2 at 4th, +3 at 8th</td>
+<td>SRD</td>
+<td>The spec had +1 per four levels (0 at 1st to 3rd).</td>
+</tr>
+<tr>
+<td>Which damage</td>
+<td>Damage rolls</td>
+<td>Weapon damage</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Bonus type</td>
+<td>Not stated</td>
+<td>Untyped</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>"Possessing spells or spell-like abilities"</td>
+<td>Not defined</td>
+<td>A spellbook with a caster level, or a spell or spell-like ability of its own; spells from items (potions, scrolls, wands, worn items) don't count</td>
+<td>SRD</td>
+<td>Ruling.</td>
+</tr>
+<tr>
+<td>Two sources</td>
+<td>Not covered</td>
+<td>Only the higher bonus applies</td>
+<td>Our choice</td>
+<td>Ruling.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="diff-slayer-rage-eater-of-magic">Eater of Magic<a class="anchor" href="#diff-slayer-rage-eater-of-magic" title="Link to this heading">¶</a></h4>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Defensive" rel="noopener">Eater of Magic</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Choosing to reroll</td>
+<td>"She can reroll"</td>
+<td>Automatic on the first failed save against magic in each rage</td>
+<td>Game</td>
+<td>The game doesn't ask.</td>
+</tr>
+<tr>
+<td>Superstition's saves</td>
+<td>"She can reroll"</td>
+<td>Doesn't reroll a save Superstition makes her roll against a spell from anyone who isn't her enemy</td>
+<td>SRD</td>
+<td>User ruling: nobody would spend it to refuse an ally's spell. Neutral casters count as allies, as in the drawback.</td>
+</tr>
+<tr>
+<td>"Not affected"</td>
+<td>Unaffected on a successful reroll</td>
+<td>The cast's damage (half damage on a save too), buffs and conditions, ability damage and drain, and negative levels don't reach her, its area or lingering buff included, while the use stays spent</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>"Not affected", the rest</td>
+<td>Unaffected</td>
+<td>Anything else the cast does (forced movement, teleport, dispelling) still happens, and after a load a lingering effect of that cast can reach her again</td>
+<td>Game</td>
+<td>Only those rules can be stopped without patching the game.</td>
+</tr>
+<tr>
+<td>Temporary hit points</td>
+<td>Until damage is applied to them or 1 minute</td>
+<td>Until used up or 1 minute</td>
+<td>Game</td>
+<td>The game's temporary hit points absorb damage until spent.</td>
+</tr>
+<tr>
+<td>Creator with no CR</td>
+<td>Not covered</td>
+<td>The creator's character level</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Lingering spell effects</td>
+<td>The effect is the spell's</td>
+<td>Saves against a spell's area or lingering buff count</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="diff-slayer-rage-spell-sunder">Spell Sunder<a class="anchor" href="#diff-slayer-rage-spell-sunder" title="Link to this heading">¶</a></h4>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/BarbarianRagePowers.aspx?Type=Offensive" rel="noopener">Spell Sunder</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Targets</td>
+<td>Any ongoing spell effect, on any creature or not</td>
+<td>Spell effects on enemy creatures</td>
+<td>Our choice</td>
+<td>Effects on allies and non-creature effects (CMD 15 + caster level) aren't built.</td>
+</tr>
+<tr>
+<td>Which effect</td>
+<td>The one she sunders</td>
+<td>The strongest: highest spell level, then caster level, then the newest</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Suppression</td>
+<td>That effect</td>
+<td>Every copy of that spell on the creature</td>
+<td>Game</td>
+<td>The game suppresses by spell, not by instance.</td>
+</tr>
+<tr>
+<td>Miss chance</td>
+<td>Ignores miss chance caused by a spell or spell-like ability</td>
+<td>Ignores all concealment</td>
+<td>Game</td>
+<td>The game doesn't track which concealment comes from a spell.</td>
+</tr>
+<tr>
+<td>Action</td>
+<td>A combat maneuver</td>
+<td>Standard action, with the melee weapon in her main hand</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Sunder Armor</td>
+<td>Not covered</td>
+<td>The game's Sunder Armor penalty from the maneuver is taken off; one an ally already put there stays</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Sunder Enchantment</td>
+<td>The next power in the chain</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="diff-slayer-rage-count">Count<a class="anchor" href="#diff-slayer-rage-count" title="Link to this heading">¶</a></h4>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Why</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Game</td>
+<td>17</td>
+</tr>
+<tr>
+<td>Our choice</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>45</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</details>
 <nav class="pager" aria-label="Neighbouring pages"><a rel="prev" href="../slayer-advanced-talents/"><span>Previous</span>Slayer advanced talents</a><a rel="next" href="../bloodrager-bloodlines/"><span>Next</span>Bloodrager bloodlines</a></nav>
 </article>
 
@@ -216,7 +873,7 @@ combat, or when the fight ends (but if she is still raging then, until that rage
 </div>
 <footer class="colophon">
   <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
-  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a> &middot; <a href="../tabletop/">Tabletop differences</a></p>
 </footer>
 <script src="../assets/search.js" defer></script>
 </body>
