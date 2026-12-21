@@ -2,17 +2,23 @@
 
 # Kitchen Sink
 
-Kitchen Sink adds tabletop Pathfinder options to Pathfinder: Wrath of the Righteous: 4 playable races, 2 classes, 6 archetypes, 95 evolutions, 8 new spells, 127 new creature choices for the game's Summon Monster II to IX, 6 feats and 218 icons made for the mod.
+Kitchen Sink adds tabletop Pathfinder options to Pathfinder: Wrath of the Righteous: 4 playable races, 5 classes and the Bloatmage prestige class, 79 archetypes, 10 psychic disciplines, 95 evolutions, 50 new spells, 127 new creature choices for the game's Summon Monster II to IX, 70 feats, 19 rage powers, 20 hexes, the butchering axe, 5 early firearms and 853 icons made for the mod.
 
-- Necromancy that goes deep: raise skeletons and zombies and command them, make juju zombies, take over undead with Control Undead, possess a creature with Magic Jar, and cast Desecrate. The Undead Lord cleric and the Gravewalker witch are built around it.
+- Psionics from Occult Adventures: the Psychic, with ten disciplines, phrenic amplifications and four archetypes, 37 psychic spells, and the Mesmerist, with stares, tricks and ten archetypes.
+- Options for the classes the game already has: the Oracle's curses, mysteries and archetypes, archetypes for the cleric, fighter and rogue, witch hexes, wizard focused schools, bloodrager bloodlines, alchemist discoveries and variant channeling. The Bloatmage is a new arcane prestige class.
+- Necromancy: raise skeletons and zombies and command them, make juju zombies, take over undead with Control Undead, possess a creature with Magic Jar, and cast Desecrate. The Undead Lord cleric and the Gravewalker witch are built around it.
 - The Summoner, in two versions, with a full evolution list and a Shape Eidolon page in the level up screen where you spend the eidolon's points. Four archetypes change how it plays: Synthesist, Master Summoner, Evolutionist and Naturalist.
 - The Synthesist fuses with the eidolon and wears its form, using its ability scores and natural attacks.
 - Four new races, each with its own look in the game and on the character creation doll: the Ogre, a Large race that grows to Huge with Enlarge Person; the Wyrwood, a wooden construct that is repaired with Make Whole; the stone skinned Svirfneblin; and the Munavri, with spell resistance and light blindness.
 
-Owlcat brought a huge amount of Pathfinder into the game, but some options never made it in. This mod fills in those gaps. Everything comes from the Pathfinder rules (the SRD), so it is about as balanced as anything in Pathfinder is. The goal is more ways to play, not more power.
+Owlcat brought a huge amount of Pathfinder into the game, but some options never made it in. I started this mod because there are things I like to do at the tabletop, such as raising undead servants or playing a summoner, that the game does not support. Everything here comes from the Pathfinder rules (the SRD), so it is about as balanced as anything in Pathfinder is. The goal is more ways to play, not more power.
 
 - Documentation: https://halgari.github.io/kitchen-sink/
 - Downloads: [Nexus Mods](https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/5304) and [Releases](https://github.com/halgari/kitchen-sink/releases).
+
+## Status
+
+The current version is 0.5.0-beta.1, a pre-release for testing. It adds the Oracle (three curses, three mysteries and four archetypes), the Bloatmage prestige class, archetypes for the cleric (5), fighter (13) and rogue (25), 20 witch hexes, variant channeling, wizard focused schools, bloodrager bloodlines, alchemist discoveries, five anti-magic rage powers, combat, stamina, style and teamwork feats, and 320 new icons, on top of the Psychic, the Mesmerist, the Gunslinger, the Summoner, necromancy and the four races. Report problems on the issues page. Download it from [Releases](https://github.com/halgari/kitchen-sink/releases); the documentation is at https://halgari.github.io/kitchen-sink/.
 
 ## Installing
 
