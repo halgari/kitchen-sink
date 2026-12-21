@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Psychic • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. The Psychic.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/psychic/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="The Psychic • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. The Psychic.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/psychic/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#psychic">Psychic</a></li><li><a href="#metamagic-feats">Metamagic feats</a></li><li><a href="#abomination">Abomination</a></li><li><a href="#minor-and-major-amplifications">Minor and major amplifications</a></li><li><a href="#capstone">Capstone</a></li><li><a href="#occult-feats">Occult feats</a></li><li><a href="#prestige-classes">Prestige classes</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>The Psychic</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../classes/">Classes</a></li></ul></aside>
+<p class="lede">This page lists each place the Psychic class differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear
+rule one way. It covers the class, its spells and knacks, the phrenic pool and amplifications, the discipline system,
+the Abomination discipline and the occult feats. Psychic spellcasting (the emotion and thought components) is documented with the Mesmerist
+in mesmerist-tabletop-differences.md.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Amplifications are on and off switches, not a choice at each cast. On tabletop the psychic picks the amplification
+      as she casts. Here each known amplification is a switch. While it is on, every spell it fits costs the points and gets
+      the effect. If several are on, one is used per spell: the first that fits the spell and that she can pay for, in the
+      order Overpowering Mind, Will of the Dead, Relentless Casting, Mind's Eye, Biokinetic Healing, Mindshield, Focused
+      Force, Conjured Armor, the three Mimic Metamagic switches, Synaptic Shock, Dispelling Pulse, Turning Shield. A psychic
+      who wants a different amplification for a spell turns the others off first. Dual Amplification links the first two
+      that fit.</li>
+<li>Thirteen amplifications are built: the six first ones, Focused Force and Conjured Armor (the minor ones), and
+      Mimic Metamagic, Synaptic Shock, Dual Amplification, Dispelling Pulse and Turning Shield (the major ones, open from
+      11th level in place of a normal pick). Not built: Psychofeedback (it sacrifices the spell, and the game cannot cancel
+      a cast without a patch), Space-rending Spell (it needs a destination chosen at the cast) and Subordinate Spell (it
+      needs a second spell chosen and cast for free). The ones left out as unfit for Wrath (Complex Countermeasures,
+      Defensive Prognostication, Dragon's Breath, Intense Focus, Mindtouch, Ongoing Defense, Perfect Body, Phrenic Strike,
+      Psychic Defense, Telempathic Restoration, Transfer Fear, Undercast Surge, Whisper of Ancients, Deflection Field,
+      Telepathic Targeting) are not built.</li>
+<li>Detect thoughts, telepathic bond and telepathy are not built. They are divination and party
+      telepathy, which Wrath has no system for. Remade Self and Phrenic Mastery are built (the capstone, choice 9).</li>
+<li>All the knacks are known. Tabletop gives 4 to 9 knacks known from the list; Wrath's list has seven (daze, flare,
+      light, lullaby, resistance, stabilize and virtue) and the mod gives them all. Detect magic is a separate feature, as
+      for the Mesmerist.</li>
+<li>Dark half takes no action and has no concentration check to end it. On tabletop it is a swift action to enter and a
+      concentration check (DC 10 + caster level) to leave it. Here it is a switch with no action cost, as rage in the game,
+      turned off at will. It lasts until turned off, and costs a round of the daily pool each round.</li>
+<li>The skills barred in the dark half take a -40 penalty. Tabletop forbids Charisma, Dexterity and Intelligence skills
+      except Acrobatics, Fly, Intimidate and Ride. The game cannot refuse a skill check, so a penalty large enough that
+      it never succeeds stands in. Persuasion stays usable, since it holds Intimidate. The ban on other abilities that need
+      patience or concentration is not built.</li>
+<li>Dark half bleed. The bleed goes on the first creature the spell damaged that it can affect; the player cannot pick
+      which. A creature the spell killed, or one immune to bleed, is skipped and the bleed goes to the next creature
+      damaged. Tabletop lets the player pick the creature. Bleed from several spells follows the game's own bleed rules
+      (the 1d6 bleed is the game's).</li>
+<li>The negative modifier of the pool ability does not lower the pool, as with the other occult pools in this mod.</li>
+<li>The capstone is a choice at 20th level between Remade Self and Phrenic Mastery. Remade Self gives constant haste,
+      heroism or flight only; the choices that do nothing in Wrath (arcane sight, nondetection, tongues) are left out.</li>
+</ol>
+<h2 id="psychic">Psychic<a class="anchor" href="#psychic" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Psychic" rel="noopener">Psychic</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hit die, skills, BAB, saves</td>
+<td>d6, 2 + Int skill points, poor BAB, good Will</td>
+<td>Same</td>
+<td>SRD</td>
+<td>A test checks the class.</td>
+</tr>
+<tr>
+<td>Class skills</td>
+<td>Bluff, Craft, Diplomacy, Fly, Intimidate, Knowledge (all), Linguistics, Perception, Profession, Sense Motive, Spellcraft</td>
+<td>Knowledge Arcana, Knowledge World, Lore Nature, Lore Religion, Perception, Persuasion</td>
+<td>Game</td>
+<td>Wrath's merged skills; Spellcraft is part of Knowledge Arcana.</td>
+</tr>
+<tr>
+<td>Proficiencies</td>
+<td>Simple weapons; no armor or shields</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Starting gear</td>
+<td>Not a class rule</td>
+<td>The game's usual starting gold, a quarterstaff, a light crossbow, scrolls of hypnotism and sleep, two potions of cure light wounds</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Spells per day and known</td>
+<td>Table, Intelligence, spontaneous, 0 to 9th level</td>
+<td>The sorcerer's tables, cast with Intelligence</td>
+<td>SRD</td>
+<td>The SRD table agrees with the sorcerer's at every point checked (3 first level spells a day at 1st level, 5 first level spells known at 10th, 9th level spells at 18th, 3 known 9th level spells at 20th); the in-game table is the sorcerer's. A test prints and checks it.</td>
+</tr>
+<tr>
+<td>Spell list</td>
+<td>The psychic list</td>
+<td>The 164 spells of it that Wrath has, at the psychic's levels (12 come from DLC and show only with it)</td>
+<td>SRD</td>
+<td>The spells Wrath lacks are left out. New psychic spells join the list from their own files.</td>
+</tr>
+<tr>
+<td>No verbal or somatic components</td>
+<td>Psychic spells have a thought component and an emotion component instead</td>
+<td>The thought and emotion components of the Mesmerist (psychic spellcasting)</td>
+<td>Game</td>
+<td>See the Mesmerist page.</td>
+</tr>
+<tr>
+<td>Phrenic pool</td>
+<td>1/2 level + Wisdom or Charisma, by discipline, refreshed after 8 hours of rest</td>
+<td>Same, refreshed by resting</td>
+<td>SRD</td>
+<td>Item 8 above.</td>
+</tr>
+<tr>
+<td>Phrenic amplification</td>
+<td>One amplification per spell, chosen as it is cast; one at 1st level, then at 3rd and every 4 levels</td>
+<td>Switches</td>
+<td>Our choice</td>
+<td>Items 1 and 2 above.</td>
+</tr>
+<tr>
+<td>Overpowering Mind</td>
+<td>2 points: +1 DC; 4 points at 8th: +2; 6 points at 15th: +3</td>
+<td>Same, as three switches (the higher ones open at 8th and 15th)</td>
+<td>SRD</td>
+<td>The DC bonus shows in the spell's DC.</td>
+</tr>
+<tr>
+<td>Relentless Casting</td>
+<td>1 point: roll twice on the caster level check against spell resistance</td>
+<td>Same</td>
+<td>SRD</td>
+<td>Decided before the roll, as the switch is on.</td>
+</tr>
+<tr>
+<td>Will of the Dead</td>
+<td>2 points: a mind-affecting spell affects undead</td>
+<td>Same</td>
+<td>SRD</td>
+<td>Only the mind-affecting immunity is passed; an undead immune to the effect for another reason stays immune.</td>
+</tr>
+<tr>
+<td>Mind's Eye</td>
+<td>2 points: +4 insight on the ranged attack roll; 1 more point to ignore cover</td>
+<td>+4 insight for 2 points on the next attack roll the psychic makes</td>
+<td>Game</td>
+<td>No cover option (Wrath has no cover rule). The bonus ends with the next attack roll, which is the ray's.</td>
+</tr>
+<tr>
+<td>Biokinetic Healing</td>
+<td>1 point: regain 2 hit points per level of the linked transmutation spell</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Mindshield</td>
+<td>1 point: +2 morale on Will saves for a target, +4 for 2; each extra target costs the same</td>
+<td>+2 or +4 on the friendly target of the cast, for 1 round per level (maximum 10)</td>
+<td>Game</td>
+<td>The extra targets of area spells are not covered.</td>
+</tr>
+<tr>
+<td>Discipline</td>
+<td>Chosen at 1st level; bonus spells at 1st and every even level from 4th; powers at 1st, 5th and 13th</td>
+<td>The same; a discipline is a data file plus its own components</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="metamagic-feats">Metamagic feats<a class="anchor" href="#metamagic-feats" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Intuitive%20Spell" rel="noopener">Intuitive Spell</a>, <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Logical%20Spell" rel="noopener">Logical Spell</a>, <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Fearsome%20Spell" rel="noopener">Fearsome Spell</a>.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Feat</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Source</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metamagic slot cost</td>
+<td>Prepared casters prepare it in a higher slot</td>
+<td>A switch that spends a slot of the higher level when you cast; spontaneous spell books only</td>
+<td>Game</td>
+<td>The game's metamagic list has no room for new kinds. If the higher slot is not free the switch does nothing.</td>
+</tr>
+<tr>
+<td>Intuitive Spell</td>
+<td>No thought component, +1 level</td>
+<td>No -10 to the concentration check, +1 level</td>
+<td>Our choice</td>
+<td>See the psychic spellcasting rows: the thought component is that check.</td>
+</tr>
+<tr>
+<td>Logical Spell</td>
+<td>No emotion component, +1 level</td>
+<td>Psychic spells work under a fear or emotion effect, +1 level</td>
+<td>Our choice</td>
+<td>See the psychic spellcasting rows.</td>
+</tr>
+<tr>
+<td>Fearsome Spell</td>
+<td>Shaken for the spell's original level in rounds, +2 levels</td>
+<td>Same, for spells that deal damage; once per creature per spell</td>
+<td>SRD</td>
+<td>A shaken effect already on the target is not extended.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="abomination">Abomination<a class="anchor" href="#abomination" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/PsychicDisciplinesDisplay.aspx?ItemName=Abomination" rel="noopener">Abomination</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pool ability</td>
+<td>Charisma</td>
+<td>Charisma</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Dark half</td>
+<td>Swift action; +1 DC of psychic spells, +2 morale on Will saves, fear immunity, bleed on a damaged creature; 3 + 1/2 level + Charisma rounds a day</td>
+<td>Same, with no action cost to turn on or off</td>
+<td>Game</td>
+<td>Items 5, 6 and 7.</td>
+</tr>
+<tr>
+<td>Morphic form (5th)</td>
+<td>DR 5 in the dark half; a d% roll each time picks bludgeoning, cold iron or magic as what overcomes it</td>
+<td>Same</td>
+<td>SRD</td>
+<td>Three buffs, one is added when the dark half starts and removed when it ends.</td>
+</tr>
+<tr>
+<td>Psychic safeguard (13th)</td>
+<td>SR 8 + level; 16 + level in the dark half</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Bonus spells</td>
+<td>Ray of enfeeblement (1st), alter self (2nd), excruciating deformation (3rd), black tentacles (4th), explode head (5th), repulsion (6th), insanity (7th), orb of the void (8th), telekinetic storm (9th)</td>
+<td>Ray of enfeeblement, excruciating deformation, explode head, repulsion and insanity</td>
+<td>Game</td>
+<td>Alter self, black tentacles, orb of the void and telekinetic storm are not in the game, so those four slots give no spell. Excruciating deformation and repulsion come from DLC: a psychic without the DLC learns ray of exhaustion (3rd) and eyebite (6th) instead.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="minor-and-major-amplifications">Minor and major amplifications<a class="anchor" href="#minor-and-major-amplifications" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/PhrenicAmplifications.aspx" rel="noopener">Phrenic Amplifications</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Focused Force</td>
+<td>1 point: the damage dice of a force spell go up one step</td>
+<td>Same; the die goes up one step on each die of the linked spell's damage</td>
+<td>SRD</td>
+<td>A d12 stays a d12.</td>
+</tr>
+<tr>
+<td>Conjured Armor</td>
+<td>1 point: creatures summoned or called by the linked spell get +2 deflection AC for 1 round per level, +3 at 8th, +4 at 15th</td>
+<td>Same for summoning spells, as three switches that open at 1st, 8th and 15th level</td>
+<td>Game</td>
+<td>Calling spells are not covered, as Wrath has few.</td>
+</tr>
+<tr>
+<td>Mimic Metamagic</td>
+<td>Choose two metamagic feats; pay double the feat's level increase (at least 2 points) to apply one to a spell</td>
+<td>Extend, Empower and Maximize are all available, as three switches costing 2, 4 and 6 points</td>
+<td>Our choice</td>
+<td>No choice of two feats. Quicken, Reach and the rest are not offered. Extend fits spells that apply a buff, Empower and Maximize spells that deal damage.</td>
+</tr>
+<tr>
+<td>Synaptic Shock</td>
+<td>1 point: one target of a mind-affecting linked spell with several targets or an area is confused for 1 round after the duration ends, or at once if it saves; 1 point for each extra target</td>
+<td>One enemy (1 point) or three (3 points) is confused for 1 round at once, whether it saves or not</td>
+<td>Our choice</td>
+<td>A target that fails its save is confused at once rather than after the spell's duration. The caster does not choose the targets: the first enemies to roll their saves are the ones. A creature the spell killed does not count, and a creature that cannot be confused is skipped and does not use up one of the targets.</td>
+</tr>
+<tr>
+<td>Dual Amplification</td>
+<td>1 point plus the cost of two amplifications you know</td>
+<td>Same; the two are the first two switched on that fit the spell</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Dispelling Pulse</td>
+<td>3 points: a targeted dispel magic that only dispels spells of the linked spell's level or lower</td>
+<td>The game's targeted dispel magic, with no limit on the level of the spell dispelled</td>
+<td>Game</td>
+<td>The level limit is not built. A spell with a save dispels on a failed save; one without a save dispels at once (the target's own Will save is not rolled).</td>
+</tr>
+<tr>
+<td>Turning Shield</td>
+<td>Points equal to the spell's level: spell turning for 1 round per level, turning as many spell levels as the linked spell's level</td>
+<td>The game's spell turning for 1 round per psychic level, with no limit on the levels turned</td>
+<td>Game</td>
+<td>The game's spell turning has no level count. It turns spells that allow spell resistance.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="capstone">Capstone<a class="anchor" href="#capstone" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Psychic" rel="noopener">Psychic</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Remade Self</td>
+<td>20th level: choose arcane sight, fly, haste, heroism, nondetection or tongues as a constant effect; link an amplification to spells without spending points</td>
+<td>Constant haste, heroism or flight (the game's Airborne)</td>
+<td>Game</td>
+<td>Arcane sight, nondetection and tongues do nothing in Wrath. The free-amplification rider is not built.</td>
+</tr>
+<tr>
+<td>Phrenic Mastery</td>
+<td>Alternate capstone: 6 more pool points and two more amplifications</td>
+<td>Same</td>
+<td>SRD</td>
+<td>The two picks come from the full list, majors included.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="occult-feats">Occult feats<a class="anchor" href="#occult-feats" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Expanded%20Phrenic%20Pool" rel="noopener">Expanded Phrenic Pool</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Extra%20Amplification" rel="noopener">Extra Amplification</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Disciplinary%20Devotee" rel="noopener">Disciplinary Devotee</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Psychic%20Adept" rel="noopener">Psychic Adept</a> and
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Psychic%20Disciple" rel="noopener">Psychic Disciple</a>. The Mesmerist's two resource feats are on the Mesmerist page.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expanded Phrenic Pool</td>
+<td>Pool total +2; prerequisite phrenic pool</td>
+<td>Same; taken once</td>
+<td>SRD</td>
+<td>The SRD gives no repeat, so the feat cannot be taken twice.</td>
+</tr>
+<tr>
+<td>Extra Amplification</td>
+<td>One more phrenic amplification, not a major one; can be taken again</td>
+<td>Same; the pick is made on the level-up screen when the feat is taken, from the amplifications she does not have</td>
+<td>SRD</td>
+<td>The prerequisite is the amplification selection, so a psychic who gave it up for an archetype feature qualifies if she keeps any amplification pick. The list follows the normal amplification list, so a new normal amplification joins it.</td>
+</tr>
+<tr>
+<td>Disciplinary Devotee</td>
+<td>+1 on caster level checks and concentration checks when casting spells from the discipline; +1 insight on saves against them</td>
+<td>Same, with the discipline's bonus spells as its spells, and the caster level check read as the one against spell resistance</td>
+<td>Game</td>
+<td>No discipline spell dispels, so the check to dispel is not covered. The saves count spells cast by anyone, as the SRD reads. Magaambyan Telepath, who gives up the bonus spells, has no discipline spells to gain from. The prerequisite is any discipline built so far.</td>
+</tr>
+<tr>
+<td>Psychic Adept</td>
+<td>Prerequisites Int 11, Psychic Sensitivity; one knack three times a day, caster level = character level, DC 10 + Int; another knack each time it is taken</td>
+<td>Int 11 only; the same numbers, with a copy of the game's spell as a spell-like ability and its own three uses for each of the seven knacks</td>
+<td>Game</td>
+<td>Psychic Sensitivity gives the occult skill unlocks, which Wrath has no system for, so it is not built and is not a prerequisite (the SRD lets psychic spellcasters use unlocks without it). A psychic or mesmerist may take the feat, as the SRD does not forbid it; she already knows every knack, so it gives her three more uses of that one a day.</td>
+</tr>
+<tr>
+<td>Psychic Disciple</td>
+<td>Prerequisites Int 13, Psychic Adept, Psychic Sensitivity; one 1st level psychic spell twice a day, DC 11 + Int; a different spell each time</td>
+<td>Int 13 and Psychic Adept; the same numbers, with its own two uses a day for each of 22 spells (18 game spells and 4 of ours: Anticipate Peril, Charm Person, Entropic Shield, Mind Thrust I)</td>
+<td>Game</td>
+<td>Psychic Sensitivity as above. Command is left out: it is a spell with variants, and a copy would cast from the spell book. Metamagic is not available on the spell-like abilities.</td>
+</tr>
+<tr>
+<td>Extra Cantrips or Orisons</td>
+<td>Two more cantrips known</td>
+<td>Not built</td>
+<td>Game</td>
+<td>The Psychic and the Mesmerist already know every knack on their lists, as the game's sorcerer and bard do with their cantrips, so there is nothing to add.</td>
+</tr>
+<tr>
+<td>Extra Focus Power, Extra Mental Focus, Third Eye, Psychic Maestro, Psychic Virtuoso, Psychic Sensitivity</td>
+<td>Occult feats</td>
+<td>Not built</td>
+<td>Game</td>
+<td>They need the occultist's focus powers or the occult skill unlocks, which Wrath has not.</td>
+</tr>
+<tr>
+<td>Spell Specialization re-pick and Destructive Dispel</td>
+<td>Not occult rules</td>
+<td>The Psychic, the Mesmerist, the Summoner and the Unchained Summoner are in the game's class lists for the Spell Specialization re-pick at each level and for Destructive Dispel's casting stat and half the caster level</td>
+<td>Game</td>
+<td>The game lists the classes it ships. Without the entry the Psychic and the Mesmerist were never offered the re-pick, and Destructive Dispel used Intelligence for them.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="prestige-classes">Prestige classes<a class="anchor" href="#prestige-classes" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: the prestige class pages on the SRD (<a href="https://www.d20pfsrd.com/classes/prestige-classes/core-rulebook/loremaster/" rel="noopener">Loremaster</a>,
+<a href="https://www.d20pfsrd.com/classes/prestige-classes/core-rulebook/mystic-theurge/" rel="noopener">Mystic Theurge</a>,
+<a href="https://www.d20pfsrd.com/classes/prestige-classes/core-rulebook/arcane-trickster/" rel="noopener">Arcane Trickster</a>,
+<a href="https://www.d20pfsrd.com/classes/prestige-classes/core-rulebook/eldritch-knight/" rel="noopener">Eldritch Knight</a>,
+<a href="https://www.d20pfsrd.com/classes/prestige-classes/core-rulebook/dragon-disciple/" rel="noopener">Dragon Disciple</a>,
+<a href="https://aonprd.com/PrestigeClassesDisplay.aspx?ItemName=Hellknight%20Signifer" rel="noopener">Hellknight Signifier</a> and
+<a href="https://aonprd.com/PrestigeClassesDisplay.aspx?ItemName=Winter%20Witch" rel="noopener">Winter Witch</a>). The Mesmerist is treated the same way.</p>
+<p>The game files every spellbook that is not arcane as divine when it checks a prestige class (the check only compares
+"arcane or not"), so a Psychic or Mesmerist met the "divine" half of every requirement that asks for spells of both
+traditions, and then got no spell progression, because none of the prestige classes had an entry for our books. Psychic
+spellcasting is neither arcane nor divine. Each class was decided from what its SRD requirement asks for.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Prestige class</th>
+<th>SRD requirement</th>
+<th>Psychic and Mesmerist</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Loremaster</td>
+<td>Spells: "Able to cast seven different divination spells, one of which must be 3rd level or higher." Skills: Knowledge (any two) 7 ranks. Feats: any three metamagic or item creation feats and Skill Focus (Knowledge). Advancement: "the character gains new spells per day as if he had also gained a level in a spellcasting class"</td>
+<td>Allowed. Each level adds a level of Psychic or Mesmerist spellcasting.</td>
+<td>Entries for both books in the Loremaster spellbook selection (Content/Psychic/Prestige, Content/Mesmerist/Prestige), built like the game's divine entries and needing 3rd-level spells in the class. The game asks for 3rd-level spells of either tradition and not for seven divination spells; that is the game's.</td>
+</tr>
+<tr>
+<td>Hellknight Signifier</td>
+<td>Spells: "Able to cast 3rd-level spells." Feats: Arcane Armor Training or Warrior Priest. Skills: Intimidate 2, Knowledge (planes) 5, Spellcraft 5. Lawful.</td>
+<td>Allowed. Each level adds a level of Psychic or Mesmerist spellcasting.</td>
+<td>Entries for both books in the Signifier spellbook selection. The game's Arcane Armor Training asks only for Intelligence 3, so the feat requirement is met; the skills are Knowledge (arcana), Knowledge (world) and Persuasion in the game.</td>
+</tr>
+<tr>
+<td>Mystic Theurge</td>
+<td>Spells: "Able to cast 2nd-level divine spells and 2nd-level arcane spells." Skills: Knowledge (arcana) 3, Knowledge (religion) 3</td>
+<td>Closed. A psychic spellbook is neither, so it counts for neither half.</td>
+<td>A Harmony patch on the divine half of the class prerequisite (below). A wizard with a psychic level, or a Psychic alone, no longer qualifies; a wizard with a cleric still does.</td>
+</tr>
+<tr>
+<td>Arcane Trickster</td>
+<td>Spells: "Ability to cast mage hand and at least one arcane spell of 2nd level or higher."</td>
+<td>Closed.</td>
+<td>Nothing to change: the game's check asks for an arcane book, and ours is not arcane.</td>
+</tr>
+<tr>
+<td>Eldritch Knight</td>
+<td>Spells: "Able to cast 3rd-level arcane spells."</td>
+<td>Closed.</td>
+<td>As Arcane Trickster.</td>
+</tr>
+<tr>
+<td>Dragon Disciple</td>
+<td>Spellcasting: "Ability to cast 1st-level arcane spells without preparation."</td>
+<td>Closed.</td>
+<td>As Arcane Trickster.</td>
+</tr>
+<tr>
+<td>Winter Witch</td>
+<td>Spells: "Able to cast at least three different spells with the cold descriptor, one of which must be of 3rd level or higher." Special: "Must have a patron and the ice magic class feature."</td>
+<td>Closed.</td>
+<td>Nothing to change: the game also asks for the winter patron (or the frost spirit, or the winter child domain), which a Psychic cannot have. Its spellbook entries are the witch's only.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The other prestige classes in the game (Assassin, Duelist, Hellknight, Stalwart Defender, Student of War, Swordlord)
+advance no spellcasting. Wrath has no Golden Legend class, and the mythic paths are outside this page.</p>
+<p>The patch (src/KitchenSink/Occult/PrestigePrerequisites.cs, approved by the user 2026-12-19) is a postfix on
+PrerequisiteCasterTypeSpellLevel.CheckInternal. It changes a result only from true to false, only for the divine check
+(not arcane) and only on the Mystic Theurge class blueprint, and then asks again with psychic books left out. Every
+other use of the check (Loremaster, Hellknight Signifier, Winter Witch, the Warrior Priest feat, the mythic feats) is
+unchanged. The class screen still shows the level of our book as the current value on the Theurge's divine line.</p>
+<p>Tests: PsychicPrestigeTests.</p>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

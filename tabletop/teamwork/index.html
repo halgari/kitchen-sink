@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teamwork feats • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Teamwork feats.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/teamwork/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Teamwork feats • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Teamwork feats.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/teamwork/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#rules-that-apply-everywhere">Rules that apply everywhere</a></li><li><a href="#coordinated-shot">Coordinated Shot</a></li><li><a href="#courage-in-numbers">Courage in Numbers</a></li><li><a href="#improved-back-to-back">Improved Back to Back</a></li><li><a href="#improved-outflank">Improved Outflank</a></li><li><a href="#lastwall-phalanx">Lastwall Phalanx</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Teamwork feats</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../feats/">Feats</a></li></ul></aside>
+<p class="lede">A review sheet. For the teamwork feats Coordinated Shot, Courage in Numbers, Improved Back to Back, Improved Outflank
+and Lastwall Phalanx, and the sharing of those feats through the game's tactician features, it lists each place the mod
+differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON and code in src/KitchenSink and the AoN pages linked in each section.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Improved Outflank counts you as flanking whenever you and a partner both threaten the foe, because Wrath's flanking
+      is not positional.</li>
+<li>Improved Back to Back protects against the creatures engaging each partner that was flanked and adjacent when it was
+      used, because flanking is not positional.</li>
+<li>Coordinated Shot's partner flanking is the game's real time flanking: the partner must threaten the foe and be
+      attacking it.</li>
+</ol>
+<h2 id="rules-that-apply-everywhere">Rules that apply everywhere<a class="anchor" href="#rules-that-apply-everywhere" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adjacent</td>
+<td>Squares next to you</td>
+<td>Within 5 feet, measured the game's way (GameHelper.GetTargetsAround: the other creature's size counts, line of sight needed)</td>
+<td>Game</td>
+<td>The game's Back to Back and Shake It Off measure it the same way.</td>
+</tr>
+<tr>
+<td>Threatening</td>
+<td>The foe is in your reach</td>
+<td>The game counts you among the foe's engagers (UnitCombatState.EngagedBy)</td>
+<td>Game</td>
+<td>Engagement is the game's threat: it decides attacks of opportunity too.</td>
+</tr>
+<tr>
+<td>Flanking</td>
+<td>Attackers on opposite sides</td>
+<td>The game's flanked state: engaged by two or more (in real time, two or more whose commands target the foe)</td>
+<td>Game</td>
+<td>Wrath's flanking is not positional.</td>
+</tr>
+<tr>
+<td>Partner</td>
+<td>An ally who has the feat</td>
+<td>A creature other than you, not your enemy, that has the feat; with Solo Tactics every ally counts</td>
+<td>Game</td>
+<td>As the game's Back to Back, Outflank and Shake It Off read it.</td>
+</tr>
+<tr>
+<td>Sharing</td>
+<td>Cavalier tactician and similar grant a feat for some rounds</td>
+<td>The game's own sharing: our share buffs are listed on its tactician abilities, its Forester and Vanguard tactician variants and Pack Rager's raging tactician copies are made for our feats, and the feats are on its share-everything lists</td>
+<td>Game</td>
+<td>No new sharing system.</td>
+</tr>
+<tr>
+<td>Share buff on the feat's owner</td>
+<td>Not a tabletop rule</td>
+<td>Each feat gives its owner its own share buff unless he already has it</td>
+<td>Game</td>
+<td>The game's Outflank adds its share buff with a plain AddFacts; doing the same would make a shared copy permanent (see the design note).</td>
+</tr>
+<tr>
+<td>Cover</td>
+<td>Coordinated Shot and others mention cover</td>
+<td>Ignored</td>
+<td>Game</td>
+<td>Wrath has no cover.</td>
+</tr>
+<tr>
+<td>Iterative attacks</td>
+<td>Each attack of a full attack checks the conditions again</td>
+<td>Each attack reads the game's engagement as it is made</td>
+<td>Game</td>
+<td>Observed in the in-game scene (teamwork.json, per-attack report): at the first attack the party was in combat and the bandit's engagers were the fighter and Sosiel; about 3 seconds later, at the second attack, the party was out of combat and the bandit had no engagers at all, the attacker included, so the second attack lost Improved Outflank's flanking and Coordinated Shot, and the shooting into melee penalty with them. The scene's target cannot act and never joins combat, so the game ends the party's combat after the first round and clears every engagement. Against an enemy that fights, combat and engagement go on; the scene checks only the first attack.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="coordinated-shot">Coordinated Shot<a class="anchor" href="#coordinated-shot" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Coordinated%20Shot" rel="noopener">Coordinated Shot</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Partner flanking</td>
+<td>The ally is flanking the opponent</td>
+<td>The opponent is flanked, the ally threatens it and, in real time, is attacking it</td>
+<td>Game</td>
+<td>The game's real time flanking counts only engagers attacking the foe.</td>
+</tr>
+<tr>
+<td>Several partners</td>
+<td>One bonus</td>
+<td>The best bonus of all partners, +1 or +2, never added together</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Bonus type</td>
+<td>Untyped</td>
+<td>Untyped, stacking</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="courage-in-numbers">Courage in Numbers<a class="anchor" href="#courage-in-numbers" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Courage%20in%20Numbers" rel="noopener">Courage in Numbers</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fear</td>
+<td>Saves against fear</td>
+<td>Saves against effects with the game's Fear descriptor</td>
+<td>Game</td>
+<td>As the game's own fear save bonuses read it.</td>
+</tr>
+<tr>
+<td>Mythic casters</td>
+<td>Not a tabletop rule</td>
+<td>Halved against a caster whose mythic power halves resistances</td>
+<td>Game</td>
+<td>The game's own descriptor save bonuses are halved the same way.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="improved-back-to-back">Improved Back to Back<a class="anchor" href="#improved-back-to-back" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Improved%20Back%20to%20Back" rel="noopener">Improved Back to Back</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Use</td>
+<td>Swift action while adjacent to a flanked ally with the feat</td>
+<td>The ability can be used only then, so the action is never spent for nothing</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>Until the start of your next turn</td>
+<td>1 round</td>
+<td>Game</td>
+<td>The game's round.</td>
+</tr>
+<tr>
+<td>Who it protects against</td>
+<td>The creatures flanking that ally</td>
+<td>The creatures engaging each partner that was flanked and adjacent when it was used, while that partner is still flanked</td>
+<td>Game</td>
+<td>Flanking is not positional, so the flankers are the partner's engagers.</td>
+</tr>
+<tr>
+<td>Bonus type</td>
+<td>Untyped</td>
+<td>Untyped</td>
+<td>SRD</td>
+<td>As the game's Back to Back.</td>
+</tr>
+<tr>
+<td>Feat type</td>
+<td>Teamwork</td>
+<td>Teamwork only: not a combat feat, so not on the fighter's or other combat bonus feat lists</td>
+<td>SRD</td>
+<td>AoN lists it as Improved Back to Back (Teamwork).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="improved-outflank">Improved Outflank<a class="anchor" href="#improved-outflank" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Improved%20Outflank" rel="noopener">Improved Outflank</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it does</td>
+<td>Flank from any square adjacent to the foe, not only the opposite one</td>
+<td>You flank a foe whenever you and a partner both threaten it, even when the game would not count it as flanked</td>
+<td>Game</td>
+<td>Wrath has no flanking geometry. The case the feat changes is a partner who threatens the foe but attacks something else, which the game's real time rule does not count.</td>
+</tr>
+<tr>
+<td>Effects of flanking</td>
+<td>Flanking bonus, sneak attack, and anything that needs flanking</td>
+<td>The game's +2 flanking bonus on your melee attacks, sneak attack on a hit, and Outflank's extra +2 when both have Outflank</td>
+<td>Game</td>
+<td>Outflank's own component only reads the game's flanked state, so ours adds its bonus in that case. Other abilities that read the game's flanked state do not see it.</td>
+</tr>
+<tr>
+<td>Attacks</td>
+<td>Melee</td>
+<td>Melee weapon attacks</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lastwall-phalanx">Lastwall Phalanx<a class="anchor" href="#lastwall-phalanx" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Lastwall%20Phalanx" rel="noopener">Lastwall Phalanx</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Saves</td>
+<td>Against the spells and abilities of evil creatures</td>
+<td>Against effects whose caster is evil (not your own)</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Prerequisite</td>
+<td>Any good alignment</td>
+<td>Any good alignment</td>
+<td>SRD</td>
+<td>Lastwall is a Golarion order; the feat has no other tie to it.</td>
+</tr>
+<tr>
+<td>Bonus type</td>
+<td>Sacred</td>
+<td>Sacred: does not stack with other sacred bonuses</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

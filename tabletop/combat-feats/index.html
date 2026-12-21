@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combat feats and other feats • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Combat feats and other feats.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/combat-feats/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Combat feats and other feats • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Combat feats and other feats.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/combat-feats/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#dazing-assault-and-stunning-assault">Dazing Assault and Stunning Assault</a></li><li><a href="#devastating-strike">Devastating Strike</a></li><li><a href="#riving-strike">Riving Strike</a></li><li><a href="#two-weapon-rend">Two-Weapon Rend</a></li><li><a href="#raging-vitality">Raging Vitality</a></li><li><a href="#sacred-summons">Sacred Summons</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Combat feats and other feats</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../feats/">Feats</a></li></ul></aside>
+<p class="lede">A review sheet. For Dazing Assault, Stunning Assault, Devastating Strike, Riving Strike, Two-Weapon Rend, Raging
+Vitality and Sacred Summons, it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads
+an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON and code in src/KitchenSink and the AoN pages linked in each section.</p>
+<h2 id="dazing-assault-and-stunning-assault">Dazing Assault and Stunning Assault<a class="anchor" href="#dazing-assault-and-stunning-assault" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Dazing%20Assault" rel="noopener">Dazing Assault</a>,
+<a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Stunning%20Assault" rel="noopener">Stunning Assault</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Choosing to use it</td>
+<td>Declared before the attack roll</td>
+<td>A switch on the action bar: turn it on or off before you attack</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>1 round (until your next turn)</td>
+<td>1 round</td>
+<td>Game</td>
+<td>The game's round.</td>
+</tr>
+<tr>
+<td>Save</td>
+<td>Fortitude, DC 10 + your base attack bonus</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Dazed</td>
+<td>A dazed creature takes no actions but has no penalty to AC</td>
+<td>The game's dazed condition, which is not mind-affecting here</td>
+<td>Game</td>
+<td>The game's own Daze spell is mind-affecting; the feat's is not.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="devastating-strike">Devastating Strike<a class="anchor" href="#devastating-strike" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Devastating%20Strike" rel="noopener">Devastating Strike</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bonus</td>
+<td>+2 on each extra weapon damage dice roll from Vital Strike, Improved Vital Strike and Greater Vital Strike, +6 at most, multiplied on a critical hit</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="riving-strike">Riving Strike<a class="anchor" href="#riving-strike" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Riving%20Strike" rel="noopener">Riving Strike</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Duration</td>
+<td>1 round</td>
+<td>1 round</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Prerequisite</td>
+<td>Arcane Strike, the ability to cast arcane spells</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="two-weapon-rend">Two-Weapon Rend<a class="anchor" href="#two-weapon-rend" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Two-Weapon%20Rend" rel="noopener">Two-Weapon Rend</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Extra damage</td>
+<td>1d10 plus 1.5 times your Strength modifier, once each round, when both hands hit</td>
+<td>Same, the round being the game's 6 seconds</td>
+<td>SRD</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="raging-vitality">Raging Vitality<a class="anchor" href="#raging-vitality" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Raging%20Vitality" rel="noopener">Raging Vitality</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bonus</td>
+<td>The morale bonus to Constitution from rage increases by 2</td>
+<td>A separate +2 morale bonus to Constitution while you are raging, which adds to the rage's own</td>
+<td>Game</td>
+<td>The game's morale bonuses of one kind do not stack, so the feat's bonus is kept apart from the rage's. The total is the same, +2.</td>
+</tr>
+<tr>
+<td>Raging while unconscious</td>
+<td>Your rage does not end if you fall unconscious</td>
+<td>Not built</td>
+<td>Game</td>
+<td>The game ends a rage on unconsciousness and has no rule to keep it.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sacred-summons">Sacred Summons<a class="anchor" href="#sacred-summons" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/FeatDisplay.aspx?ItemName=Sacred%20Summons" rel="noopener">Sacred Summons</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prerequisite</td>
+<td>The aura class feature and the ability to cast summon monster</td>
+<td>A level of cleric, warpriest or paladin and 5 ranks in Lore (Religion)</td>
+<td>Game</td>
+<td>Wrath has no aura class feature to test.</td>
+</tr>
+<tr>
+<td>Which summons</td>
+<td>Creatures whose alignment subtype or subtypes exactly match your aura</td>
+<td>Every summon monster spell, including the creature choices Kitchen Sink adds to summon monster II to IX</td>
+<td>Our choice</td>
+<td>The game's summoned creatures have no aura to match.</td>
+</tr>
+<tr>
+<td>Metamagic</td>
+<td>Not stated</td>
+<td>A spontaneous caster who applies metamagic still takes a full round</td>
+<td>SRD</td>
+<td>As spontaneous casting with metamagic always does.</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

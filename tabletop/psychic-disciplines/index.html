@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The psychic disciplines • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. The psychic disciplines.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/psychic-disciplines/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="The psychic disciplines • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. The psychic disciplines.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/psychic-disciplines/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#bonus-spells">Bonus spells</a></li><li><a href="#powers">Powers</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>The psychic disciplines</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../classes/">Classes</a></li></ul></aside>
+<p class="lede">This page lists each place nine of the ten psychic disciplines (Enlightenment, Faith, Ferocity, Pain, Psychedelia, Self-Perfection, Sorrow, Tranquility and Warp) differ from the Pathfinder SRD (Archives of Nethys), or read an unclear rule one way. The class, the phrenic pool and the Abomination discipline are in psychic-tabletop-differences.md.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Bonus spells that the game lacks give nothing. Where a discipline's bonus spell does not exist in Wrath and no in-game spell is a fair match, the slot stays empty (clairaudience/clairvoyance, time stop, maze, imprisonment and others, listed below). The slot stays empty until the game has the spell.</li>
+<li>Stand-in bonus spells. Where the spell is missing but an in-game spell has the same role, that spell takes the slot (listed below). Each is one data line to change.</li>
+<li>Rift Reach makes the psychic's reach longer for the duration, as long as she holds no two-handed weapon (one hand goes through the rent). The tabletop opens a rent that one arm reaches through, with its own armor class, which collapses when she moves. Wrath can't place a rent, so the whole body's reach grows.</li>
+<li>Fortress of Sorrow has no demiplane. Wrath can't hold one, so the psychic withdraws where she stands: she can't be targeted, move or take standard actions until she returns.</li>
+<li>Despair, Mental Placidity, Turn Aside and Patient Insight pay or apply automatically. Wrath has no immediate action in the middle of a roll, so these take the form of a ready action or a toggle that fires on the next matching roll.</li>
+<li>Hallucinogenic Aura has no antidote. Wrath has no crafting that could brew one.</li>
+<li>Empty Mind removes one condition per use (the most severe). The tabletop text can be read as removing all of them.</li>
+</ol>
+<h2 id="bonus-spells">Bonus spells<a class="anchor" href="#bonus-spells" title="Link to this heading">¶</a></h2>
+<p>The bonus spells use their own component (BonusSpellKnown) instead of the game's AddKnownSpell. A discipline gives its bonus spell at the same level that opens that spell level, and the game applies the discipline's features before it grows the spellbook, so AddKnownSpell finds the book unable to cast the level and adds nothing; the game then depends on the level-up screen's completion event. BonusSpellKnown adds the spell when the feature is applied and again on level gain and on that event.</p>
+<p>Each discipline gives one extra spell known at 1st level and every even level from 4th (spell levels 1 to 9). Stand-ins take the place of a spell Wrath does not have. An empty slot gives no spell.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Discipline</th>
+<th>Spell level</th>
+<th>Tabletop spell</th>
+<th>In Kitchen Sink</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Enlightenment</td>
+<td>1</td>
+<td>acute senses</td>
+<td>built: Acute Senses, a Kitchen Sink spell. It is on the psychic list at 2nd level as the tabletop has it, and the discipline gives it as its 1st-level spell</td>
+</tr>
+<tr>
+<td>Enlightenment</td>
+<td>2</td>
+<td>identify</td>
+<td>stand-in: owl's wisdom. Kept: identify works like detect magic and adds a Spellcraft bonus to identify magic items, and Wrath has no magic aura sense and no item identification check</td>
+</tr>
+<tr>
+<td>Enlightenment</td>
+<td>3</td>
+<td>clairaudience/clairvoyance</td>
+<td>no spell. Kept empty: clairaudience/clairvoyance is divination at a distance, which Wrath has no system for</td>
+</tr>
+<tr>
+<td>Enlightenment</td>
+<td>6</td>
+<td>greater arcane sight</td>
+<td>stand-in: true seeing. Kept: greater arcane sight shows magic auras and the school and strength of each, which Wrath cannot show; true seeing is the closest sight spell</td>
+</tr>
+<tr>
+<td>Faith</td>
+<td>4</td>
+<td>guardian of faith</td>
+<td>built: Guardian of Faith, a Kitchen Sink spell (cleric, oracle, paladin and warpriest 4). It is not on the psychic list, as the tabletop has it</td>
+</tr>
+<tr>
+<td>Faith</td>
+<td>5</td>
+<td>commune</td>
+<td>stand-in: flame strike. Kept: commune asks a deity questions and Wrath has no such system</td>
+</tr>
+<tr>
+<td>Faith</td>
+<td>6</td>
+<td>psychic surgery</td>
+<td>built: Psychic Surgery, a Kitchen Sink spell (mesmerist 5, psychic 6)</td>
+</tr>
+<tr>
+<td>Faith</td>
+<td>7</td>
+<td>greater scrying</td>
+<td>stand-in: restoration, greater. Kept: greater scrying watches a creature at a distance, which Wrath has no system for</td>
+</tr>
+<tr>
+<td>Faith</td>
+<td>8</td>
+<td>greater planar ally</td>
+<td>stand-in: holy word. Kept: greater planar ally calls an outsider and bargains for its service, which Wrath has no system for</td>
+</tr>
+<tr>
+<td>Faith</td>
+<td>9</td>
+<td>miracle</td>
+<td>stand-in: heal, mass. Kept: miracle copies any spell of 8th level or lower or grants a wish-like effect, which Wrath has no system for</td>
+</tr>
+<tr>
+<td>Ferocity</td>
+<td>1</td>
+<td>anticipate peril</td>
+<td>built: Anticipate Peril, a Kitchen Sink spell (an insight bonus on the first initiative check)</td>
+</tr>
+<tr>
+<td>Ferocity</td>
+<td>7</td>
+<td>greater arcane sight</td>
+<td>stand-in: true seeing. Kept, as for Enlightenment</td>
+</tr>
+<tr>
+<td>Pain</td>
+<td>1</td>
+<td>persuasive goad</td>
+<td>built: Persuasive Goad, a Kitchen Sink spell (inquisitor 1). It is not on the psychic list</td>
+</tr>
+<tr>
+<td>Pain</td>
+<td>2</td>
+<td>pain strike</td>
+<td>built: Pain Strike, a Kitchen Sink spell (psychic 2, wizard 3, witch 3, bloodrager 3)</td>
+</tr>
+<tr>
+<td>Pain</td>
+<td>4</td>
+<td>pain strike, mass</td>
+<td>built: Pain Strike, Mass, a Kitchen Sink spell (psychic 4, wizard 5, witch 5)</td>
+</tr>
+<tr>
+<td>Pain</td>
+<td>5</td>
+<td>synapse overload</td>
+<td>built: Synapse Overload, a Kitchen Sink spell (mesmerist 4, psychic 5)</td>
+</tr>
+<tr>
+<td>Pain</td>
+<td>6</td>
+<td>mass inflict pain</td>
+<td>built: Inflict Pain, Mass, a Kitchen Sink spell (inquisitor 5, mesmerist 5, psychic 6, wizard 7, witch 7)</td>
+</tr>
+<tr>
+<td>Pain</td>
+<td>9</td>
+<td>suffocation, mass</td>
+<td>built: Suffocation, Mass, a Kitchen Sink spell (psychic 9, wizard 9, witch 9)</td>
+</tr>
+<tr>
+<td>Psychedelia</td>
+<td>1</td>
+<td>polypurpose panacea</td>
+<td>stand-in: hypnotism (most of the panacea options are social or rest effects Wrath has no system for)</td>
+</tr>
+<tr>
+<td>Psychedelia</td>
+<td>2</td>
+<td>mad hallucination</td>
+<td>Kitchen Sink spell: mad hallucination</td>
+</tr>
+<tr>
+<td>Psychedelia</td>
+<td>3</td>
+<td>synesthesia</td>
+<td>Kitchen Sink spell: synesthesia</td>
+</tr>
+<tr>
+<td>Psychedelia</td>
+<td>5</td>
+<td>mirage arcana</td>
+<td>stand-in: cloak of dreams (a terrain illusion needs terrain Wrath cannot rewrite)</td>
+</tr>
+<tr>
+<td>Psychedelia</td>
+<td>9</td>
+<td>astral projection</td>
+<td>stand-in: overwhelming presence (astral projection is planar travel)</td>
+</tr>
+<tr>
+<td>Self-Perfection</td>
+<td>7</td>
+<td>ethereal jaunt</td>
+<td>stand-in: heroism, greater (ethereal jaunt is planar travel)</td>
+</tr>
+<tr>
+<td>Self-Perfection</td>
+<td>9</td>
+<td>akashic form</td>
+<td>stand-in: foresight (no clean hook for returning from death with stored hit points)</td>
+</tr>
+<tr>
+<td>Sorrow</td>
+<td>1</td>
+<td>sanctuary</td>
+<td>no spell: sanctuary is not in the game (Wrath has only a settlement building of that name)</td>
+</tr>
+<tr>
+<td>Sorrow</td>
+<td>2</td>
+<td>silence</td>
+<td>Kitchen Sink spell: silence</td>
+</tr>
+<tr>
+<td>Sorrow</td>
+<td>3</td>
+<td>nondetection</td>
+<td>stand-in: bestow curse (nondetection protects against divination, which Wrath lacks)</td>
+</tr>
+<tr>
+<td>Sorrow</td>
+<td>7</td>
+<td>sequester</td>
+<td>stand-in: power word blind (sequester is a divination shield with no divination to block)</td>
+</tr>
+<tr>
+<td>Sorrow</td>
+<td>8</td>
+<td>maze</td>
+<td>no spell: maze is not in the game</td>
+</tr>
+<tr>
+<td>Sorrow</td>
+<td>9</td>
+<td>imprisonment</td>
+<td>no spell: imprisonment is not in the game</td>
+</tr>
+<tr>
+<td>Tranquility</td>
+<td>1</td>
+<td>telempathic projection</td>
+<td>stand-in: remove fear (attitude shifts have no system in Wrath)</td>
+</tr>
+<tr>
+<td>Tranquility</td>
+<td>2</td>
+<td>silence</td>
+<td>Kitchen Sink spell: silence</td>
+</tr>
+<tr>
+<td>Tranquility</td>
+<td>3</td>
+<td>mantle of calm</td>
+<td>stand-in: blessing of luck and resolve (mantle of calm needs custom rage ending rules)</td>
+</tr>
+<tr>
+<td>Tranquility</td>
+<td>4</td>
+<td>daze, mass</td>
+<td>Kitchen Sink spell: daze, mass</td>
+</tr>
+<tr>
+<td>Tranquility</td>
+<td>6</td>
+<td>psychic surgery</td>
+<td>Kitchen Sink spell: psychic surgery</td>
+</tr>
+<tr>
+<td>Tranquility</td>
+<td>9</td>
+<td>time stop</td>
+<td>no spell: time stop is not in the game (the game's time stop is a boss only ability)</td>
+</tr>
+<tr>
+<td>Warp</td>
+<td>1</td>
+<td>entropic shield</td>
+<td>Kitchen Sink spell: entropic shield</td>
+</tr>
+<tr>
+<td>Warp</td>
+<td>2</td>
+<td>apport object</td>
+<td>stand-in: expeditious retreat (moving objects at a distance is out of combat only)</td>
+</tr>
+<tr>
+<td>Warp</td>
+<td>6</td>
+<td>ethereal jaunt</td>
+<td>no spell: ethereal jaunt is planar travel, which Wrath has no system for</td>
+</tr>
+<tr>
+<td>Warp</td>
+<td>7</td>
+<td>teleport, greater</td>
+<td>no spell: the game has no greater teleport</td>
+</tr>
+<tr>
+<td>Warp</td>
+<td>8</td>
+<td>dimensional lock</td>
+<td>Kitchen Sink spell: dimensional lock</td>
+</tr>
+<tr>
+<td>Warp</td>
+<td>9</td>
+<td>interplanetary teleport</td>
+<td>no spell: interplanetary teleport is planar travel, which the game does not have</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="powers">Powers<a class="anchor" href="#powers" title="Link to this heading">¶</a></h2>
+<h3 id="enlightenment-wisdom">Enlightenment (Wisdom)<a class="anchor" href="#enlightenment-wisdom" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Expanded Awareness: blindsense 10 feet, from 11th level also thoughtsense 20 feet, from 15th level lifesense 60 feet, as a move action for 1 round per psychic level, Wisdom modifier times a day. Darkvision, low-light vision, scent and see in darkness are dropped, since Wrath has no such senses. Thoughtsense also senses mindless creatures (Game). Lifesense uses 60 feet because the Archives of Nethys text gives no range (SRD).</li>
+<li>Patient Insight: a toggle. While it is on, each Knowledge (arcana), Knowledge (world), Lore (nature), Lore (religion) or Perception check costs 1 phrenic pool point and is rolled twice, taking the better roll. Wrath has no Heal, Sense Motive or Survival skill; Perception stands in for the last two (Game). The point is paid automatically instead of by choice (Our choice).</li>
+<li>Focused Trance: a standard action (the text gives none) lasting 1d6 rounds, with Wisdom modifier uses a day. A bonus equal to the psychic level on saves against sonic effects and gaze attacks, and no standard actions during the trance. Swift and free actions stay open (Game). The +20 bonus goes to the next Knowledge check within 10 minutes, since Wrath has no Appraise skill and the check cannot be timed to the trance's end.</li>
+<li>Empty Mind: a free action for 1 phrenic pool point removes the most severe of stunned, confused, blinded, dazed and staggered. Wrath has no deafened condition, so that part is dropped. One condition per use (Our choice). A stunned psychic cannot act in Wrath, so it cannot be used while stunned (Game).</li>
+</ul>
+<h3 id="faith-wisdom">Faith (Wisdom)<a class="anchor" href="#faith-wisdom" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Deity: dropped. Wrath picks a deity separately, and nothing cheap exposes the alignment check, so there is no alignment lock.</li>
+<li>Divine Energy: a choice of positive energy (good or neutral) or negative energy (evil or neutral). The cleric's cure or inflict spells, including the mass spells, convert from the psychic's spell slots, one spell level per day each until rest. Each conversion gives 1 phrenic pool point back, up to the Wisdom modifier a day. The rule that the converted spells do not count against the psychic list is not modelled (Game).</li>
+<li>Resilience of the Faithful: a resistance bonus on all saves, +2 at 5th level and +1 for every 5 levels beyond (+5 at 20th).</li>
+<li>Prayer Aura: a toggle, psychic level rounds a day. Allies in the aura get a +1 luck bonus on attack rolls, damage rolls, saves and skill checks and enemies a -1 penalty. Enemies of an opposed alignment get -2 in all, and it does not grow for a second axis. The aura starts only once combat has begun, and one round of the pool is spent each round (Game).</li>
+</ul>
+<h3 id="ferocity-wisdom">Ferocity (Wisdom)<a class="anchor" href="#ferocity-wisdom" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Enhanced Senses: scent is dropped (Game). For 1 pool point as a standard action, blindsense 30 feet for 10 rounds (a minute). From 11th level blindsense is always on and the ability gives blindsight 30 feet.</li>
+<li>Survival Instinct: the Wisdom bonus (minimum +1) is added to the death threshold. The bonus on Constitution checks to stabilize is dropped, since Wrath rolls no such checks.</li>
+<li>Ferocity: the game's ferocity feature, with +4 morale on Strength and Dexterity and +2 morale on Fortitude saves at 0 or fewer hit points. From 8th level the psychic is not staggered at 0 or fewer hit points. Automatic stabilization does nothing, since Wrath's ferocity has no bleeding.</li>
+<li>Primal Fury: a toggle, psychic level rounds a day, on a copy of the transformation spell's effect. The psychic is fatigued for twice the rounds used afterwards, cannot start it while fatigued or exhausted, and falling unconscious ends it. It starts only in combat. The tabletop text makes it function as transformation with exceptions that do not include casting, so the ban on spellcasting stays (SRD).</li>
+</ul>
+<h3 id="pain-charisma">Pain (Charisma)<a class="anchor" href="#pain-charisma" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Painful Reminder: a swift action, 3 + Charisma modifier times a day, on an enemy that a spell of the psychic damaged within the last 2 rounds (Wrath has no turn log to track "since the start of your previous turn"). 1d6 nonlethal damage, 2d6 from 8th level and 3d6 from 15th level.</li>
+<li>Power from Pain: a reminder that deals at least 5 damage gives 1 pool point back, up to the Wisdom modifier a day (as the text says). Nothing happens when the pool is full.</li>
+<li>Live On: lay on hands on yourself, as a paladin of psychic level minus 3, with its own resource (half that level + Charisma modifier, at least 1), stacking with other sources. The game's mercies need paladin class levels, so five mercy choices at 6th, 9th, 12th, 15th and 18th level offer the mercies of that tier (fatigued, shaken, sickened; then dazed, diseased, staggered; then confused, cursed, exhausted, frightened, nauseated, poisoned; then blinded, paralyzed, stunned). The rule that frightened needs shaken and exhausted needs fatigued is dropped. Mercy dispel checks use the full caster level.</li>
+<li>Agonizing Wound: five toggles. When a spell damages a creature, it becomes frightened or sickened for Charisma modifier rounds (1 use), or dazed, nauseated or panicked for 1 round (2 uses), Will negates. The uses are spent only if the condition goes on. It affects one creature per spell: the first creature the spell damages that the condition can affect. A creature the spell killed, or one immune to the condition, is skipped and the next one is tried. The save DC is 10 + half the psychic level + Charisma modifier (the text gives none). Panicked is Wrath's cowering.</li>
+</ul>
+<h3 id="psychedelia-wisdom">Psychedelia (Wisdom)<a class="anchor" href="#psychedelia-wisdom" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Drug Resistance: dropped, Wrath has no drugs.</li>
+<li>Cognatogen: once a day, 1 minute (10 rounds) per psychic level, +4 alchemical to Intelligence, Wisdom or Charisma, a -2 alchemical penalty to Strength, Dexterity or Constitution respectively, +2 natural armor, and 2 ability damage to the penalized score when it ends. Only psychic levels count, since the alchemist's discoveries do not carry over.</li>
+<li>Warped Brain: when the psychic makes a save against a hostile mind-affecting spell or ability, its source makes a Will save (DC 10 + half the psychic level + Wisdom modifier) or is nauseated for 1 round, even if the psychic saves. Once per cast. An effect with no save does not trigger it, and the nausea is not itself mind-affecting.</li>
+<li>Hallucinogenic Aura: a 30 foot aura. Each creature that is not a psychic, allies included, makes a Will save (same DC) when it enters and each round, or is confused for 1d4 rounds. A creature that passes is immune for 24 hours. A creature that fails is not asked to save again while confused and is immune for 24 hours once the confusion ends. The antidote is dropped.</li>
+</ul>
+<h3 id="self-perfection-wisdom">Self-Perfection (Wisdom)<a class="anchor" href="#self-perfection-wisdom" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Perfected Body: the Wisdom bonus to AC (and so to CMD, touch AC and flat-footed AC) while wearing no armor, carrying no shield, with a light load and not helpless or immobilized.</li>
+<li>Physical Push: a toggle, Wisdom modifier uses a day. The Wisdom bonus on Athletics, Mobility, Stealth and Thievery checks, which are the Wrath checks based on Strength, Dexterity and Constitution (Game). A success gives 1 pool point back. A use is spent on a failed check too.</li>
+<li>Bodily Purge: 3 d8 dice, plus 1 for every 2 levels beyond 5th. As a standard action, heal that many d8 (variants for 1 to 10 dice). 2 dice cast lesser restoration. From 7th level, 3 dice cast neutralize poison, remove disease or restoration, and 4 dice cast restoration that also removes a permanent negative level. Each is a copy of the game's spell with the psychic level as caster level.</li>
+<li>Pure Body: immunity to poison and disease.</li>
+</ul>
+<h3 id="sorrow-charisma">Sorrow (Charisma)<a class="anchor" href="#sorrow-charisma" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Numb to the Pain: a morale bonus on saves against mind-affecting effects equal to the Charisma bonus, at most the psychic level.</li>
+<li>Despair: a swift action on an enemy within 30 feet, Charisma modifier times a day. A penalty (-1, +1 for every 6 levels beyond 1st) on the target's next attack roll, fear save or skill check, within 2 rounds. If the roll fails, the psychic gets 1 pool point back. Wrath has no way to act in the middle of a roll, so it is placed ahead of the roll and the use is spent at the cast (Game). It is a mind-affecting emotion effect.</li>
+<li>Wave of Gloom: a standard action that spends a Despair use. Every creature within 30 feet but the psychic, allies included, makes a Will save (DC 10 + half the psychic level + Charisma modifier) or take the same penalty on attacks, fear saves and skill checks for 1d4 minutes. It does not stack with Despair.</li>
+<li>Fortress of Sorrow: 13th level. Once a day, as a free action, the psychic withdraws into her fortress where she stands: she can't be targeted, move or take standard actions. She returns by switching the ability off, or when the party rests. Tabletop makes a permanent demiplane on the Astral Plane that she enters and leaves once a day and cannot share; Wrath has no demiplane (Game).</li>
+</ul>
+<h3 id="tranquility-wisdom">Tranquility (Wisdom)<a class="anchor" href="#tranquility-wisdom" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Mental Placidity: Wisdom modifier times a day. A ready action that lasts 1 minute and is spent on the next Will save: +2, or +4 against enchantment. Allies within 30 feet get +1 (+2) on their next save against the same source, if they roll after the psychic within 6 seconds. A success gives 1 pool point back. Wrath has no immediate action in the middle of a save (Game).</li>
+<li>Calming Presence: Wrath has no calm emotions, so it is a spell-like ability, Wisdom modifier times a day, with a 20 foot burst in medium range. Hostile creatures make a Will save (DC 10 + half the psychic level + Intelligence modifier; spell resistance applies) or are calmed for 1 round per psychic level and cannot attack. Damage ends it. It does not suppress morale effects or fear on allies.</li>
+<li>Purge Disquiet: immunity to fear and confusion. As a standard action a willing creature within 30 feet gets the same immunity for 1 round per psychic level, one target at a time. Immunity also blocks new effects, slightly more than suppression (Game). Telepathic contact is not modelled.</li>
+</ul>
+<h3 id="warp-charisma">Warp (Charisma)<a class="anchor" href="#warp-charisma" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Planar Scent: dropped. Wrath has no detect magic system.</li>
+<li>Rift Reach: a move action, 3 + Charisma modifier times a day. For 1 round per psychic level, melee reach grows by 10 feet (20 from 11th level, 30 from 15th level), as long as the psychic holds no two-handed weapon. The whole body reaches, not one arm (see above).</li>
+<li>Turn Aside: Deflect Arrows as a bonus feat, and a toggle that pays 1 pool point on the first ranged attack against the psychic each round, for a +4 deflection bonus to AC against that attack. It covers ranged touch attacks too.</li>
+<li>Sidestep: teleport as a move action, 10 feet per psychic level a day, in four set distances (10, 20, 30 and 40 feet), without provoking attacks of opportunity. The psychic goes alone: bringing willing creatures is dropped. The 5 foot increments are the four set distances.</li>
+</ul>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

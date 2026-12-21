@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slayer archetypes • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Slayer archetypes.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/slayer-archetypes/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Slayer archetypes • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Slayer archetypes.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/slayer-archetypes/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#vanguard">Vanguard</a></li><li><a href="#guerrilla">Guerrilla</a></li><li><a href="#bounty-hunter">Bounty Hunter</a></li><li><a href="#cutthroat">Cutthroat</a></li><li><a href="#bloody-jake">Bloody Jake</a></li><li><a href="#witch-killer">Witch Killer</a></li><li><a href="#grave-warden">Grave Warden</a></li><li><a href="#spiritslayer">Spiritslayer</a></li><li><a href="#pureblade">Pureblade</a></li><li><a href="#sniper">Sniper</a></li><li><a href="#count">Count</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Slayer archetypes</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../archetypes/">Archetypes</a></li></ul></aside>
+<p class="lede">A review sheet for the slayer archetypes in Kitchen Sink: the Vanguard's Lookout, Guerrilla, Bounty Hunter, Cutthroat,
+Bloody Jake, Witch Killer, Grave Warden, Spiritslayer, Pureblade and Sniper. It lists each place the mod differs from the
+Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Slayer, the components in src/KitchenSink/Slayer/SlayerArchetypes.cs
+and src/KitchenSink/Slayer/SlayerArchetypesA.cs, and the AoN pages for each archetype.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<ol>
+<li>Partial archetypes. Only the features the inventory marked implement are built. A slayer feature is replaced only when
+      a built feature replaces it, so each archetype keeps the slayer talent or class feature that an unbuilt feature would
+      have replaced.</li>
+<li>Dirty Trick and Cruel Trick give up every sneak attack die, not a number of dice the player picks. Each die is worth
+      +1 on the combat maneuver check or 1 point of ability damage.</li>
+<li>Incapacitate does not turn the damage nonlethal on a passed save.</li>
+<li>Surprise-round features follow the game's own surprise rounds, in real time and in turn-based combat.</li>
+<li>Witch Killer's Superstitious is a marker feature, and the anti-magic rage powers it unlocks are slayer talent copies
+      that need it. They work all the time, not only while raging. Eater of Magic and Spell Sunder are once per day per 5
+      slayer levels and once per round, as the SRD says for a slayer.</li>
+<li>The game's slayer has no stalker feature, so Death Ward (Grave Warden) and Ghost Slayer (Spiritslayer) replace
+      nothing.</li>
+</ol>
+<h2 id="vanguard">Vanguard<a class="anchor" href="#vanguard" title="Link to this heading">¶</a></h2>
+<p>The game's Vanguard archetype has no feature in place of the slayer's track, so Lookout (Advanced Class Guide) replaces
+nothing. It is a list entry on the game's archetype at 1st level.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Tabletop</th>
+<th>In the mod</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lookout</td>
+<td>Adds half the vanguard's level (minimum 1) to initiative.</td>
+<td>Half the slayer level, minimum 1, a bonus to initiative.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Track</td>
+<td>Replaced in the tabletop archetype.</td>
+<td>The game's archetype never had it, so there is nothing to give up.</td>
+<td>Game</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="guerrilla">Guerrilla<a class="anchor" href="#guerrilla" title="Link to this heading">¶</a></h2>
+<p>Built: Strike First, Strike Last (1st), Astonishing Strike (14th), Improved Astonishing Strike (19th). Quarry (14th) and
+improved quarry (19th) are replaced.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Tabletop</th>
+<th>In the mod</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strike First, Strike Last</td>
+<td>Stealth bonus of half level when motionless, with a smaller sniping penalty. Same bonus to initiative in a surprise round when aware of it.</td>
+<td>The Stealth bonus applies always. The sniping offset is not built, because Stealth has no sniping penalty in the game. The initiative bonus applies when the guerrilla joins a fight not surprised while a foe in it is surprised.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Astonishing Strike</td>
+<td>A sneak attack on a studied target in the surprise round leaves it flat-footed to the guerrilla for a short time.</td>
+<td>The target is flat-footed against the guerrilla for 2 rounds.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Improved Astonishing Strike</td>
+<td>Works in the first round of combat as well.</td>
+<td>The first round is the first round of the turn-based combat, or the first 6 seconds of a real-time fight.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Quick Start</td>
+<td>Not built (rejected in the inventory).</td>
+<td>The slayer talent it replaces stays.</td>
+<td>Our choice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="bounty-hunter">Bounty Hunter<a class="anchor" href="#bounty-hunter" title="Link to this heading">¶</a></h2>
+<p>Built: Dirty Trick (2nd, in place of the 2nd level slayer talent) and Incapacitate (10th, in place of the 10th level
+advanced talent). Weapon and Armor Proficiency and Submission Hold are not built, so the proficiencies and the other
+replaced class features stay.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Tabletop</th>
+<th>In the mod</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dirty Trick</td>
+<td>On a studied target, the slayer gives up sneak attack dice to make a free dirty trick, with a bonus for each die.</td>
+<td>Three toggles, one for each trick (blind, entangle, sicken). The toggle on, a sneak attack on the studied target gives up all its dice and makes the maneuver as a free action with a bonus equal to the dice.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Incapacitate</td>
+<td>An assassinate that leaves the target unconscious for 1d6 rounds on a failed save.</td>
+<td>The assassinate attack with the SRD DC, an unconscious condition for 1d6 rounds on a failed save, and immunity to this slayer's incapacitate for a day on a passed one. The damage is not made nonlethal.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Submission Hold</td>
+<td>Not built (rejected in the inventory).</td>
+<td>Not built.</td>
+<td>Our choice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="cutthroat">Cutthroat<a class="anchor" href="#cutthroat" title="Link to this heading">¶</a></h2>
+<p>Built: Opportune Target (2nd, in place of the 2nd level slayer talent). Street Stalker is not built, and neither are Stab
+and Grab or the changed class skills, so the 6th level talent and the class skill list stay.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Tabletop</th>
+<th>In the mod</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opportune Target</td>
+<td>In the surprise round, study a target as a free action, once a day or so.</td>
+<td>A free action available only in a surprise round the cutthroat acts in. It studies the target. It can be used again after a minute.</td>
+<td>Our choice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="bloody-jake">Bloody Jake<a class="anchor" href="#bloody-jake" title="Link to this heading">¶</a></h2>
+<p>Built: Favored Terrain (1st), Cruel Tricks (1st), Poor Study (1st to 10th), Something's Not Right (8th, swift at 12th,
+frightening at 16th), The Woods Have Eyes (12th) and Cruel Trick (11th). Evil alignment is required.
+Distant Voices, Lose Your Way, Sadistic Snare and Woodland Shortcut are not built, so the slayer talents at 4th and 6th
+and the slayer's advance at 13th stay. The studied target at 1st level, swift study at 7th and the talents at 8th, 12th and 16th that the built features replace
+are given up as the SRD says.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Tabletop</th>
+<th>In the mod</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proficiencies</td>
+<td>Light armor, simple and martial weapons.</td>
+<td>The same. The slayer's medium armor and shield proficiency is dropped.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Favored Terrain</td>
+<td>A terrain, with a bonus that grows at 5th, 10th, 15th and 20th.</td>
+<td>A choice of the four terrains the game has (desert, forest, mountains as highlands, plains). Cold, jungle and swamp do not exist in the game.</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Cruel Tricks</td>
+<td>Slayer level plus Charisma modifier uses a day.</td>
+<td>The same, refilled at rest and at each level.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Poor Study</td>
+<td>The studied target bonus and the swift study start at 5th level and 11th.</td>
+<td>The studied target feature starts at 5th level with the usual ranks at 5, 10, 15 and 20. Swift study is at 11th.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Something's Not Right</td>
+<td>Foes in 30 feet are shaken for 1 round, a move action then a swift action, and frightened on a failed save at 16th.</td>
+<td>The same. Each use spends one Cruel Tricks use. The save DC is 10 plus half the slayer level plus Charisma.</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>The Woods Have Eyes</td>
+<td>Blindsense 30 feet in the favored terrain for a round.</td>
+<td>A swift action usable only on the favored terrain, one use of the Cruel Tricks pool.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Cruel Trick</td>
+<td>A sneak attack die becomes a point of Dexterity or Charisma damage on a failed Will save.</td>
+<td>Two toggles. A hit gives up all its sneak dice, and a failed Will save deals that many points of damage.</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Distant Voices, Lose Your Way, Woodland Shortcut, Sadistic Snare</td>
+<td>Not built (rejected or needs traps).</td>
+<td>The replaced features stay.</td>
+<td>Our choice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="witch-killer">Witch Killer<a class="anchor" href="#witch-killer" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Slayer%20(Witch%20Killer)" rel="noopener">Witch Killer</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Class skills</td>
+<td>Adds Knowledge (arcana)</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Studied Witch, Spellcraft</td>
+<td>Bonus on Spellcraft checks</td>
+<td>Not built</td>
+<td>Game</td>
+<td>Wrath has no Spellcraft check against a spell.</td>
+</tr>
+<tr>
+<td>Studied Witch, saves</td>
+<td>Bonus on saves against arcane spells, spell-like abilities and hexes of a studied creature; 1 less if it isn't an arcane caster</td>
+<td>Same; a creature is an arcane caster when it has an arcane spellbook or a spell-like ability of its own</td>
+<td>Game</td>
+<td>The game marks few spells as arcane or divine, so a spell is arcane by its source: an arcane spellbook, or any spell-like ability that isn't divine. A supernatural ability counts only if it is a hex.</td>
+</tr>
+<tr>
+<td>Studied targets</td>
+<td>No increase at 5th, 10th, 15th and 20th level, only the bonus grows</td>
+<td>The game gives studied targets by feature rank, so the number of targets is the slayer's own</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Superstitious, rage powers</td>
+<td>Picks from the barbarian rage powers, as a barbarian of her slayer level, in place of ranger combat style feats</td>
+<td>Slayer talent copies of Superstition, Witch Hunter, Eater of Magic, Spell Sunder and Disruptive, offered only with Superstitious</td>
+<td>Game</td>
+<td>The rage powers need a rage to work, so they are copies.</td>
+</tr>
+<tr>
+<td>Ranger combat style feats</td>
+<td>Not available</td>
+<td>Still offered</td>
+<td>Game</td>
+<td>The game's talent lists can't be edited.</td>
+</tr>
+<tr>
+<td>Clear Mind, Spellbreaker, Sunder Enchantment</td>
+<td>Offered</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>Clear Mind is part of the game's rage buffs. Spellbreaker and Sunder Enchantment are left out as in the rage power batch.</td>
+</tr>
+<tr>
+<td>Superstition</td>
+<td>Drawback: she takes a penalty to AC</td>
+<td>Not applied</td>
+<td>Our choice</td>
+<td>The drawback belongs to rage.</td>
+</tr>
+<tr>
+<td>Witch Hunter</td>
+<td>+1 damage, +1 per 4 levels, against creatures with arcane spells or spell-like abilities</td>
+<td>Same, against creatures with an arcane spellbook or a spell-like ability of their own</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Eater of Magic</td>
+<td>Reroll a failed save once per day per 5 levels, and once per round; temporary hit points equal to caster level or CR</td>
+<td>Same, arcane magic only; the temporary hit points last 1 minute</td>
+<td>SRD</td>
+<td>The SRD names no duration.</td>
+</tr>
+<tr>
+<td>Left out</td>
+<td>Lingering Thrust, Scent Magic, Burn the Witch</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>They are reject or maybe rows. Their talent slots stay in the slayer's list.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="grave-warden">Grave Warden<a class="anchor" href="#grave-warden" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Slayer%20(Grave%20Warden)" rel="noopener">Grave Warden</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Holy Water Sprinkler, flask</td>
+<td>He draws a flask as if it were a weapon</td>
+<td>He takes a flask from the party's inventory</td>
+<td>Game</td>
+<td>Wrath has no draw action.</td>
+</tr>
+<tr>
+<td>Holy Water Sprinkler, hit</td>
+<td>Pour on a held or adjacent weapon; the next hit on an undead before the end of his next turn deals the holy water damage</td>
+<td>Swift action on the melee weapon he wields; the first melee hit on an undead within 2 rounds deals 2d4 holy damage</td>
+<td>Game</td>
+<td>The next turn is about 2 rounds in real time.</td>
+</tr>
+<tr>
+<td>Death Ward</td>
+<td>A 1 minute ritual that uses 4 flasks of holy water, lasts for as long as death ward does</td>
+<td>A standard action that spends 4 flasks and gives the game's death ward for 1 minute per slayer level</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Death Ward, replaces</td>
+<td>Stalker</td>
+<td>Nothing</td>
+<td>Game</td>
+<td>The game's slayer has no stalker feature.</td>
+</tr>
+<tr>
+<td>Dustbringer</td>
+<td>As assassinate, but a Will save, undead only, destroys</td>
+<td>Same, as our copy of the Assassinate ability: out of combat, against his studied undead that can't see him; an automatic critical hit in place of the sneak attack</td>
+<td>SRD</td>
+<td>See the slayer talents sheet for Assassinate.</td>
+</tr>
+<tr>
+<td>Dustbringer, immunity</td>
+<td>The target is immune to that grave warden's dustbringer for 24 hours if it saves</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Left out</td>
+<td>Any other feature the inventory marks reject or maybe</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>The slayer keeps the class features they would replace.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="spiritslayer">Spiritslayer<a class="anchor" href="#spiritslayer" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Slayer%20(Spiritslayer)" rel="noopener">Spiritslayer</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spirit Sense, Blind-Fight</td>
+<td>Bonus feat</td>
+<td>Same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Spirit Sense, pinpointing</td>
+<td>Ignores the +20 to the DC to pinpoint an invisible creature; if he does, he can study it as a swift action</td>
+<td>He can study any invisible creature as a swift action</td>
+<td>Game</td>
+<td>Wrath has no pinpointing.</td>
+</tr>
+<tr>
+<td>Spirit Sense, possession</td>
+<td>Studied bonus applies to saves against possession; he can switch targets</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+<tr>
+<td>Ghost Slayer, 7th level</td>
+<td>His attacks count as magic against incorporeal creatures and precision damage works at half</td>
+<td>No change</td>
+<td>Game</td>
+<td>The game's incorporeal rules already halve weapon damage and precision damage.</td>
+</tr>
+<tr>
+<td>Ghost Slayer, 14th level</td>
+<td>The 50% reduction is gone</td>
+<td>The cut is gone against a studied incorporeal undead or outsider</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Ghost Slayer, replaces</td>
+<td>Stalker</td>
+<td>Nothing</td>
+<td>Game</td>
+<td>The game's slayer has no stalker feature.</td>
+</tr>
+<tr>
+<td>Left out</td>
+<td>Disrupt Possession, Greater and Improved Spirit Sense</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>A reject row and two maybe rows.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="pureblade">Pureblade<a class="anchor" href="#pureblade" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Slayer%20(Pureblade)" rel="noopener">Pureblade</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Steely Mind, resistance</td>
+<td>+2 on saves against mind-affecting effects, +4 at 12th level, +6 at 16th</td>
+<td>Same</td>
+<td>SRD</td>
+<td>A resistance bonus.</td>
+</tr>
+<tr>
+<td>Steely Mind, break enchantment</td>
+<td>Once per day (twice at 12th level, three times at 16th) he sheds a magical effect placed on him by an aberration as break enchantment, with his slayer level as caster level</td>
+<td>Same, as a dispel check against one effect on him whose caster is an aberration</td>
+<td>Game</td>
+<td>The game has no break enchantment ability to run for one effect.</td>
+</tr>
+<tr>
+<td>Replaces</td>
+<td>The 8th level talent</td>
+<td>The 8th level talent</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Left out</td>
+<td>Aberration Hunter, Alien Prescience, Discern Weakness, Aberration Slayer</td>
+<td>Not built</td>
+<td>Our choice</td>
+<td>They are reject rows. He keeps the 2nd level talent and master slayer.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sniper">Sniper<a class="anchor" href="#sniper" title="Link to this heading">¶</a></h2>
+<p>Tabletop rules: <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Slayer%20(Sniper)" rel="noopener">Sniper</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deadly Sniper, range</td>
+<td>Within the first range increment and ignores the 30 foot limit on ranged sneak attacks</td>
+<td>A ranged sneak attack</td>
+<td>Game</td>
+<td>Wrath has no range increments and no 30 foot limit.</td>
+</tr>
+<tr>
+<td>Deadly Sniper, unaware</td>
+<td>The target is completely unaware of him</td>
+<td>The target can't see him</td>
+<td>Game</td>
+<td>It reads the game's memory of who a unit can see.</td>
+</tr>
+<tr>
+<td>Deadly Sniper, damage</td>
+<td>He adds his sniper level to the sneak attack damage</td>
+<td>Same, his slayer level</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Deadly Sniper, after</td>
+<td>After this attack the target is aware of him</td>
+<td>Not tracked</td>
+<td>Game</td>
+<td>The game's own attack makes it notice him.</td>
+</tr>
+<tr>
+<td>Accuracy</td>
+<td>Replaces track</td>
+<td>Not built</td>
+<td>Game</td>
+<td>A reject row; Wrath has no range increments, and the game's slayer has no track.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="count">Count<a class="anchor" href="#count" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Why</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Game</td>
+<td>23</td>
+</tr>
+<tr>
+<td>Our choice</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>52</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

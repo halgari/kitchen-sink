@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleric archetypes • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Cleric archetypes.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/cleric-archetypes/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Cleric archetypes • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Cleric archetypes.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/cleric-archetypes/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#what-is-built">What is built</a></li><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#game-limits">Game limits</a></li><li><a href="#not-built">Not built</a></li><li><a href="#readings-of-the-srd">Readings of the SRD</a></li><li><a href="#game-behaviour-noted-not-changed">Game behaviour noted, not changed</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Cleric archetypes</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../archetypes/">Archetypes</a></li></ul></aside>
+<p class="lede">A review sheet. For the cleric content (Channel Angelfire on the game's Angelfire Apostle, Legion's Blessing
+on the game's Crusader, and the Blossoming Light, Foundation of Faith, Merciful Healer, Sacred Attendant and Stoic
+Caregiver archetypes), it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads an
+unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Cleric, the code in src/KitchenSink, and the AoN archetype pages linked in each section.</p>
+<h2 id="what-is-built">What is built<a class="anchor" href="#what-is-built" title="Link to this heading">¶</a></h2>
+<p>As with the fighter and rogue archetypes, an archetype replaces only the cleric features its built features replace.
+Features the roadmap marks maybe or reject are not built, and what they would replace stays.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Archetype</th>
+<th>Built</th>
+<th>Not built</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Angelfire%20Apostle" rel="noopener">Angelfire Apostle</a> (the game's)</td>
+<td>Channel Angelfire, added at 1st level</td>
+<td>The rest is the game's</td>
+</tr>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Blossoming%20Light" rel="noopener">Blossoming Light</a></td>
+<td>Good alignment; Luminous Font: channel uses, no domain slots, harm to chaotic evil outsiders and their worshipers from 3rd level</td>
+<td>Promise of Faith (reject), bright light (reject), atonement (reject), Diplomacy (maybe)</td>
+</tr>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Crusader" rel="noopener">Crusader</a> (the game's)</td>
+<td>Legion's Blessing, added at 8th level</td>
+<td>The rest is the game's</td>
+</tr>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Foundation%20of%20Faith" rel="noopener">Foundation of Faith</a></td>
+<td>No channel energy; Bastion</td>
+<td>Granite Focus (reject), Rooted Vitality (maybe)</td>
+</tr>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Merciful%20Healer" rel="noopener">Merciful Healer</a></td>
+<td>Healing domain only, positive channel that can't target undead, Merciful Healing, True Healer</td>
+<td>Combat Medic (maybe)</td>
+</tr>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Sacred%20Attendant" rel="noopener">Sacred Attendant</a></td>
+<td>One domain; Inspiring Camaraderie</td>
+<td>Channel Beauty and Nimble (maybe), Nurture Grace (reject)</td>
+</tr>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Stoic%20Caregiver" rel="noopener">Stoic Caregiver</a></td>
+<td>Positive channel, no evil deity, one domain; Three-Aspect Channel</td>
+<td>Midwife Training and Fated Cures (maybe)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>Toggles for choices the SRD makes at the moment of use. True Healer (reroll 1s instead of Merciful Healing), Legion's
+      Blessing (spread the next touch spell) and Inspiring Camaraderie (inspire the next cure's target) are switched on
+      before the channel or the spell. The game has no prompt inside a cast.</li>
+<li>Legion's Blessing: while the toggle is on, every spell that can target only allies takes a full round (the game's
+      ChangeSpellCommandType). The prepared spell three levels higher is lost only once another ally got the spell, and
+      the toggle then turns off. Without such a prepared spell nothing spreads. Reach is the cleric's and the ally's size
+      plus 5 feet. The cleric herself is not one of the extra creatures. The lost spell comes from a common slot before a
+      domain slot.</li>
+<li>Inspiring Camaraderie triggers on cure light, moderate, serious and critical wounds only (the four "cure" spells a
+      cleric prepares); mass cures target more than one creature. The swift action is spent only in combat. The toggle
+      readies one cure: it turns itself off once an ally was inspired.</li>
+<li>Merciful Healer: her harm undead channel is turned off (it stays on her action bar greyed out, as the game shows an
+      ability whose source is gone). The SRD says she cannot choose to target undead. Channel Smite and Greater Channel
+      Smite use only a channel she can use, so she has no smite against undead either.</li>
+<li>Luminous Font's harm reaches enemies only, as Selective Channel would.</li>
+<li>Three-Aspect Channel honors Selective Channel: enemies are not healed and allies are not harmed.</li>
+<li>Bastion's Intimidate half is dropped: the game's Intimidate (demoralize) rarely targets a party member, so it would
+      seldom matter.</li>
+<li>Merciful Healing's diseased, cursed and poisoned conditions end as the game's remove disease, remove curse and
+      neutralize poison do: a caster level check against each effect's DC, with her cleric level. Only allies are
+      relieved and counted: an enemy her channel heals (without Selective Channel) uses up none of the count. Her cleric
+      levels count as paladin levels for the mercies' prerequisites (ClassLevelsForPrerequisites, limited to the
+      mercies), so a paladin multiclass also reaches the higher mercies sooner through the paladin's own mercy selection.</li>
+<li>Every use is spent only once its effect applied: a Three-Aspect Channel that changed nothing costs no use, a cure
+      that inspired nobody costs no use of Inspiring Camaraderie, a spread that reached nobody loses no spell.</li>
+<li>Legion's Blessing's "harmless spell" is read as a spell that can target only allies (see Game limits: Wrath marks
+      no spell as harmless, so this is our test, not the game's).</li>
+<li>Blossoming Light leaves out Promise of Faith (no armor). Without that drawback she is stronger than RAW.</li>
+<li>Channel Angelfire also dazzles the apostle herself when she isn't good and her channel heals her. The game lets an
+      apostle of any alignment take the archetype; we kept the SRD's "affected nongood creatures" with no exception.</li>
+<li>A cleric saved before these archetypes existed gets Channel Angelfire or Legion's Blessing only after a respec: the game gives an
+      archetype's features at the levels they're added, not to a character already past them.</li>
+</ol>
+<h2 id="game-limits">Game limits<a class="anchor" href="#game-limits" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Luminous Font</td>
+<td>Also harms evil creatures with light sensitivity or light blindness</td>
+<td>Not built</td>
+<td>Game: no creature in Wrath has light sensitivity</td>
+</tr>
+<tr>
+<td>Merciful Healing</td>
+<td>Deafened among the 12th level conditions</td>
+<td>Not offered</td>
+<td>Game: Wrath has no deafened condition</td>
+</tr>
+<tr>
+<td>Merciful Healer, Stoic Caregiver</td>
+<td>The deity rule applies when the archetype is taken</td>
+<td>The deity rule is on a level 1 selection (the Healing domain, the positive channel)</td>
+<td>Game: the archetype is picked before the deity at character creation, so it can't check the deity. A merciful healer whose deity has no Healing domain finds nothing to pick there and must change her deity</td>
+</tr>
+<tr>
+<td>Foundation of Faith</td>
+<td>Spontaneous cures or inflicts as any cleric</td>
+<td>Picked at 1st level from a list (cure for a good cleric or a neutral cleric of a good deity, inflict for an evil one, a neutral cleric of a neutral deity chooses)</td>
+<td>Game: Wrath ties spontaneous casting to the channel energy choice, which she doesn't have</td>
+</tr>
+<tr>
+<td>Angelfire Apostle (the game's)</td>
+<td>Good or neutral alignment, and positive energy only</td>
+<td>Not checked by Channel Angelfire: the game's archetype sets neither, and the dazzle only follows her positive channels</td>
+<td>Game: the archetype is the game's own; we only add the feature</td>
+</tr>
+<tr>
+<td>Blossoming Light</td>
+<td>Must worship a nonevil deity, and loses all class features after a willful evil act until she atones</td>
+<td>Good alignment only. No deity check (a good character cannot take an evil deity in Wrath), and nothing takes the features away</td>
+<td>Game: Wrath has no atonement for class features and no way to judge an evil act, and its deity alignment rule already keeps good characters from evil deities</td>
+</tr>
+<tr>
+<td>Luminous Font</td>
+<td>At 7th level a second channel use fills the area with daylight; at 10th level atonement once a day to offer redemption</td>
+<td>Not built</td>
+<td>Game: Wrath has no general light levels, and no use for casting atonement on another creature</td>
+</tr>
+<tr>
+<td>Foundation of Faith</td>
+<td>Bastion also adds her Constitution bonus to the DC of Intimidate used against her</td>
+<td>Constitution bonus to CMD only</td>
+<td>Game: no creature in Wrath demoralizes a party member</td>
+</tr>
+<tr>
+<td>Inspiring Camaraderie</td>
+<td>Any spell with "cure" in its name that targets a single ally</td>
+<td>Cure light, moderate, serious and critical wounds on an ally other than herself</td>
+<td>Our choice: the four single target cures a cleric prepares; the SRD does not say whether she counts as her own ally</td>
+</tr>
+<tr>
+<td>Stoic Caregiver</td>
+<td>Midwife Training: a bonus on Heal checks for mothers and children, minimum damage from her Heal checks</td>
+<td>Not built</td>
+<td>Game: Wrath has no Heal skill</td>
+</tr>
+<tr>
+<td>Legion's Blessing</td>
+<td>Any harmless spell with a range of touch</td>
+<td>Prepared spells of type spell, range touch, not held as a charge, that can target only allies; a cure spell's touch counts</td>
+<td>Our choice: Wrath marks no spell as harmless, so we picked "can target only allies" as the test</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="not-built">Not built<a class="anchor" href="#not-built" title="Link to this heading">¶</a></h2>
+<p>These features are not in the mod. The cleric features they would replace stay, as with the other archetype sheets.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Archetype</th>
+<th>Feature</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blossoming Light</td>
+<td>Promise of Faith (no armor, no class features while armored)</td>
+<td>Our choice: a restriction, rejected on the roadmap, so she keeps her armor and is stronger than RAW</td>
+</tr>
+<tr>
+<td>Blossoming Light</td>
+<td>Luminous Font: Diplomacy</td>
+<td>Our choice: a Persuasion bonus that depends on the creature's alignment; not built yet</td>
+</tr>
+<tr>
+<td>Foundation of Faith</td>
+<td>Granite Focus</td>
+<td>Our choice: a move action for a concentration bonus on one turn, rejected on the roadmap</td>
+</tr>
+<tr>
+<td>Foundation of Faith</td>
+<td>Rooted Vitality</td>
+<td>Our choice: fast healing while standing on stone, for herself or six allies; not built yet</td>
+</tr>
+<tr>
+<td>Merciful Healer</td>
+<td>Combat Medic</td>
+<td>Our choice: no attacks of opportunity when casting healing spells; not built yet</td>
+</tr>
+<tr>
+<td>Sacred Attendant</td>
+<td>Channel Beauty</td>
+<td>Our choice: Charisma damage healing in place of channel dice; not built yet</td>
+</tr>
+<tr>
+<td>Sacred Attendant</td>
+<td>Nimble (replaces light and medium armor proficiency)</td>
+<td>Our choice: a dodge bonus while unarmored; not built yet, so the proficiencies stay</td>
+</tr>
+<tr>
+<td>Sacred Attendant</td>
+<td>Nurture Grace</td>
+<td>Our choice: a Charisma skill bonus for roleplay, rejected on the roadmap</td>
+</tr>
+<tr>
+<td>Stoic Caregiver</td>
+<td>Midwife Training: resistance after healing</td>
+<td>Our choice: healed creatures halve bleed damage and take 5 less negative energy damage for minutes; not built yet</td>
+</tr>
+<tr>
+<td>Stoic Caregiver</td>
+<td>Fated Cures</td>
+<td>Our choice: saves against her healing spells rolled twice; not built yet</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="readings-of-the-srd">Readings of the SRD<a class="anchor" href="#readings-of-the-srd" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Reading</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Luminous Font uses</td>
+<td>5 + Charisma modifier, +1 at 2nd level and every 2 levels after: the game's 3 + Charisma plus 2 + half her cleric level</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Luminous Font, no domain slots</td>
+<td>The cleric book keeps no domain spell lists: no domain slots, and domain spells not on the cleric list are not known. The domains and their powers stay</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Luminous Font harm</td>
+<td>Chaotic evil outsiders, and creatures whose deity is chaotic evil, take her harm undead channel's damage as positive energy, Will half at its DC, rolled for them</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Channel Angelfire</td>
+<td>Each nongood creature her positive channel heals or harms is dazzled for 1 round, no save. Quick Channel's versions count</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Merciful Healing</td>
+<td>One creature at 3rd level, two at 6th, three at 12th, among the creatures her heal channel heals; a creature with nothing to remove doesn't count</td>
+<td>SRD: "from up to two creatures"</td>
+</tr>
+<tr>
+<td>True Healer</td>
+<td>Each 1 on the heal channel's d6 is rolled again once; the new roll stands</td>
+<td>SRD: "reroll any 1s"</td>
+</tr>
+<tr>
+<td>Three-Aspect Channel</td>
+<td>One roll for the burst (as the game's channel): living creatures heal half, undead take half, a quarter on a Will save</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Inspiring Camaraderie</td>
+<td>A competence bonus on attack rolls equal to her cleric level, for half her cleric level rounds; once a day at 8th level, one more at 12th, 16th and 20th</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Stoic Caregiver</td>
+<td>No evil deity: a deity whose worshipers may channel only negative energy, which in Wrath is every evil deity and only those</td>
+<td>SRD</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="game-behaviour-noted-not-changed">Game behaviour noted, not changed<a class="anchor" href="#game-behaviour-noted-not-changed" title="Link to this heading">¶</a></h2>
+<p>The game rolls a channel's heal dice once for the whole burst, and each creature in a burst rolls a d20 for spell
+resistance even with none. Merciful Healing, True Healer and Three-Aspect Channel follow the single roll.</p>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

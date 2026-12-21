@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firearms • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Firearms.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/firearms/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Firearms • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Firearms.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/firearms/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="../../tabletop/" aria-current="page">Tabletop</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout no-toc">
+
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Firearms</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../equipment/">Equipment</a></li></ul></aside>
+<p class="lede">This page lists each place the early firearms (Ultimate Combat) differ from the Pathfinder SRD (d20pfsrd). The Why column below says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it.</li>
+</ul>
+<p>Sources: the <a href="https://www.d20pfsrd.com/equipment---final/weapons/firearms/" rel="noopener">Firearms</a> page and the <a href="https://www.d20pfsrd.com/classes/hybrid-classes/gunslinger/" rel="noopener">Gunslinger</a> class (for Gunsmithing and Rapid Reload).</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>In the mod</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ammunition: bullets and black powder are bought and spent</td>
+<td>No ammunition at all. A gun is loaded for as long as its barrels are not spent</td>
+<td>Our choice: the game has no per-shot ammunition for a weapon that does not use quivers, and tracking it would need systems of its own</td>
+</tr>
+<tr>
+<td>Blunderbuss (2000 gp, 1d8, 20/x2, misfire 1 to 2, explosion radius 10 feet, two-handed)</td>
+<td>Built as the fifth firearm, weapon category 1005. Its range increment for a single bullet is 20 feet</td>
+<td>SRD for the numbers. Our choice for the range increment: the SRD range for the blunderbuss is "special"</td>
+</tr>
+<tr>
+<td>Scatter weapon: a scattering shot attacks every creature in a cone, with one attack roll compared with each armor class</td>
+<td>Scatter Shot is a mode you switch on (on by default; enemies always use it). While it is on, each attack with the blunderbuss is a normal attack at the target you chose, and its natural roll is compared with the armor class of every other enemy in a 15 foot, 90 degree cone toward that target. Each attack takes -2 and deals no precision damage, and a critical hit is confirmed for each creature on its own. Allies in the cone are not attacked</td>
+<td>Our choice for the cone size (the SRD names none for the blunderbuss), for the -2 and for sparing allies. Game: an attack that plays as a normal attack is one command at one target, so the other creatures are attacked by the same shot.</td>
+</tr>
+<tr>
+<td>An exploding scatter weapon deals triple damage</td>
+<td>As written. With one roll for the whole shot, a misfire misfires the whole shot: the gun is broken, or, if it already was, explodes for triple damage. The other creatures in the cone are not attacked</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Vital Strike and other damage-increasing feats do not apply to a scatter shot</td>
+<td>Only precision damage is removed from a scatter shot. Feats that raise the damage dice of a single attack are not blocked</td>
+<td>Game: the engine has no switch for the feat family</td>
+</tr>
+<tr>
+<td>A scatter weapon can also fire a single bullet at one creature</td>
+<td>The blunderbuss attacks a single target like any other gun when you attack normally. Switch Scatter Shot off to fire a single bullet</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Touch attack within the first range increment</td>
+<td>The attack is rolled as a ranged touch attack when the target is inside the first increment (20 feet for pistols, 40 feet for muskets), and as a normal ranged attack beyond it</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>-2 on the attack roll for each full range increment beyond the first</td>
+<td>Applied, from the gun's own distance, up to the weapon's maximum range of five increments</td>
+<td>SRD. It can be hard on auto attack and AI shooters, who walk to range by the game's own rules</td>
+</tr>
+<tr>
+<td>Misfire (pistol 1, musket 1 to 2, double-barreled pistol 1 to 2, double-barreled musket 1 to 3)</td>
+<td>A natural roll in that range is a miss, and the gun gains the broken condition</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Broken gun: misfire range grows by 4, -2 on attack and damage rolls, critical only on a natural 20 and only x2</td>
+<td>The broken condition is an enchantment on the gun. While it is on, that gun misfires 4 higher, takes -2 on attack and damage rolls, threatens a critical hit only on a natural 20 and multiplies it by 2. The critical limits are read by the engine when the weapon's damage is calculated, so an effect that adds to the threat range afterwards can still widen it</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Broken is a state of one gun</td>
+<td>It is kept on the gun item. It stays when the gun is unequipped, put in the stash, given to another character or saved, and a second gun in the off hand is whole or broken on its own</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>A broken gun that misfires explodes</td>
+<td>The wielder and every creature within 5 feet take the gun's damage, and a Reflex save (DC 12) halves it. A nonmagical gun is destroyed. A magic gun is not "wrecked": it survives</td>
+<td>SRD for the burst and the save. Our choice for the magic gun, which the game has no way to mark as wrecked</td>
+</tr>
+<tr>
+<td>Repairing a broken gun</td>
+<td>The Gunsmithing feat repairs every broken firearm its owner carries or the party has stashed during rest, a Gunslinger's Quick Clear clears the gun in hand, and Make Whole and Greater Make Whole remove the condition from the firearms their target carries. The tabletop Craft check and gunsmith repair are not built</td>
+<td>Our choice: the game has no gun repair job</td>
+</tr>
+<tr>
+<td>Gunsmithing repairs one gun a day</td>
+<td>It repairs every broken firearm at rest. A rest comes once a day, so each gun is repaired at most once a day</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Reload: a standard action per barrel (one-handed), a full-round action per barrel (two-handed)</td>
+<td>A shot spends a barrel. A full attack with a two-barreled gun fires both barrels. When the last barrel is spent the wielder cannot attack with a firearm for a number of rounds: one round per barrel: 1 for a pistol or a musket, 2 for either double-barreled gun. A standard action and a full-round action both count as one round. The wait is a buff that counts game time, so it works in real time and in turn based mode</td>
+<td>Game: reload actions are not a thing the attack command can ask for. A buff that stops attacks gives the same pacing</td>
+</tr>
+<tr>
+<td>A full attack shoots as many shots as the capacity allows</td>
+<td>Iterative attacks are cut to the barrels left, first iteratives first</td>
+<td>SRD, with the Game note above</td>
+</tr>
+<tr>
+<td>Rapid Reload</td>
+<td>A feat chosen per firearm category. It shortens the wait: a one-handed gun reloads as a move action (a pistol then has no wait, a double-barreled pistol 1 round) and a two-handed one as a standard action (a musket keeps its 1 round)</td>
+<td>SRD. The move action it frees is not given back to the wielder</td>
+</tr>
+<tr>
+<td>The reload state</td>
+<td>The barrels fired are kept on the gun item (hidden enchantment markers), so switching guns, unequipping and saving keep them. The reload wait is a buff on the wielder, because it is an action of the wielder</td>
+<td>Game: no item state of its own, so markers on the item stand in</td>
+</tr>
+<tr>
+<td>Non-proficient wielders take -4</td>
+<td>Applied on the attack roll, and the misfire range grows by 4. Wrath will not let a character equip a weapon it has no proficiency for, so this only matters for a gun that is given to a character in another way</td>
+<td>SRD, and Game for when it comes up</td>
+</tr>
+<tr>
+<td>Exotic Weapon Proficiency (Firearms)</td>
+<td>A choice of the Exotic Weapon Proficiency feat that grants all five guns at once</td>
+<td>SRD names firearms as one weapon family</td>
+</tr>
+<tr>
+<td>Weapon Focus and the feats that choose a weapon</td>
+<td>Chosen per gun: Pistol, Musket, Double-barreled Pistol, Double-barreled Musket, Blunderbuss. Each is a weapon category of its own, as the butchering axe's is</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Damage 1d8 for pistols, 1d12 for muskets, critical 20/x4, bludgeoning and piercing</td>
+<td>As written. Damage dice follow the wielder's size by the game's own table</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Prices: pistol 1000 gp, musket 1500 gp, double-barreled pistol 1750 gp, double-barreled musket 2500 gp</td>
+<td>As written, with masterwork +300 gp and +1 to +5 as the game prices a +N weapon</td>
+<td>SRD, and Game for the +N price formula</td>
+</tr>
+<tr>
+<td>Models and sound</td>
+<td>Own flintlock models, shot, reload and misfire sounds, a muzzle flash, a smoke trail and hit and miss effects, and own pistol animations. Muskets and the blunderbuss use the crossbow animations</td>
+<td>Our choice: the game has no gun art</td>
+</tr>
+<tr>
+<td>Named magic guns (Righteous Verdict, Rift Closer, Tempest Pair, Winter's Judgment, Order's Rebuke, Starfall Musket, Sinner's Sermon, Ruinous Accord, Pallid Whisper)</td>
+<td>Built from the game's own weapon enchantments (holy, unholy, anarchic, flaming burst, shocking burst, thundering, icy burst, corrosive, frost, speed, axiomatic, brilliant energy and the evil and chaotic outsider banes), priced as base cost + 300 gp + 2000 gp times the square of the total bonus. Their effects are the game's, not the tabletop text: thundering adds sonic damage on a critical hit without the deafening. A speed gun's extra attack still needs a loaded barrel</td>
+<td>SRD for the price, Game for the effects</td>
+</tr>
+<tr>
+<td>Fighter weapon group Firearms</td>
+<td>The game has no Firearms group. The mod adds one (group number 15, set on each gun's weapon type) so guns are neither Bows nor Crossbows</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Weapon Training (Firearms)</td>
+<td>A fighter weapon group of its own, at 5th, 9th, 13th and 17th level as for the other groups, in the same selections.</td>
+<td>SRD, and Game for the group</td>
+</tr>
+<tr>
+<td>Manyshot and other bow only features</td>
+<td>They do not apply to a gun: the game reads the Bows group, and a gun is in the Firearms group. The same holds for crossbow groups and the zen archer's bow features</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Point-Blank Shot, Precise Shot, Rapid Shot, Deadly Aim, Clustered Shots, Improved Precise Shot</td>
+<td>They apply to a gun: the game reads whether the weapon is ranged. Rapid Shot's extra attack is cut to the barrels left, as every full attack is</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Where to buy</td>
+<td>The war camp blacksmith, the blacksmith stock lists the game adds in Act 3 and Act 5, and the random equipment loot. The +4 and +5 guns and the named guns are sold only in Act 5</td>
+<td>Our choice</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>
