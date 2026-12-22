@@ -2,10 +2,10 @@
 
 # Kitchen Sink
 
-Kitchen Sink adds tabletop Pathfinder options to Pathfinder: Wrath of the Righteous: 4 playable races, 5 classes and the Bloatmage prestige class, 79 archetypes, 10 psychic disciplines, 95 evolutions, 50 new spells, 127 new creature choices for the game's Summon Monster II to IX, 70 feats, 19 rage powers, 20 hexes, the butchering axe, 5 early firearms and 853 icons made for the mod.
+Kitchen Sink adds tabletop Pathfinder options to Pathfinder: Wrath of the Righteous: 4 playable races, 5 classes and the Bloatmage prestige class, 80 archetypes, 10 psychic disciplines, 95 evolutions, 50 new spells, 127 new creature choices for the game's Summon Monster II to IX, 70 feats, 19 rage powers, 20 hexes, the butchering axe, 5 early firearms and 853 icons made for the mod.
 
 - Psionics from Occult Adventures: the Psychic, with ten disciplines, phrenic amplifications and four archetypes, 37 psychic spells, and the Mesmerist, with stares, tricks and ten archetypes.
-- Options for the classes the game already has: the Oracle's curses, mysteries and archetypes, archetypes for the cleric, fighter and rogue, witch hexes, wizard focused schools, bloodrager bloodlines, alchemist discoveries and variant channeling. The Bloatmage is a new arcane prestige class.
+- Options for the classes the game already has: the Oracle's curses, mysteries and archetypes, archetypes for the cleric, druid, fighter and rogue, the missing features of the Stonelord paladin, witch hexes, wizard focused schools, bloodrager bloodlines, alchemist discoveries and variant channeling. The Bloatmage is a new arcane prestige class.
 - Necromancy: raise skeletons and zombies and command them, make juju zombies, take over undead with Control Undead, possess a creature with Magic Jar, and cast Desecrate. The Undead Lord cleric and the Gravewalker witch are built around it.
 - The Summoner, in two versions, with a full evolution list and a Shape Eidolon page in the level up screen where you spend the eidolon's points. Four archetypes change how it plays: Synthesist, Master Summoner, Evolutionist and Naturalist.
 - The Synthesist fuses with the eidolon and wears its form, using its ability scores and natural attacks.
@@ -18,7 +18,7 @@ Owlcat brought a huge amount of Pathfinder into the game, but some options never
 
 ## Status
 
-The current version is 0.5.1, which fixes the game hanging on the start screen when another mod has changed the gnome race or the alchemist's mutagens. 0.5.0 added the Oracle (three curses, three mysteries and four archetypes), the Bloatmage prestige class, archetypes for the cleric (5), fighter (13) and rogue (25), 20 witch hexes, variant channeling, wizard focused schools, bloodrager bloodlines, alchemist discoveries, five anti-magic rage powers, combat, stamina, style and teamwork feats, and 320 new icons, on top of the Psychic, the Mesmerist, the Gunslinger, the Summoner, necromancy and the four races. Report problems on the issues page. Download it from [Releases](https://github.com/halgari/kitchen-sink/releases); the documentation is at https://halgari.github.io/kitchen-sink/.
+The current version is 0.6.0. It adds the Planar Extremist druid archetype and the four features the game's Stonelord paladin was missing, and fixes the game hanging at start with TabletopTweaks-Base installed. 0.5.0 added the Oracle (three curses, three mysteries and four archetypes), the Bloatmage prestige class, archetypes for the cleric (5), fighter (13) and rogue (25), 20 witch hexes, variant channeling, wizard focused schools, bloodrager bloodlines, alchemist discoveries, five anti-magic rage powers, combat, stamina, style and teamwork feats, and 320 new icons, on top of the Psychic, the Mesmerist, the Gunslinger, the Summoner, necromancy and the four races. Report problems on the issues page. Download it from [Releases](https://github.com/halgari/kitchen-sink/releases); the documentation is at https://halgari.github.io/kitchen-sink/.
 
 ## Installing
 
