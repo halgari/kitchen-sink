@@ -24,7 +24,17 @@ The current version is 0.6.0. It adds the Planar Extremist druid archetype and t
 
 1. Download the zip from Releases.
 2. Extract it into the game's Modifications folder, so that a `WrathMods.KitchenSink` folder ends up inside it. On Windows the folder is `%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications`. On Linux under Proton it is the same path inside the game's Proton prefix.
-3. Start the game and enable Kitchen Sink in the mod manager.
+3. Turn the mod on in `OwlcatModificationManagerSettings.json`, in the folder above Modifications (`%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous`). The game does not turn new mods on by itself. Create the file if it is not there, with this in it:
+
+   ```json
+   {
+     "SourceDirectories": [],
+     "EnabledModifications": ["WrathMods.KitchenSink"]
+   }
+   ```
+
+   If the file already lists mods, add `"WrathMods.KitchenSink"` to the list, separated from the others by a comma. Kitchen Sink is `"WrathMods.KitchenSink"` and Wrath of the Crafters is `"WrathMods.TabletopCrafting"`.
+4. Start the game and press Ctrl+M: the mod window lists Kitchen Sink once it has loaded. If it is not there, check the file: a JSON mistake stops every mod in it from loading, and a misspelled name is skipped.
 
 Saves made with Kitchen Sink may not load without it. Read Saves and uninstalling in the documentation before you remove it.
 

@@ -115,8 +115,18 @@ Kitchen Sink is an Owlcat modification for Pathfinder: Wrath of the Righteous.
 
 1. Download the zip from the Files tab on this page, or from the GitHub releases page: https://github.com/halgari/kitchen-sink/releases
 2. Extract it into the game's Modifications folder, so that a WrathMods.KitchenSink folder ends up inside it. On Windows the folder is %USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications. On Linux under Proton it is the same path inside the game's Proton prefix.
-3. Start the game and enable Kitchen Sink in the mod manager.
-4. Before you remove the mod, read the notes below. Some saves need the mod to load.
+3. Turn the mod on in OwlcatModificationManagerSettings.json, in the folder above Modifications (%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous). The game does not turn new mods on by itself. Create the file if it is not there, with this in it:
+
+   ```json
+   {
+     "SourceDirectories": [],
+     "EnabledModifications": ["WrathMods.KitchenSink"]
+   }
+   ```
+
+   If the file already lists mods, add "WrathMods.KitchenSink" to the list, separated from the others by a comma. Kitchen Sink is "WrathMods.KitchenSink" and Wrath of the Crafters is "WrathMods.TabletopCrafting".
+4. Start the game and press Ctrl+M: the mod window lists Kitchen Sink once it has loaded. If it is not there, check the file: a JSON mistake stops every mod in it from loading, and a misspelled name is skipped.
+5. Before you remove the mod, read the notes below. Some saves need the mod to load.
 
 ## Compatibility and saves
 
