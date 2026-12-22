@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stonelord • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Stonelord.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/stonelord/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Stonelord • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Stonelord.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/stonelord/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#our-choices-to-revisit">Our choices to revisit</a></li><li><a href="#stone-servant">Stone Servant</a></li><li><a href="#earth-channel">Earth Channel</a></li><li><a href="#phase-strike">Phase Strike</a></li><li><a href="#mobile-defense">Mobile Defense</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Stonelord</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../archetypes/">Archetypes</a></li></ul></aside>
+<p class="lede">A review sheet. The game ships the paladin archetype Stonelord without four of its features. Kitchen Sink adds them: the
+stone servant, Earth Channel, Phase Strike and Mobile Defense. This page lists each place the mod differs from the
+Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way. The archetype's other features (stonestrike,
+heartstone, stoneblood, the defensive stance, stonebane, stone body and the rest) are the game's own and are not covered.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Paladin/Stonelord, the code in src/KitchenSink/Paladin, and the AoN
+archetype page linked below.</p>
+<h2 id="our-choices-to-revisit">Our choices to revisit<a class="anchor" href="#our-choices-to-revisit" title="Link to this heading">¶</a></h2>
+<p>Most consequential first.</p>
+<ol>
+<li>The servant is one unit that is made larger, not a different creature for each size. It is the game's Small earth
+      elemental model, scaled up as its size feature gives it the next size. The game has a separate model for the Medium,
+      Large and Huge earth elementals, and changing the model would mean replacing the unit (a respawn, with the loss of its
+      hit points and buffs) or the game's polymorph. Its statistics and natural attacks are each size's own.</li>
+<li>A character who reached 4th, 5th, 12th or 18th level before this change keeps what she took then: the paladin's
+      channel, the divine bond and the mercies. Only levels gained afterwards give the new features. The size features at
+      8th, 11th and later find no servant on her and do nothing.</li>
+<li>Earth Channel heals only earth creatures that are allies and harms only earth creatures that are enemies. The SRD
+      says it affects all creatures of the subtype, friend or foe.</li>
+<li>Phase Strike's cost is 2 uses of stonestrike for the whole strike, with the stonestrike bonus included. The SRD says
+      it spends 2 uses, and it is unclear whether the 1 use that stonestrike itself costs is on top.</li>
+<li>Phase Strike counts a shield as metal unless it is a tower shield, because the game does not record what a shield is
+      made of.</li>
+<li>Mobile Defense is an ability that moves her up to 5 feet, once a round while in the stance, where tabletop allows a
+      free 5-foot step.</li>
+</ol>
+<h2 id="stone-servant">Stone Servant<a class="anchor" href="#stone-servant" title="Link to this heading">¶</a></h2>
+<p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Paladin%20Stonelord" rel="noopener">Stonelord</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Replaces</td>
+<td>Divine bond</td>
+<td>The paladin's divine bond choice (mount or weapon) is removed at 5th level</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Creature</td>
+<td>An earth elemental that follows her as a divine mount does</td>
+<td>The animal companion: it follows her, can be sent away and called, and is on the party bar</td>
+<td>Game</td>
+<td>The game's way of having a pet.</td>
+</tr>
+<tr>
+<td>Alignment and template</td>
+<td>Lawful good, celestial template</td>
+<td>Lawful good and the game's celestial template (resistances, damage reduction, spell resistance and smite that grow with Hit Dice)</td>
+<td>SRD</td>
+<td>The game's celestial template scales with the creature's level.</td>
+</tr>
+<tr>
+<td>Another companion</td>
+<td>Not forbidden by the text</td>
+<td>A stonelord cannot also have another animal companion</td>
+<td>Game</td>
+<td>One companion slot.</td>
+</tr>
+<tr>
+<td>Size steps</td>
+<td>Small at 5th, Medium at 8th, Large at 11th, Huge at 14th, greater at 17th, elder at 20th</td>
+<td>The same levels</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Statistics</td>
+<td>The earth elemental's of each size</td>
+<td>The game's earth elemental of each size, as built in the game: the same Hit Dice, ability scores, natural armor, damage reduction, feats and slams</td>
+<td>Game</td>
+<td>Checked against the SRD entries.</td>
+</tr>
+<tr>
+<td>Hit Dice</td>
+<td>The elemental's</td>
+<td>2, 4, 8, 10, 13 and 16, from her paladin level; other classes' levels do not add</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Model</td>
+<td>A creature of that size</td>
+<td>The Small elemental's model made larger</td>
+<td>Our choice</td>
+<td>See item 1 above.</td>
+</tr>
+<tr>
+<td>Elder critical</td>
+<td>The elder elemental's slams threaten on 19 to 20</td>
+<td>The elder's slams carry a keen edge</td>
+<td>SRD</td>
+<td>The game's elder elemental lacks the critical range.</td>
+</tr>
+<tr>
+<td>Death</td>
+<td>A dead companion stays dead until raised</td>
+<td>It returns when the party rests, as every game companion does</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Respec</td>
+<td>Not covered</td>
+<td>The servant goes with the feature</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Existing characters</td>
+<td>Not covered</td>
+<td>See item 2 above</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="earth-channel">Earth Channel<a class="anchor" href="#earth-channel" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Replaces</td>
+<td>Channel positive energy, at 4th level</td>
+<td>The paladin's channel is removed at 4th level</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Feat</td>
+<td>Elemental Channel (earth)</td>
+<td>A feature that gives the two abilities; the game has no Elemental Channel feat</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Two uses of lay on hands</td>
+<td>The same, the cost of the game's paladin channel</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Effective cleric level</td>
+<td>Her paladin level</td>
+<td>The same, through the game's paladin channel</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Who is affected</td>
+<td>All creatures of the earth subtype</td>
+<td>Earth creatures that are her allies for the heal, earth creatures that are her enemies for the harm</td>
+<td>Our choice</td>
+<td>See item 3 above.</td>
+</tr>
+<tr>
+<td>Amount and DC</td>
+<td>As channel energy</td>
+<td>The game's paladin channel dice and save DC</td>
+<td>Game</td>
+<td></td>
+</tr>
+<tr>
+<td>Other channel feats</td>
+<td>Can be added to elemental channel</td>
+<td>Not open to her: they need a channel energy feature, which the archetype removes</td>
+<td>Game</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="phase-strike">Phase Strike<a class="anchor" href="#phase-strike" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Replaces</td>
+<td>The mercy gained at 12th level</td>
+<td>The same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Spend 2 uses of stonestrike</td>
+<td>2 uses, for a swift action that also gives the stonestrike bonus</td>
+<td>Our choice</td>
+<td>See item 4 above.</td>
+</tr>
+<tr>
+<td>Cover</td>
+<td>Ignores cover less than total from stone or metal</td>
+<td>No effect</td>
+<td>Game</td>
+<td>The game has no cover rules for attacks.</td>
+</tr>
+<tr>
+<td>Armor and shield</td>
+<td>Ignores any AC bonus from stone or metal armor and shields, as brilliant energy does</td>
+<td>Ignores the armor bonus, its enhancement bonus and armor focus of metal armor, and the shield bonus of any shield except a tower shield</td>
+<td>Game</td>
+<td>See item 5 above. The game has no stone armor or shield.</td>
+</tr>
+<tr>
+<td>Other bonuses</td>
+<td>Not ignored</td>
+<td>Natural armor, deflection, dodge and the rest stay</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Constructs, objects and earth creatures</td>
+<td>It cannot damage them</td>
+<td>Her melee attacks miss constructs and creatures with the earth subtype</td>
+<td>Game</td>
+<td>The game has no objects to strike.</td>
+</tr>
+<tr>
+<td>Undead</td>
+<td>It can harm undead, unlike brilliant energy</td>
+<td>Her attacks hit undead as usual</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>Not stated</td>
+<td>1 round, as the stonestrike bonus lasts</td>
+<td>Game</td>
+<td>The game's stonestrike is a swift action that lasts 1 round.</td>
+</tr>
+<tr>
+<td>Ranged attacks</td>
+<td>A strike</td>
+<td>Her melee attacks only</td>
+<td>Our choice</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="mobile-defense">Mobile Defense<a class="anchor" href="#mobile-defense" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Tabletop</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Replaces</td>
+<td>The mercy gained at 18th level</td>
+<td>The same</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>The step</td>
+<td>One 5-foot step each round while in a defensive stance</td>
+<td>An ability that moves her up to 5 feet to a point she picks, once a round, only while the stance is on</td>
+<td>Game</td>
+<td>The game's defensive stance stops all movement (the buff bans movement), and the game has a 5-foot step only in turn-based mode.</td>
+</tr>
+<tr>
+<td>Provoking</td>
+<td>A 5-foot step does not provoke</td>
+<td>The move is a teleport and provokes nothing</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Action</td>
+<td>None</td>
+<td>A free action</td>
+<td>Game</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a> &middot; <a href="../../tabletop/">Tabletop differences</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>
