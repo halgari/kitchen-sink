@@ -49,7 +49,13 @@
 <ol class="steps">
 <li>Download the zip from <a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a>.</li>
 <li>Extract it into the game's Modifications folder, so that a <code>WrathMods.KitchenSink</code> folder ends up inside it. On Windows the folder is <code>%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications</code>. On Linux under Proton it is the same path inside the game's Proton prefix.</li>
-<li>Start the game and enable Kitchen Sink in the mod manager.</li>
+<li>Turn the mod on in <code>OwlcatModificationManagerSettings.json</code>, in the folder above Modifications (<code>%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous</code>). The game does not turn new mods on by itself. Create the file if it is not there, with this in it:
+<pre><code>{
+  "SourceDirectories": [],
+  "EnabledModifications": ["WrathMods.KitchenSink"]
+}</code></pre>
+If the file already lists mods, add <code>"WrathMods.KitchenSink"</code> to the list, separated from the others by a comma.</li>
+<li>Start the game and press Ctrl+M: the mod window lists Kitchen Sink once it has loaded. If it is not there, check the file: a JSON mistake stops every mod in it from loading, and a misspelled name is skipped.</li>
 <li>Before you remove the mod, read <a href="saves-and-uninstalling/">Saves and uninstalling</a>. Some saves need the mod to load.</li>
 </ol>
 </section>
