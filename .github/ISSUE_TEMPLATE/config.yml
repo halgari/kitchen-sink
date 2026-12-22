@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://halgari.github.io/kitchen-sink/
+    about: What each feature does, and where Kitchen Sink differs from the tabletop rules.

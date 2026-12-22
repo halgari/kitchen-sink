@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in Kitchen Sink does not work, or the game does not start with it.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Kitchen Sink version
+      description: Shown in the mod manager, or in the zip's name.
+      placeholder: "0.6.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. For a class option, say which class, archetype and level.
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: The other mods you have enabled, with versions if you know them (TabletopTweaks, ToyBox and so on). If you can, say whether the problem goes away with only Kitchen Sink enabled.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Attach Player.log, or paste the lines around the error. It is in %userprofile%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\ (on Windows). If the game hangs at start, this is the most useful thing to send.
+      render: text
+  - type: input
+    id: save
+    attributes:
+      label: Save
+      description: If it happens in a save, a link to it helps.
