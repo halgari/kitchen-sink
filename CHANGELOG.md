@@ -2,6 +2,18 @@
 
 Every Kitchen Sink release, newest first. Downloads are on the [Releases](https://github.com/halgari/kitchen-sink/releases) page. Pre-releases were for testing on GitHub only; 0.4.0 was never released on its own, and its content came out in 0.5.0.
 
+## 0.6.1, 2026-12-23
+
+Fixes the Svirfneblin and Wyrwood ability scores when TabletopTweaks-Base is installed, including characters already made on 0.6.0.
+
+What is fixed
+
+- With TabletopTweaks-Base installed, a Svirfneblin or Wyrwood got the gnome's ability adjustments (-2 Strength, +2 Constitution, +2 Charisma) on top of its own. TabletopTweaks-Base moves the gnome's ability scores into a feature of its own, and both races are built on the gnome race, so they inherited it. They no longer do, and their scores are the same with or without TabletopTweaks-Base.
+- Characters already made on 0.6.0 with TabletopTweaks-Base are corrected the next time their save loads: the race removes that gnome feature from them. Gnomes keep it.
+- With TabletopTweaks-Base installed, Player.log no longer lists six warnings about the Svirfneblin and Wyrwood races at start.
+
+Everything in 0.6.0 is included. Saves from earlier versions load as before.
+
 ## 0.6.0, 2026-12-22
 
 Adds the Planar Extremist druid archetype and completes the game's Stonelord paladin, and fixes the game hanging at start with TabletopTweaks-Base installed.
