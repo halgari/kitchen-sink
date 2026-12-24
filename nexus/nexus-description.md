@@ -1,6 +1,6 @@
 # Kitchen Sink
 
-Kitchen Sink adds tabletop Pathfinder options to Pathfinder: Wrath of the Righteous: 4 playable races, 5 classes and the Bloatmage prestige class, 80 archetypes, 10 psychic disciplines, 95 evolutions, 50 new spells, 127 new creature choices for the game's Summon Monster II to IX, 70 feats, 19 rage powers, 20 hexes, the butchering axe, 5 early firearms and 853 icons made for the mod.
+Kitchen Sink adds tabletop Pathfinder options to Pathfinder: Wrath of the Righteous: 4 playable races, 5 classes and the Bloatmage prestige class, 86 archetypes, 10 psychic disciplines, 95 evolutions, 51 new spells, 176 new creature choices for the game's Summon Monster II to IX, 78 feats, 19 rage powers, 20 hexes, the butchering axe, 5 early firearms and 860 icons made for the mod.
 
 - Psionics from Occult Adventures: the Psychic, with ten disciplines, phrenic amplifications and four archetypes, 37 psychic spells, and the Mesmerist, with stares, tricks and ten archetypes.
 - Options for the classes the game already has: the Oracle's curses, mysteries and archetypes, archetypes for the cleric, druid, fighter and rogue, the missing features of the Stonelord paladin, witch hexes, wizard focused schools, bloodrager bloodlines, alchemist discoveries and variant channeling. The Bloatmage is a new arcane prestige class.
@@ -21,7 +21,7 @@ There are 37 new psychic spells: Mind Thrust I to VI, Ego Whip I to V, Psychic C
 
 ### The Mesmerist
 
-A psychic caster who uses Charisma and has a spell list of 91 spells. He fixes a hypnotic stare on a foe, which weakens it, and painful stare makes his allies' hits on that foe deal extra damage. Bold stares add effects to the stare as he levels. He implants tricks in himself and his allies that trigger on their own, and touch treatment lifts fear, confusion, stunning and other conditions. Ten archetypes: Cult Master, Dreamstalker, Enigma, Eyebiter, Fey Trickster, Gaslighter, Hate-Monger, Material Manipulator, Mindwyrm Mesmer and Spirit Walker.
+A psychic caster who uses Charisma and has a spell list of 91 spells. He fixes a hypnotic stare on a foe, which weakens it, and painful stare makes his allies' hits on that foe deal extra damage. Bold stares add effects to the stare as he levels. He implants tricks in himself and his allies that trigger on their own, and touch treatment lifts fear, confusion, stunning and other conditions. The Manifold Stare feats add stare triggers, and Mental Potency lets him affect stronger creatures. Ten archetypes: Cult Master, Dreamstalker, Enigma, Eyebiter, Fey Trickster, Gaslighter, Hate-Monger, Material Manipulator, Mindwyrm Mesmer and Spirit Walker.
 
 ### Rage powers
 
@@ -29,7 +29,7 @@ Nineteen barbarian rage powers. Fourteen come from the Core Rulebook and the Unc
 
 ### The Gunslinger
 
-The Gunslinger from Ultimate Combat is a d10, full BAB class with good Fortitude and Reflex saves and firearm proficiency. She starts with a battered pistol, musket or blunderbuss of her choice, which counts as broken for anyone else, and the Gunsmithing feat. Grit is a pool equal to her Wisdom modifier (at least 1), regained when she critically hits or kills with a firearm and refilled at rest. She spends it on deeds gained at 1st, 3rd, 7th, 11th, 15th and 19th level: Deadeye, Gunslinger's Dodge, Quick Clear, Gunslinger Initiative, Pistol-Whip, Utility Shot, Dead Shot, Startling Shot, Targeting, Bleeding Wound, Stunning Shot, Death's Shot, Cheat Death and the rest. She also has Nimble, bonus combat and grit feats every four levels, Gun Training, True Grit, and the Amateur Gunslinger and Extra Grit feats. Deeds follow the tabletop text, including Slinger's Luck taking the second roll and the Arms and Wings targets. Three archetypes change how it plays: the Pistolero (one-handed firearms, with Up Close and Deadly and Twin Shot Knockdown), the Musket Master (two-handed firearms, with Steady Aim and Fast Musket) and the Mysterious Stranger (grit from Charisma, with Focused Aim, Lucky, Stranger's Fortune and Clipping Shot).
+The Gunslinger from Ultimate Combat is a d10, full BAB class with good Fortitude and Reflex saves and firearm proficiency. She starts with a battered pistol, musket or blunderbuss of her choice, which counts as broken for anyone else, and the Gunsmithing feat. Grit is a pool equal to her Wisdom modifier (at least 1), regained when she critically hits or kills with a firearm and refilled at rest. She spends it on deeds gained at 1st, 3rd, 7th, 11th, 15th and 19th level: Deadeye, Gunslinger's Dodge, Quick Clear, Gunslinger Initiative, Pistol-Whip, Utility Shot, Dead Shot, Startling Shot, Targeting, Bleeding Wound, Stunning Shot, Death's Shot, Cheat Death and the rest. She also has Nimble, bonus combat and grit feats every four levels, Gun Training, True Grit, and the Amateur Gunslinger and Extra Grit feats. Deeds follow the tabletop text, including Slinger's Luck taking the second roll and the Arms and Wings targets. The Sword and Pistol, Marksman's Utility and Signature Deed feats are added. Four archetypes change how it plays: the Pistolero (one-handed firearms, with Up Close and Deadly and Twin Shot Knockdown), the Musket Master (two-handed firearms, with Steady Aim and Fast Musket), the Mysterious Stranger (grit from Charisma, with Focused Aim, Lucky, Stranger's Fortune and Clipping Shot) and the Graveslinger (Ghostbane Shot, Supernatural Awareness, Ectoplasmic Anchor, Undead Hunter and Staggering Shot, for hunting the undead).
 
 ### Slayer
 
@@ -57,7 +57,7 @@ The game's Stonelord paladin gets the four features it was missing: the stone se
 
 ### Class options
 
-Witch hexes: Combat Hypnosis, Coven, Disrupt Connection, Distraction, Flight, Prehensile Hair, Summer's Heat and Swamp's Grasp, the major hexes Retribution, Witch's Charge and Withering, and the grand hexes Abominate, Death Interrupted, Dire Prophecy, Eternal Slumber and Witch's Dance. The shaman gets Silkstring Snare, Wings, Witch Hex and Hex Mastery. The Hex Vulnerability spell and the Coven Initiate feat come with them.
+Witch hexes: Combat Hypnosis, Coven, Disrupt Connection, Distraction, Flight, Prehensile Hair, Summer's Heat and Swamp's Grasp, the major hexes Retribution, Witch's Charge and Withering, and the grand hexes Abominate, Death Interrupted, Dire Prophecy, Eternal Slumber and Witch's Dance. The shaman gets Silkstring Snare, Wings, Witch Hex and Hex Mastery. The Hex Vulnerability spell and the Coven Initiate feat come with them. Two witch archetypes join the Gravewalker: the Ashiftah, a battle witch with a protecting veil and Ghostwalk, and the Bouda, with a fetish, Bouda's Eye and Hyena Shape.
 
 Variant channeling for clerics, paladins and Life oracles: choose one aspect of the deity's portfolio, and channel energy heals or harms for half as much with the variant's effect added. There are 15 for the cleric (Ale/Wine, Battle/Wrath, Bravery/Valor, Fire, Freedom, Luck, Madness, Monuments, Pain, Poison, Protection, Revenge/Vengeance, Rulership, Undeath and Weapons), and the paladin and the oracle take those that fit.
 
@@ -71,7 +71,7 @@ Four new spells: Burst of Radiance, Litany of Righteousness, Weapon of Awe and H
 
 ### Feats
 
-Thirty-seven new feats, 70 in all. They are the combat feats Dazing Assault, Stunning Assault, Devastating Strike, Riving Strike and Two-Weapon Rend; Combat Stamina, a pool of points equal to base attack bonus plus Constitution modifier, with Extra Stamina and Push the Limits; the style and unarmed feats Demonic Style, the Djinni, Efreeti and Marid chains, Scorpion Style, Punishing Kick, Paralyzing Strike, Staggering Fist, Retributive Kick, Monkey Lunge and Whirlwind Attack, each with a combat trick that spends stamina; the teamwork feats Coordinated Shot, Courage in Numbers, Improved Back to Back, Improved Outflank and Lastwall Phalanx; the channel feats Greater Channel Smite, Channeled Revival and Guided Hand; Raging Vitality, Sacred Summons, Coven Initiate and Bloatmage Initiate.
+Seventy-eight feats in all. They are the combat feats Dazing Assault, Stunning Assault, Devastating Strike, Riving Strike and Two-Weapon Rend; Combat Stamina, a pool of points equal to base attack bonus plus Constitution modifier, with Extra Stamina and Push the Limits; the style and unarmed feats Demonic Style, the Djinni, Efreeti and Marid chains, Scorpion Style, Punishing Kick, Paralyzing Strike, Staggering Fist, Retributive Kick, Monkey Lunge and Whirlwind Attack, each with a combat trick that spends stamina; the teamwork feats Coordinated Shot, Courage in Numbers, Improved Back to Back, Improved Outflank and Lastwall Phalanx; the channel feats Greater Channel Smite, Channeled Revival and Guided Hand; Raging Vitality, Sacred Summons, Coven Initiate and Bloatmage Initiate.
 
 Seven occult feats from Occult Adventures: Expanded Phrenic Pool, Extra Amplification, Extra Mesmerist Tricks, Extra Touch Treatment, Disciplinary Devotee, Psychic Adept (one psychic knack three times a day) and Psychic Disciple (one 1st-level psychic spell twice a day). Extra Amplification, Extra Mesmerist Tricks, Psychic Adept and Psychic Disciple can be taken more than once, and anyone with the Intelligence can take the last two. The Psychic and the Mesmerist also work with the game's Spell Specialization and Destructive Dispel feats now.
 
@@ -97,7 +97,7 @@ The Summoner is a full class with an eidolon that grows with you. You shape the 
 
 ### Summoner archetypes
 
-Four archetypes for the Summoner (not the Unchained Summoner). The Synthesist fuses with the eidolon instead of calling it: the summoner wears its form, uses its Strength, Dexterity and Constitution and its natural attacks, and its hit points become temporary hit points. It comes with Fused Link, Shielded Meld and Greater Shielded Meld, Maker's Jump, and the Rejuvenate Eidolon spell. The Master Summoner gives up most of the eidolon for many more summons. The Evolutionist's Mutate Eidolon opens the evolution window outside of level-up to reshape the eidolon. The Naturalist casts summon nature's ally as Nature's Call and gives the eidolon, and later the summoner, animal focus aspects.
+Four archetypes for the Summoner (not the Unchained Summoner). The Synthesist fuses with the eidolon instead of calling it: the summoner wears its form, uses its Strength, Dexterity and Constitution and its natural attacks, and its hit points become temporary hit points. It comes with Fused Link, Shielded Meld and Greater Shielded Meld, Maker's Jump, and the Rejuvenate Eidolon spell. The Master Summoner gives up most of the eidolon for many more summons. The Evolutionist's Mutate Eidolon opens the evolution window outside of level-up to reshape the eidolon. The Naturalist casts summon nature's ally as Nature's Call and gives the eidolon, and later the summoner, animal focus aspects. Three archetypes for the Unchained Summoner: the Devil Binder (a lawful evil or lawful neutral summoner with a devil eidolon, infernal arcana in place of summon monster, and infernal bloodline powers), the Soulbound Summoner (the eidolon shares her alignment, an oracle curse, and a life link that heals the eidolon even when it is dead) and the Devil Impostor (fiendish summons and devil's flesh). The Extra Evolution and Extra Summons feats give more evolution points and more uses of summon monster, and seventeen new creatures join the Summon Monster lists.
 
 The Shape Eidolon evolution page has a search field, and keeps its point cost headings ("1 Point" and so on).
 
@@ -111,9 +111,17 @@ The Magic Jar spell sends your soul into a jar, which in the game is your own bo
 
 ## Requirements and installation
 
-Kitchen Sink is an Owlcat modification for Pathfinder: Wrath of the Righteous.
+Kitchen Sink works with Unity Mod Manager and with the game's own mod manager, the Owlcat one. Install it with one of them, not both. Unity Mod Manager is the one most players already use, so use it if you have it.
+
+**With Unity Mod Manager (recommended)**
 
 1. Download the zip from the Files tab on this page, or from the GitHub releases page: https://github.com/halgari/kitchen-sink/releases
+2. Open the Unity Mod Manager app and pick Pathfinder: Wrath of the Righteous. If Unity Mod Manager is not in the game yet, set the game folder on its Install tab and press Install. Then go to the Mods tab. Drag the zip onto the window, or press Install Mod and choose the zip. To do it by hand, extract the zip into the Mods folder in the game's folder, so that a WrathMods.KitchenSink folder with an Info.json in it ends up there.
+3. Start the game and press Ctrl+F10: the Unity Mod Manager window lists Kitchen Sink once it has loaded. Unticking its box, pressing Save and restarting the game turns it off. To remove it, right-click it in the app's Mods tab and choose Uninstall.
+
+**With the game's own mod manager**
+
+1. Download the zip as above.
 2. Extract it into the game's Modifications folder, so that a WrathMods.KitchenSink folder ends up inside it. On Windows the folder is %USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications. On Linux under Proton it is the same path inside the game's Proton prefix.
 3. Turn the mod on in OwlcatModificationManagerSettings.json, in the folder above Modifications (%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous). The game does not turn new mods on by itself. Create the file if it is not there, with this in it:
 
@@ -126,11 +134,16 @@ Kitchen Sink is an Owlcat modification for Pathfinder: Wrath of the Righteous.
 
    If the file already lists mods, add "WrathMods.KitchenSink" to the list, separated from the others by a comma. Kitchen Sink is "WrathMods.KitchenSink" and Wrath of the Crafters is "WrathMods.TabletopCrafting".
 4. Start the game and press Ctrl+M: the mod window lists Kitchen Sink once it has loaded. If it is not there, check the file: a JSON mistake stops every mod in it from loading, and a misspelled name is skipped.
-5. Before you remove the mod, read the notes below. Some saves need the mod to load.
+
+**If it is installed both ways**
+
+Only the first copy to start is used, and the other does nothing. The game shows a message at the main menu that names both installs, and Player.log says the same. Delete one of the two WrathMods.KitchenSink folders and the message goes away. To move from one manager to the other, remove the old install first, then install with the new manager. A save does not depend on which manager loaded the mod.
+
+Before you remove the mod, read the notes below. Some saves need the mod to load.
 
 ## Compatibility and saves
 
-This is version 0.6.1. Later releases keep the same mod ID, so saves carry over as the mod grows. Install only one Kitchen Sink at a time.
+This is version 0.7.0. Later releases keep the same mod ID, so saves carry over as the mod grows. Install only one Kitchen Sink at a time, through one mod manager.
 
 Kitchen Sink works alongside TabletopTweaks-Base and TabletopTweaks-Core (tested with 2.6.18 and 0.7.17). When another mod changes game data that Kitchen Sink builds on, the affected Kitchen Sink content may be left out, and each case is logged to Player.log on a line marked [KitchenSink].
 

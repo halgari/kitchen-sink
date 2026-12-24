@@ -2,6 +2,37 @@
 
 Every Kitchen Sink release, newest first. Downloads are on the [Releases](https://github.com/halgari/kitchen-sink/releases) page. Pre-releases were for testing on GitHub only; 0.4.0 was never released on its own, and its content came out in 0.5.0.
 
+## 0.7.0, 2026-12-24
+
+Adds the Devil Binder, Soulbound Summoner, Devil Impostor, Ashiftah, Bouda and Graveslinger archetypes, Manifold Stare and Mental Potency, new Summon Monster creatures, and Unity Mod Manager support.
+
+What is new
+
+- Devil Binder (Unchained summoner): a lawful evil or lawful neutral summoner whose eidolon is always a devil. Infernal Binding limits the eidolon's attacks and gives it Charisma, Infernal Arcana gives it a spell-like ability every 2 levels in place of summon monster, Infernal Affinity gives the summoner the infernal bloodline powers, and the eidolon can smite chaos.
+- Soulbound Summoner (Unchained summoner): the eidolon always has the summoner's alignment, the summoner takes an oracle curse, can sacrifice hit points to heal the eidolon even when it is dead, and the eidolon has more evolution points and, from 7th level, no subtype requirements for its evolutions.
+- Devil Impostor (Unchained summoner): creatures called with summon monster have the fiendish template whatever the summoner's alignment, and at 4th level the eidolon gains fire resistance (or immunity) and can take evolutions of the devil subtype. Only part of this archetype is built, and the differences page lists what is left out.
+- Ashiftah (witch): a battle witch with a protecting veil in place of a familiar, Ghostwalk in place of her 2nd level hex and Deliver Touch Spells at 3rd level.
+- Bouda (witch): an evil witch with a fetish in place of a familiar, touch spell delivery from 3rd level, Bouda's Eye in place of her 1st level hex and Hyena Shape in place of her 10th level hex.
+- Graveslinger (gunslinger): Ghostbane Shot, Supernatural Awareness, Ectoplasmic Anchor, Undead Hunter and Staggering Shot, for a gunslinger who hunts the undead.
+- Gunslinger feats: Sword and Pistol, Marksman's Utility and Signature Deed.
+- Manifold Stare (three feats, mesmerist levels 3, 9 and 15): the painful stare can trigger one more time per round for each.
+- Mental Potency (mesmerist, 5th level): the Hit Die limit of his enchantment and illusion spells goes up by 1, and by 1 more for every 5 levels after 5th, to 4 at 20th level. The Hate-Monger and the Spirit Walker give it up.
+- Telekinetic Projectile: a psychic cantrip that makes an ordinary ranged attack for 1d6 bludgeoning damage.
+- Psychic Inception now also works on spells: the mesmerist's mind-affecting spells and abilities reach a creature under his stare that is immune only to mind-affecting effects.
+- Extra Evolution and Extra Summons: summoner feats that give the eidolon more evolution points (up to five times) and the summoner more uses of summon monster.
+- New Summon Monster creatures on the game's own models: the roc, the four mephits, the erinyes, the horse, the tiger and dire tiger, the lion and dire lion, the wolverine, the deinonychus, the invisible stalker, and the lantern, hound and trumpet archons (archons use stand-in models). They are 49 new choices for the game's Summon Monster II to IX and are also on the Summoner's own summon monster list, and lawful good Planar Extremists can convert to them.
+- Install through Unity Mod Manager or through the game's own mod manager, one of the two. If Kitchen Sink is installed both ways, the game shows a message at the main menu that names both installs.
+- When the content load finds problems, such as another mod changing data Kitchen Sink depends on, the game shows a message at the main menu that names the files and points to Player.log.
+
+What changes for existing characters
+
+- Eidolons now have an alignment. Every eidolon and every Planar Extremist companion gets the alignment of its subtype (angel good, azata chaotic good, demon chaotic evil, devil lawful evil, elemental true neutral), and the first summoner's eidolon and a Soulbound Summoner's eidolon take their master's alignment. It is set when the eidolon gets its master, when it joins the party, when a save loads and when its master's alignment changes, so eidolons in existing saves have it after the next load.
+- The Fey Trickster keeps the spellbook it has until the character respecs. New Fey Tricksters get Nature's Lure, a divine spellbook with the druid and ranger spell lists and orisons, in place of the mesmerist's psychic spells and knacks. Burst of Radiance joins that list.
+
+Everything in 0.6.1 is included. Saves from earlier versions load as before.
+
+Install it with Unity Mod Manager (drag the zip onto its Mods tab) or with the game's own mod manager (extract it into the Modifications folder and enable it), not both. If both are installed the game shows a message at the main menu and uses the first copy that starts.
+
 ## 0.6.1, 2026-12-23
 
 Fixes the Svirfneblin and Wyrwood ability scores when TabletopTweaks-Base is installed, including characters already made on 0.6.0.

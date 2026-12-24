@@ -18,9 +18,19 @@ Owlcat brought a huge amount of Pathfinder into the game, but some options never
 
 ## Status
 
-The current version is 0.6.1. It fixes the Svirfneblin and Wyrwood ability scores with TabletopTweaks-Base installed, and corrects characters already made on 0.6.0 when their save loads. 0.6.0 added the Planar Extremist druid archetype and the four features the game's Stonelord paladin was missing, and fixed the game hanging at start with TabletopTweaks-Base installed. 0.5.0 added the Oracle (three curses, three mysteries and four archetypes), the Bloatmage prestige class, archetypes for the cleric (5), fighter (13) and rogue (25), 20 witch hexes, variant channeling, wizard focused schools, bloodrager bloodlines, alchemist discoveries, five anti-magic rage powers, combat, stamina, style and teamwork feats, and 320 new icons, on top of the Psychic, the Mesmerist, the Gunslinger, the Summoner, necromancy and the four races. Report problems on the [issues page](https://github.com/halgari/kitchen-sink/issues/new/choose). Download it from [Releases](https://github.com/halgari/kitchen-sink/releases); what changed in each version is in the [changelog](CHANGELOG.md), and the documentation is at https://halgari.github.io/kitchen-sink/.
+The current version is 0.7.0. It adds the Devil Binder, Soulbound Summoner and Devil Impostor summoner archetypes, the Ashiftah and Bouda witch archetypes, the Graveslinger gunslinger archetype, the Manifold Stare and Mental Potency mesmerist feats, 49 new Summon Monster creatures, and installs through Unity Mod Manager as well as the game's own mod manager. Eidolons now have their subtype's alignment, and the Fey Trickster casts from the druid and ranger lists. Earlier versions added the Planar Extremist, the Stonelord's missing features, the Oracle, the Bloatmage, archetypes for many classes, the Psychic, the Mesmerist, the Gunslinger, the Summoner, necromancy and four races. Report problems on the [issues page](https://github.com/halgari/kitchen-sink/issues/new/choose). Download it from [Releases](https://github.com/halgari/kitchen-sink/releases); what changed in each version is in the [changelog](CHANGELOG.md), and the documentation is at https://halgari.github.io/kitchen-sink/.
 
 ## Installing
+
+Kitchen Sink works with Unity Mod Manager and with the game's own mod manager, the Owlcat one. Install it with one of them, not both. Unity Mod Manager is the one most players already use, so use it if you have it.
+
+With Unity Mod Manager:
+
+1. Download the zip from Releases.
+2. Open the Unity Mod Manager app and pick Pathfinder: Wrath of the Righteous. If Unity Mod Manager is not in the game yet, set the game folder on its Install tab and press Install. Then go to the Mods tab. Drag the zip onto the window, or press Install Mod and choose the zip. To do it by hand, extract the zip into the Mods folder in the game's folder, so that a `WrathMods.KitchenSink` folder with an `Info.json` in it ends up there.
+3. Start the game and press Ctrl+F10: the Unity Mod Manager window lists Kitchen Sink once it has loaded. Unticking its box, pressing Save and restarting the game turns it off. To remove it, right-click it in the app's Mods tab and choose Uninstall.
+
+With the game's own mod manager:
 
 1. Download the zip from Releases.
 2. Extract it into the game's Modifications folder, so that a `WrathMods.KitchenSink` folder ends up inside it. On Windows the folder is `%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications`. On Linux under Proton it is the same path inside the game's Proton prefix.
@@ -35,6 +45,8 @@ The current version is 0.6.1. It fixes the Svirfneblin and Wyrwood ability score
 
    If the file already lists mods, add `"WrathMods.KitchenSink"` to the list, separated from the others by a comma. Kitchen Sink is `"WrathMods.KitchenSink"` and Wrath of the Crafters is `"WrathMods.TabletopCrafting"`.
 4. Start the game and press Ctrl+M: the mod window lists Kitchen Sink once it has loaded. If it is not there, check the file: a JSON mistake stops every mod in it from loading, and a misspelled name is skipped.
+
+If it is installed both ways, only the first copy to start is used and the other does nothing. The game shows a message at the main menu that names both installs. Delete one of the two `WrathMods.KitchenSink` folders and the message goes away.
 
 Saves made with Kitchen Sink may not load without it. Read Saves and uninstalling in the documentation before you remove it.
 
