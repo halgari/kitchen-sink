@@ -98,6 +98,12 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
 <li>Ability Increase is limited per ability (the second increase in one ability from 6th, the third from 12th, the
         fourth from 18th). The SRD counts the increases beyond the first over all abilities together, one more for every
         6 levels, so at 6th a player here can take a second increase in two abilities where the SRD allows one.</li>
+<li>Extra Evolution adds its points to the pool, so the Shape Eidolon page and the old evolution steps both count them.
+        The old steps list as many steps per level as the pool table has points, so a summoner who leaves points unspent
+        and takes Extra Evolution can have more points than steps; the Shape Eidolon page has no such limit. Extra Summons is
+        once for every five summoner levels read as the level divided by five, rounded down: the first at 5th level, though
+        the feat's own prerequisite is summoner 1st. Both feats are shared by the Unchained Summoner (see
+        summoner-unchained-tabletop-differences.md).</li>
 </ol>
 <h2 id="summoner">Summoner<a class="anchor" href="#summoner" title="Link to this heading">¶</a></h2>
 <p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Summoner" rel="noopener">Summoner</a></p>
@@ -195,6 +201,20 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
 <td>At 20th level</td>
 <td>SRD</td>
 <td></td>
+</tr>
+<tr>
+<td>Extra Evolution (feat)</td>
+<td>The eidolon's evolution pool grows by 1; once at 1st level, and again at 5th, 10th, 15th and 20th</td>
+<td>The same: one point each, up to five times, offered at those levels</td>
+<td>SRD</td>
+<td>Item 14 of the first list.</td>
+</tr>
+<tr>
+<td>Extra Summons (feat)</td>
+<td>One more summon monster use a day; multiple times, once for every five summoner levels</td>
+<td>The same: one use each, once at 5th, up to four at 20th</td>
+<td>SRD</td>
+<td>Item 14 of the first list. Both summoners share the pool of uses.</td>
 </tr>
 <tr>
 <td>Bond Senses, Shield Ally, Maker's Call, Transposition, Aspect, Greater Shield Ally, Life Bond, Merge Forms, Greater Aspect, Twin Eidolon</td>
@@ -526,7 +546,7 @@ it lists each place the mod differs from the Pathfinder SRD (Archives of Nethys)
 <td>Natural attacks magic for DR; from summoner 10th also the eidolon's alignment</td>
 <td>Same; the alignment is the summoner's</td>
 <td>SRD</td>
-<td>The eidolon shares its summoner's alignment on tabletop; here the summoner's is read at each hit.</td>
+<td>The eidolon shares its summoner's alignment on tabletop. The eidolon unit has its summoner's alignment (the character sheet shows it), set when it is made, on a level-up, after a load and when the summoner's alignment changes.</td>
 </tr>
 <tr>
 <td>Pounce (1)</td>
@@ -689,10 +709,106 @@ no entropic or resolute template. The mod does the same.</p>
 Leopard, Monitor lizard, Dire boar, Dire wolf, Grizzly bear, Hell hound, Babau, Bralani azata, Lillend azata, Vrock,
 Mastodon, Astral deva, Ghaele azata and the summoned elementals of the game). For the others the mod makes a summoned
 copy of the game's monster (the Summoned faction, no loot and no experience, as the game makes its summoned units):
-Giant centipede, Boar, Dretch, Salamander, Shadow demon, Succubus, Dire bear, Triceratops, Glabrezu and Nalfeshnee. The
-creatures keep the game's own statistics, abilities and challenge rating, which differ from the tabletop ones in
-places.</p>
-<p>Menu sizes: summon monster I has 2 variants, II 10, III 14, IV 20, V 19, VI 24, VII 22, VIII 19, IX 14. The long menus
+Giant centipede, Boar, Dretch, Salamander, Shadow demon, Succubus, Dire bear, Triceratops, Glabrezu, Nalfeshnee, Horse,
+the four Mephits, Erinyes and Roc. The creatures keep the game's own statistics, abilities and challenge rating, which
+differ from the tabletop ones in places.</p>
+<p>Some creatures have no model of their own in the game. They wear the model of another creature, on a summoned unit whose
+size, hit dice and ability scores are set to the SRD's where the game's unit data allows it (the attacks, natural armor,
+speed and special abilities are those of the unit the creature is built on, so they differ from the tabletop ones):</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Creature</th>
+<th>List</th>
+<th>Model</th>
+<th>Built on</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tiger</td>
+<td>IV</td>
+<td>the shifter's tiger form</td>
+<td>the game's summoned smilodon</td>
+<td>Large, 6 Hit Dice, Strength 23, Dexterity 15, Constitution 17</td>
+</tr>
+<tr>
+<td>Dire tiger</td>
+<td>VI</td>
+<td>the shifter's tiger form, a fifth larger</td>
+<td>the game's summoned smilodon</td>
+<td>Large, the smilodon's own statistics (14 Hit Dice, Strength 27, Dexterity 15, Constitution 17), which are the SRD's</td>
+</tr>
+<tr>
+<td>Lion</td>
+<td>IV</td>
+<td>the smilodon</td>
+<td>the game's summoned smilodon</td>
+<td>Large, 5 Hit Dice, Strength 21, Dexterity 17, Constitution 15</td>
+</tr>
+<tr>
+<td>Dire lion</td>
+<td>V</td>
+<td>the smilodon, a fifth larger</td>
+<td>the game's summoned smilodon</td>
+<td>Large, 8 Hit Dice, Strength 25, Dexterity 15, Constitution 19</td>
+</tr>
+<tr>
+<td>Wolverine</td>
+<td>III</td>
+<td>the shifter's wolverine form</td>
+<td>the game's summoned leopard</td>
+<td>Medium (the model is a Large dire wolverine, shown one size smaller), 3 Hit Dice, Strength 14, Dexterity 15, Constitution 19</td>
+</tr>
+<tr>
+<td>Deinonychus</td>
+<td>IV</td>
+<td>the velociraptor animal companion, half as large again</td>
+<td>the game's summoned leopard</td>
+<td>Medium, 4 Hit Dice, Strength 17, Dexterity 15, Constitution 19, pounce</td>
+</tr>
+<tr>
+<td>Invisible stalker</td>
+<td>VI</td>
+<td>the medium air elemental</td>
+<td>the game's summoned medium air elemental</td>
+<td>Medium, 8 Hit Dice, Strength 16, Dexterity 19, Constitution 18, invisible for as long as it lasts; it has no whirlwind</td>
+</tr>
+<tr>
+<td>Lantern archon</td>
+<td>III</td>
+<td>the will-o'-wisp</td>
+<td>the game's yellow will-o'-wisp</td>
+<td>Small, lawful good, 3 Hit Dice, flies, light ray (ranged touch, 2d6 damage)</td>
+</tr>
+<tr>
+<td>Hound archon</td>
+<td>IV</td>
+<td>the werewolf</td>
+<td>the game's werewolf</td>
+<td>Medium, lawful good, 6 Hit Dice, damage reduction 10 against evil</td>
+</tr>
+<tr>
+<td>Trumpet archon</td>
+<td>IX</td>
+<td>the Movanic deva</td>
+<td>the game's summoned astral deva</td>
+<td>Medium, lawful good, 12 Hit Dice</td>
+</tr>
+</tbody>
+</table></div>
+<p>The game's alignment of a unit is one field of its blueprint, and the evil, good, lawful and chaotic subtypes are facts
+some units carry (the erinyes has the evil and lawful subtypes, the wisp and the werewolf have none). The archons are set
+to lawful good, and the evil, wisp and lycanthrope facts of the units they are built on (immunity to sonic, spell
+immunity, invisibility, damage reduction against silver) are left off; they are given the extraplanar, good and lawful
+subtype facts instead. There is no archon subtype in the game. The archons do not have the archon abilities the SRD lists
+(the lantern archon's aura of menace, the hound archon's aura of menace and change shape, the trumpet
+archon's trumpet and spells). The lantern archon has one light ray (a ranged touch for 2d6 damage; the SRD's second ray
+per round is not given) that its brain casts, and a light touch of the same damage in melee. The others attack and defend
+with the unit they are built on: a sword and a
+bite for the werewolf, and the astral deva's attacks and abilities for the trumpet archon.</p>
+<p>Menu sizes: summon monster I has 2 variants, II 11, III 17, IV 31, V 30, VI 36, VII 27, VIII 23, IX 16. The long menus
 are the SRD rule applied to the elementals too (four elements at every size).</p>
 <p>The SRD lists name these creatures that the game has no unit for (or only an unused test unit that no spell
 calls, which is not safe to call), so they are left out:</p>
@@ -710,27 +826,27 @@ calls, which is not safe to call), so they are left out:</p>
 </tr>
 <tr>
 <td>II</td>
-<td>Giant ant (worker), Goblin dog, Horse, Hyena, Lemure, Octopus, Squid</td>
+<td>Giant ant (worker), Goblin dog, Hyena, Lemure, Octopus, Squid</td>
 </tr>
 <tr>
 <td>III</td>
-<td>Giant ant (soldier), Ape, Aurochs, Cheetah, Constrictor, Crocodile, Dire bat, Electric eel, Lantern archon, Shark, Wolverine</td>
+<td>Giant ant (soldier), Ape, Aurochs, Cheetah, Constrictor, Crocodile, Dire bat, Electric eel, Shark</td>
 </tr>
 <tr>
 <td>IV</td>
-<td>Giant ant (drone), Bison, Deinonychus, Dire ape, Giant scorpion, Giant wasp, Hound archon, Lion, Mephit (any), Pteranodon, Rhinoceros</td>
+<td>Giant ant (drone), Bison, Dire ape, Giant scorpion, Giant wasp, Pteranodon, Rhinoceros</td>
 </tr>
 <tr>
 <td>V</td>
-<td>Ankylosaurus, Bearded devil, Dire lion, Giant moray eel, Kyton, Orca, Woolly rhinoceros, Xill</td>
+<td>Ankylosaurus, Bearded devil, Giant moray eel, Kyton, Orca, Woolly rhinoceros, Xill</td>
 </tr>
 <tr>
 <td>VI</td>
-<td>Dire tiger, Elasmosaurus, Elephant, Erinyes, Giant octopus, Invisible stalker, Shadow mastiff</td>
+<td>Elasmosaurus, Elephant, Giant octopus, Shadow mastiff</td>
 </tr>
 <tr>
 <td>VII</td>
-<td>Bebelith, Bone devil, Brachiosaurus, Dire crocodile, Dire shark, Giant squid, Roc, Tyrannosaurus</td>
+<td>Bebelith, Bone devil, Brachiosaurus, Dire crocodile, Dire shark, Giant squid, Tyrannosaurus</td>
 </tr>
 <tr>
 <td>VIII</td>
@@ -738,7 +854,7 @@ calls, which is not safe to call), so they are left out:</p>
 </tr>
 <tr>
 <td>IX</td>
-<td>Ice devil, Trumpet archon</td>
+<td>Ice devil</td>
 </tr>
 </tbody>
 </table></div>

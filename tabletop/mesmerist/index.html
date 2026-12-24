@@ -44,7 +44,7 @@
 <p class="lede">This page lists each place the Mesmerist class differs from the Pathfinder SRD (Archives of Nethys), or reads an
 unclear rule one way. It covers the class, its psychic spells and knacks, consummate liar, hypnotic stare and painful
 stare, towering ego, the bold stares, touch treatment and piercing gaze, psychic spellcasting, and the trick system
-with its tricks and masterful tricks, and the Extra Mesmerist Tricks and Extra Touch Treatment feats. The archetypes are in mesmerist-archetypes-tabletop-differences.md.</p>
+with its tricks and masterful tricks, mental potency, and the Extra Mesmerist Tricks, Extra Touch Treatment and Manifold Stare feats. The archetypes are in mesmerist-archetypes-tabletop-differences.md.</p>
 <p>The Why column says where each difference comes from:</p>
 <ul>
 <li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
@@ -95,10 +95,27 @@ with its tricks and masterful tricks, and the Extra Mesmerist Tricks and Extra T
       Spell feat is not built (the feat is judged with the occult feats). Dreamwalker, which replaces manifold tricks at
       5th, only works in dreamscapes, which Wrath does not have, so it is not built and she keeps manifold tricks (an
       archetype removes only what a built feature replaces). Somnomancer's option to learn witch hexes in place of tricks is not built.</li>
-<li>Not built, each its own SRD row: mental potency, glib lie (rejected: social), rule minds, the bold stares the
+<li>Not built, each its own SRD row: glib lie (rejected: social), rule minds, the bold stares the
       SRD shards judged maybe or reject (allure, disquiet, distracted, infiltration, lethality, nightblindness,
       nightmare, oscillation, restriction, sabotage, sensed, susceptibility, unaided, and the other devilbane gazes), and
       the tricks judged maybe or reject in tricks.tsv.</li>
+<li>Mental potency only has the Hit Die half. The game's enchantment and illusion spells have no cap on how many
+      creatures they affect (Sleep, Hypnotism, Deep Slumber and Color Spray reach everything in their area), so the extra
+      creature has nothing to add to. The Hit Die limit lives in two places in
+      the game's spell data, and two Harmony patches (approved by the user) add the bonus to both: the Hit Die condition
+      inside a spell's effect and the Hit Die target restriction (Daze). Both only ever let a creature through that was
+      refused, and only for a caster who has Mental Potency casting an enchantment or illusion spell of the mesmerist's
+      (cast from the mesmerist's spellbook; a spell cast without a spellbook counts when it is on the mesmerist list). Daze's
+      target check, which has no spell cast to read the spellbook from, counts any Daze by a caster with the feature. Fixed
+      limits (Color Spray's 2 and 4 Hit Dice tiers, Daze's 4) and the shared pool values (Sleep, Hypnotism, Deep Slumber)
+      are raised alike. The Hate-Monger (xenophobe) and the Spirit Walker (undead inception) replace it, as on tabletop;
+      the tabletop eyebiter's staring eye replaces it too, but staring eye is not built, so the eyebiter keeps it
+      (an archetype removes only what a built feature replaces). Cult Master and Mindwyrm Mesmer keep it.</li>
+<li>Manifold Stare is three chained feats (Manifold Stare, II at mesmerist level 9, III at 15) instead of one feat taken
+      again at those levels, so each one checks its own level. The first needs mesmerist level 3 and painful stare, so the
+      cult master and the mindwyrm mesmer, who replace painful stare, cannot take it. It is offered in the feat lists and in
+      place of a bold stare. Each extra trigger is a full trigger: the painful stare damage is added again, and the stare
+      feat on (two with Compounded Pain) applies again, with its saving throw.</li>
 </ol>
 <h2 id="mesmerist">Mesmerist<a class="anchor" href="#mesmerist" title="Link to this heading">¶</a></h2>
 <p class="srd"><span class="srd-label">SRD:</span> <a href="https://aonprd.com/ClassDisplay.aspx?ItemName=Mesmerist" rel="noopener">Mesmerist</a></p>
@@ -247,7 +264,14 @@ with its tricks and masterful tricks, and the Extra Mesmerist Tricks and Extra T
 <td>Item 5.</td>
 </tr>
 <tr>
-<td>Mental potency, glib lie, rule minds</td>
+<td>Mental potency</td>
+<td>5th level: the Hit Die limit and the total Hit Dice of each enchantment or illusion spell rise by 1, and the number of creatures one of those spells affects by 1 when it targets several; +1 more per 5 levels past 5th, to +4 at 20th</td>
+<td>The Hit Die limit rises by 1 at 5th, 2 at 10th, 3 at 15th and 4 at 20th, on the mesmerist's enchantment and illusion spells (Daze, Color Spray, Sleep, Hypnotism, Deep Slumber)</td>
+<td>Game</td>
+<td>Item 12.</td>
+</tr>
+<tr>
+<td>Glib lie, rule minds</td>
 <td>Class features</td>
 <td>Not built</td>
 <td>Our choice</td>
@@ -316,6 +340,13 @@ with its tricks and masterful tricks, and the Extra Mesmerist Tricks and Extra T
 <td>Automatic on the first qualifying hit each round whose added damage gets through (item 1); a precision part of the damage, so creatures immune to precision damage or protected by fortification take none and the round is not used</td>
 <td>Our choice</td>
 <td>Not on hits by the stared creature on itself.</td>
+</tr>
+<tr>
+<td>Manifold Stare</td>
+<td>One more painful stare trigger each round; taken at 3rd, 9th and 15th level; stacks</td>
+<td>Same, as three chained feats; the round is the 6 seconds after the first trigger</td>
+<td>SRD</td>
+<td>Item 13.</td>
 </tr>
 <tr>
 <td>Painful stare and several mesmerists</td>
@@ -421,9 +452,9 @@ gazes are from Occult Origins 13)</p>
 <tr>
 <td>Psychic Inception</td>
 <td>Stare affects mindless creatures and those immune to mind affecting effects; a mind affecting spell has a partial effect on them</td>
-<td>The stare and its penalties reach them (the immunity half of the game's spell resistance rule and the buff immunities are bypassed for the stare only)</td>
+<td>The stare and its penalties reach them (the immunity half of the game's spell resistance rule and the buff immunities are bypassed for the stare). His other mind affecting spells and abilities (the game's mind affecting family: the descriptors its undead immunity lists) also reach a creature under his stare that is immune only for that reason: it gets +2 on its saving throw, and each round (and when the effect lands) a d100 of 50 or less lets it act normally for that round, the effect's buff switched off for the round and back on at the next failed roll, its duration running. When the stare ends the effect is released. The effect needs a buff on the creature to be switched; an effect without one (damage alone) gets the +2 only.</td>
 <td>Game</td>
-<td>The partial effect of the mesmerist's other mind affecting spells is not built.</td>
+<td>An immunity of another kind (sleep, stun, paralysis, a blanket spell immunity) holds, as with Undead Inception. The 50% roll is the creature's round check, made on the stare's round tick rather than the creature's own turn. No Harmony: the game's spell resistance and buff immunity rule events are lifted from the mesmerist's feature, as Undead Inception does.</td>
 </tr>
 <tr>
 <td>Sapped Magic</td>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Witch archetypes • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Witch archetypes.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/witch-archetypes/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Witch archetypes • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Witch archetypes.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/witch-archetypes/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#what-is-built">What is built</a></li><li><a href="#ashiftah">Ashiftah</a></li><li><a href="#bouda">Bouda</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Witch archetypes</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../archetypes/">Archetypes</a></li></ul></aside>
+<p class="lede">A review sheet for the witch archetypes built so far: Ashiftah and Bouda (and the entries for the other archetypes that were looked at and not built). It lists each place the mod differs from the Pathfinder SRD (Archives of Nethys), or
+reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Hexes, the code in src/KitchenSink/Hexes/WitchArchetypes.cs and
+src/KitchenSink/Necromancy/DeliverTouchSpells.cs, and the AoN archetype pages linked in each section.</p>
+<h2 id="what-is-built">What is built<a class="anchor" href="#what-is-built" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Archetype</th>
+<th>Built</th>
+<th>Not built</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Witch%20Ashiftah" rel="noopener">Ashiftah</a></td>
+<td>Protecting Veil, Ghostwalk, Deliver Touch Spells</td>
+<td>Fog of War (reject)</td>
+</tr>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Witch%20Bouda" rel="noopener">Bouda</a></td>
+<td>Evil only; Fetish, Bouda's Eye, Hyena Shape</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ashiftah">Ashiftah<a class="anchor" href="#ashiftah" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Protecting Veil holds her spells like a familiar</td>
+<td>A flavor feature. A witch needs no familiar to prepare spells in Wrath, so nothing changes in how she prepares</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Ghostwalk: a move action after using a hex makes her invisible as vanish, and she can take a 5 foot step</td>
+<td>The move action works for 6 seconds after a successful hex cast (one round) and applies the game's Vanish invisibility for 1 round per witch level. There is no 5 foot step</td>
+<td>Game, the turn based mode has no 5 foot step</td>
+</tr>
+<tr>
+<td>Deliver Touch Spells: after casting, a full round action sends a scrap of veil to a target within 20 feet</td>
+<td>A toggle like the Gravewalker's. While on, a touch spell at another creature becomes a ranged touch attack within 20 feet and casting it is a full round action</td>
+<td>Our choice, the same shape as the existing Deliver Touch Spells feature</td>
+</tr>
+<tr>
+<td>Fog of War: a 20 foot mist where every square counts as within 30 feet for her hexes</td>
+<td>Not built. Hex range comes from the ability itself, so a range override needs a new Harmony patch. The 6th level hex stays</td>
+<td>Game</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="bouda">Bouda<a class="anchor" href="#bouda" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Evil alignments only</td>
+<td>The archetype has an alignment prerequisite (any evil), checked when the archetype is chosen</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Fetish replaces the familiar</td>
+<td>A flavor feature for the familiar; the fetish's delivery is the Fetish delivery toggle</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Fetish: from 3rd level delivers touch spells 30 feet away (60 at 10th, 90 at 15th), 1 use a day per 4 levels at least 1</td>
+<td>A toggle. A touch spell cast at another creature that is out of reach spends one use of the fetish (one a day at 3rd level, then one more at 8th level and each 4 levels after: 2 at 8th, 3 at 12th, 4 at 16th, 5 at 20th). The cast is a free action instead of a full round action. A spell cast on herself or at a creature within reach spends nothing</td>
+<td>Our choice for the toggle (no use per cast on a target within reach)</td>
+</tr>
+<tr>
+<td>Bouda's Eye: the evil eye with 3 + Intelligence modifier rounds, and the target can shorten it with a save</td>
+<td>The evil eye kinds the game has, as variants: armor class, attack rolls, saving throws, skill checks and ability checks together. Penalty -2, -4 from 8th level. The Will save shortens the duration to 1 round. Once a day she can give two penalties at once</td>
+<td>Game for the merged skill and ability checks, Wrath has no separate ability checks</td>
+</tr>
+<tr>
+<td>Hyena Shape: becomes a hyena or dire hyena, a number of times a day equal to her Intelligence modifier, for 1 hour per level; she can cast spells in this form (Natural Spell)</td>
+<td>Uses the game's Beast Shape II form (the game has no hyena model) with the Natural Spell feature while it lasts. At 20th level the change is at will</td>
+<td>Game, no hyena or dire hyena form exists</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a> &middot; <a href="../../tabletop/">Tabletop differences</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

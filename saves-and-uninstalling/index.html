@@ -32,8 +32,8 @@
     </form>
   </div>
 </header>
-<div class="layout no-toc">
-
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#installing">Installing</a></li><li><a href="#saves">Saves</a></li></ol></details></nav>
 <main id="main">
 <article class="prose">
 <header class="pagehead">
@@ -41,7 +41,13 @@
 <h1>Saves and uninstalling</h1>
 </header>
 
-<p class="lede">A save with minions in it needs Kitchen Sink to load, so release every minion before you uninstall. Corpses that were
+<h2 id="installing">Installing<a class="anchor" href="#installing" title="Link to this heading">¶</a></h2>
+<p class="lede">Kitchen Sink works with Unity Mod Manager and with the game's own mod manager, the Owlcat one. Install it with one of them, not both. Unity Mod Manager is the one most players already use, so use it if you have it.</p>
+<p>With Unity Mod Manager, open its app and pick Pathfinder: Wrath of the Righteous. If Unity Mod Manager is not in the game yet, set the game folder on its Install tab and press Install. Then go to the Mods tab, and drag the zip onto the window or press Install Mod and choose the zip. By hand, extract the zip into the Mods folder in the game's folder, so that a WrathMods.KitchenSink folder with an Info.json in it ends up there. In the game, Ctrl+F10 opens the Unity Mod Manager window, which lists Kitchen Sink once it has loaded. Unticking its box, pressing Save and restarting the game turns it off. To remove it, right-click it in the app's Mods tab and choose Uninstall. Unity Mod Manager keeps a copy of the mod's dll beside the original (a file ending in .cache, as big as the dll, about 17 MB); the mod removes the copies left by older versions each time it starts.</p>
+<p>With the game's own mod manager, extract the zip into the game's Modifications folder (on Windows <code>%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications</code>, so that a WrathMods.KitchenSink folder ends up inside it) and list "WrathMods.KitchenSink" under EnabledModifications in OwlcatModificationManagerSettings.json, in the folder above. Ctrl+M opens the game's mod window, which lists Kitchen Sink once it has loaded.</p>
+<p>If Kitchen Sink is installed both ways, only the first copy to start is used and the other does nothing. A message box at the main menu names both installs, once per game launch, and Player.log has the same text on a line marked [KitchenSink]. Delete one of the two WrathMods.KitchenSink folders and the message goes away. To move from one manager to the other, remove the old install first, then install with the new manager. A save does not depend on which manager loaded the mod.</p>
+<h2 id="saves">Saves<a class="anchor" href="#saves" title="Link to this heading">¶</a></h2>
+<p>A save with minions in it needs Kitchen Sink to load, so release every minion before you uninstall. Corpses that were
 raised are marked in their area's save so nobody can raise them again, and a save whose areas hold such corpses may
 still fail to load without the mod.</p>
 <p>Saves made with Kitchen Sink may not load without it. Characters with anything from the mod (an archetype, a Summoner
