@@ -33,7 +33,7 @@
   </div>
 </header>
 <div class="layout has-toc">
-<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#what-is-built">What is built</a></li><li><a href="#ashiftah">Ashiftah</a></li><li><a href="#bouda">Bouda</a></li></ol></details></nav>
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#what-is-built">What is built</a></li><li><a href="#ashiftah">Ashiftah</a></li><li><a href="#bouda">Bouda</a></li><li><a href="#seducer">Seducer</a></li></ol></details></nav>
 <main id="main">
 <article class="prose">
 <header class="pagehead">
@@ -41,7 +41,7 @@
 <h1>Witch archetypes</h1>
 </header>
 <aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../archetypes/">Archetypes</a></li></ul></aside>
-<p class="lede">A review sheet for the witch archetypes built so far: Ashiftah and Bouda (and the entries for the other archetypes that were looked at and not built). It lists each place the mod differs from the Pathfinder SRD (Archives of Nethys), or
+<p class="lede">A review sheet for the witch archetypes built so far: Ashiftah, Bouda and Seducer (and the entries for the other archetypes that were looked at and not built). It lists each place the mod differs from the Pathfinder SRD (Archives of Nethys), or
 reads an unclear rule one way.</p>
 <p>The Why column says where each difference comes from:</p>
 <ul>
@@ -70,6 +70,11 @@ src/KitchenSink/Necromancy/DeliverTouchSpells.cs, and the AoN archetype pages li
 <td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Witch%20Bouda" rel="noopener">Bouda</a></td>
 <td>Evil only; Fetish, Bouda's Eye, Hyena Shape</td>
 <td>none</td>
+</tr>
+<tr>
+<td><a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Witch%20Seducer" rel="noopener">Seducer</a></td>
+<td>Otherworldly Allure (Charisma), patron of deception or enchantment, Fey Charm, Seducer's Kiss, Garden of Delight</td>
+<td>Plant, Thorns and Trickery patrons; the attraction and relations clauses</td>
 </tr>
 </tbody>
 </table></div>
@@ -139,6 +144,48 @@ src/KitchenSink/Necromancy/DeliverTouchSpells.cs, and the AoN archetype pages li
 <td>Hyena Shape: becomes a hyena or dire hyena, a number of times a day equal to her Intelligence modifier, for 1 hour per level; she can cast spells in this form (Natural Spell)</td>
 <td>Uses the game's Beast Shape II form (the game has no hyena model) with the Natural Spell feature while it lasts. At 20th level the change is at will</td>
 <td>Game, no hyena or dire hyena form exists</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="seducer">Seducer<a class="anchor" href="#seducer" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Otherworldly Allure: Charisma for every witch class feature</td>
+<td>A witch spellbook with Charisma as its casting ability. Spells per day, the highest spell level and spell DCs come from it, and so do hex DCs (the game's witch hex DC reads the witch's current book). Other classes' books keep their own stat</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Patron: deception, enchantment, plant, thorns or trickery</td>
+<td>Deception (the game's) and Enchantment (new; its spells are in hex-tabletop-differences.md). Plant, Thorns and Trickery are not built: the game has 1, 3 and 1 of their nine spells</td>
+<td>Our choice</td>
+</tr>
+<tr>
+<td>Enchantment patron spells: unnatural lust, calm emotions, unadulterated loathing, overwhelming grief, dominate person, geas/quest, euphoric tranquility, demand, dominate monster</td>
+<td>Charm Person for unnatural lust, Hold Person for calm emotions, Deep Slumber for unadulterated loathing, Cloak of Dreams for geas/quest, Power Word Stun for demand. The rest are the tabletop spells. Any witch can take the patron</td>
+<td>Game, the game has no unnatural lust, calm emotions, unadulterated loathing, geas/quest or demand</td>
+</tr>
+<tr>
+<td>Fey Charm: the charm hex, improving the attitude of an animal or humanoid by 1 step (2 from 8th level) for rounds equal to her Charisma modifier; save DC +1, +2 if the target could be attracted to her, +3 after willing relations in the past 24 hours</td>
+<td>A charm like charm person: on a failed Will save the creature changes sides for rounds equal to her Charisma modifier (at least 1) and an attack or damage from her or her allies ends it. Animals and humanoids only; save DC +1. The 8th level improvement and the attraction and relations clauses are left out. This is the only charm hex: the ordinary Charm hex is not built</td>
+<td>Game for the attitude steps (Wrath has no attitude system); the clauses are our choice</td>
+</tr>
+<tr>
+<td>Seducer's Kiss: melee touch, Will or staggered 1 round; stunned 1 round then staggered 1 round from 10th level; once per day per target; DC +2 if attracted, +4 after willing relations</td>
+<td>A touch attack with a Will save (hex DC). Staggered 1 round; from 10th level stunned 1 round and staggered 2 rounds in all. Once per day per target (until the witch rests). The attraction and relations clauses are left out</td>
+<td>Our choice for the clauses</td>
+</tr>
+<tr>
+<td>Garden of Delight: once a day, a tiny hut with a garden; rest in it heals at twice the rate; willing relations in it give +2 morale on saves for 24 hours (not against her own spells and abilities)</td>
+<td>Out of combat, a standard action, once a day: creatures within 20 feet of her get a ready mark; the next rest they take part in ends it and gives +2 morale on saving throws for 24 hours. No tiny hut. Rest already heals fully in Wrath, so double healing has no effect. The bonus needs no relations and also applies against her own spells</td>
+<td>Game for the hut and the healing; our choice for the bonus rules</td>
 </tr>
 </tbody>
 </table></div>

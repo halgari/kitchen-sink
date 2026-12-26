@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bard archetypes • Kitchen Sink</title>
+<meta name="description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Bard archetypes.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://halgari.github.io/kitchen-sink/tabletop/bard-archetypes/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitchen Sink">
+<meta property="og:title" content="Bard archetypes • Kitchen Sink">
+<meta property="og:description" content="Kitchen Sink: tabletop Pathfinder options for Wrath of the Righteous. Bard archetypes.">
+<meta property="og:url" content="https://halgari.github.io/kitchen-sink/tabletop/bard-archetypes/">
+<meta property="og:image" content="https://halgari.github.io/kitchen-sink/social.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="running">
+  <div class="running-in">
+    <a class="mark" href="../../">Kitchen Sink</a>
+    <nav class="sitenav" aria-label="Site"><a href="../../">Home</a><a href="../../#guide">Guide</a><a href="https://github.com/halgari/kitchen-sink">GitHub</a></nav>
+    <form class="search" role="search" data-index="../../assets/search-index.json" data-root="../../" hidden>
+      <label for="q">Search the guide</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search names and headings" aria-controls="results">
+      <ul id="results" class="results" hidden></ul>
+    </form>
+  </div>
+</header>
+<div class="layout has-toc">
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#dwarven-scholar">Dwarven Scholar</a></li><li><a href="#dervish-dancer">Dervish Dancer</a></li></ol></details></nav>
+<main id="main">
+<article class="prose">
+<header class="pagehead">
+<p class="kicker"><a href="../../tabletop/">Tabletop differences</a></p>
+<h1>Bard archetypes</h1>
+</header>
+<aside class="seealso" aria-label="Related guide pages"><p class="aside-title">In the guide</p><ul><li><a href="../../archetypes/">Archetypes</a></li></ul></aside>
+<p class="lede">A review sheet for the bard archetypes built so far: the Dwarven Scholar and the Dervish Dancer (Ultimate Combat 32). It lists each place the mod differs from the Pathfinder SRD (Archives of Nethys), or reads an unclear rule one way.</p>
+<p>The Why column says where each difference comes from:</p>
+<ul>
+<li>SRD: the tabletop text asks for it, is unclear, or contradicts itself, and we followed one reading.</li>
+<li>Game: Wrath can't do the tabletop rule, or the game's own conventions decide it.</li>
+<li>Our choice: a design call or a shortcut. Nothing forced it. These are the rows to revisit.</li>
+</ul>
+<p>Sources: the content JSON in src/KitchenSink/Content/Bard/DwarvenScholar and src/KitchenSink/Content/Bard/Dervish, the code in src/KitchenSink/Bard/DwarvenScholar.cs and src/KitchenSink/Bard/DervishDancer.cs and the AoN archetype pages, <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Bard%20Dervish%20Dancer" rel="noopener">Dervish Dancer</a> and <a href="https://aonprd.com/ArchetypeDisplay.aspx?FixedName=Bard%20Dwarven%20Scholar" rel="noopener">Dwarven Scholar</a> (Blood of the Ancients 28).</p>
+<h2 id="dwarven-scholar">Dwarven Scholar<a class="anchor" href="#dwarven-scholar" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Kitchen Sink</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Studied Insight: Wisdom in place of Charisma for all bard class features (performance, bonus spells, maximum spell level and DCs)</td>
+<td>A bard spellbook with Wisdom as its casting ability (spells per day, the highest spell level, spell DCs). The performance rounds, the cantrips and Deadly Performance are copies of the game's with Wisdom. The Fascinate and Frightening Tune save DCs are figured from Wisdom by a small component on Studied Insight (the game fixes them to Charisma on the area effect)</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Bardic performance rounds: 4 + Charisma modifier at 1st level and 2 more per level</td>
+<td>Wisdom modifier in place of the Charisma modifier, through a copy of the game's resource feature</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Inspire Competence, Inspire Greatness, Inspire Heroics, Dirge of Doom, Soothing Performance, Bardic Knowledge and Jack of All Trades</td>
+<td>Unchanged: none of them has a save or a count that reads Charisma in the game</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Weapon and armor proficiency: one dwarven weapon, no shield proficiency</td>
+<td>A choice of the dwarven waraxe or the dwarven urgrosh, the game's two dwarven weapon proficiencies. No shield proficiency, and light armor only for casting without spell failure</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Dwarven Training: a bonus combat feat at 2nd, 6th and every 4 levels after, bard level counts as base attack bonus to qualify; replaces versatile performance</td>
+<td>The game's bard talent (rogue talent) at 2nd, 6th, 10th, 14th and 18th level is replaced by a bonus combat feat from the fighter's list. The bard level counts as base attack bonus for the prerequisites through the game's own prerequisite replacement, from 2nd level on</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>War Chant: at 1st level a performance for one combat feat she knows, allies who perceive it gain that feat; at 6th level two feats, spending 2 rounds a round; replaces inspire courage and suggestion</td>
+<td>One toggle for each of ten combat feats (Power Attack, Deadly Aim, Combat Expertise, Dodge, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Finesse, Two-Weapon Fighting, Vital Strike), turned on only for a feat she has. Allies within 50 feet gain the feat while they are in the area. The area is the game's Inspire Courage one. At 6th level a second set of toggles, in another group so both can run, each costs a round a round</td>
+<td>Our choice (the list), Game (a feat cannot be copied at run time)</td>
+</tr>
+<tr>
+<td>War Chant: allies gain the feat; whether they must meet its prerequisites is not stated</td>
+<td>They gain it without prerequisites. An ally who already has the feat gets nothing and keeps it</td>
+<td>SRD</td>
+</tr>
+<tr>
+<td>Suggestion is replaced</td>
+<td>The game's bard has no suggestion performance, so there is nothing to replace</td>
+<td>Game</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="dervish-dancer">Dervish Dancer<a class="anchor" href="#dervish-dancer" title="Link to this heading">¶</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>In the mod</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Replaces bardic knowledge, lore master, versatile performance, suggestion, dirge of doom, soothing performance, frightening tune, deadly performance, mass suggestion and the rapier</td>
+<td>Replaces bardic knowledge (1), lore master (5), the game's bard talents at 2, 6, 10, 14 and 18 (its stand-in for versatile performance), fascinate (6, the game's stand-in for suggestion), dirge of doom (8), soothing performance (12), frightening tune (14), deadly performance (20) and the bard's proficiencies</td>
+<td>Game: the game's bard has no versatile performance, suggestion or mass suggestion under those names, so the nearest game features stand in (the bard talents for versatile performance, fascinate for suggestion). Nothing closer exists in the game</td>
+</tr>
+<tr>
+<td>The bard keeps the normal performances</td>
+<td>Inspire courage, greatness and heroics for others stay as the game's toggles, beside the battle dances. A dervish dancer can use both, but not at the same time</td>
+<td>Game: the toggles are one performance group; the SRD says the archetype's own performances affect only the dancer</td>
+</tr>
+<tr>
+<td>Battle dance: a self-only performance, move action to start, free to maintain, swift at 10</td>
+<td>Three toggles (courage, greatness at 9, heroics at 15) in the game's performance group. Starting is a move action and a swift action at 10. Maintaining it costs the bard's performance rounds as the game's performances do</td>
+<td></td>
+</tr>
+<tr>
+<td>Battle dance does not need to be seen or heard, no Lingering Performance</td>
+<td>Not simulated; the game's performances are not heard by the target either</td>
+<td>Game</td>
+</tr>
+<tr>
+<td>Benefits only in light or no armor</td>
+<td>A toggle cannot start in medium or heavy armor, and the game turns it off at the next round when the armor changes. A polymorph that drops gear counts as no armor</td>
+<td></td>
+</tr>
+<tr>
+<td>Weapon proficiency: scimitar, kukri; rapier lost</td>
+<td>Proficiency with the scimitar, kukri, longsword, shortsword and shortbow, simple weapons, light armor and shields. The SRD names no other proficiency changes</td>
+<td>Our choice for the longsword, shortsword and shortbow (the game's bard has them)</td>
+</tr>
+<tr>
+<td>Fleet: +10 feet, +5 feet every four levels after 1st, up to +30</td>
+<td>+10 feet at 1st, then +5 feet at 5th, 9th, 13th and 17th (30 feet at 17th), only while a battle dance runs, as an enhancement bonus</td>
+<td>SRD: the text says +5 feet for every four levels gained after 1st and a maximum of +30 at 19th. Four steps of 5 from +10 give +30 at 17th (5th, 9th, 13th, 17th), and it stays +30 at 19th; no reading of the text gives a step at 19th</td>
+</tr>
+<tr>
+<td>Versatile Dance: half level on Perform (dance), used for Acrobatics</td>
+<td>Half the bard's level on Mobility (Acrobatics) while a battle dance runs</td>
+<td>Game: no Perform skill</td>
+</tr>
+<tr>
+<td>Rain of Blows: an extra attack as under haste, +1 attack and dodge, +1 at 9th and every three levels, up to +5 at 18th</td>
+<td>An extra attack in a full attack (the game's haste extra attack), the bonuses as written. They stack with a real haste spell's attack bonus, because the game keeps the haste bonuses by descriptor</td>
+<td>Game: the haste descriptor and the dodge bonuses are separate; we did not forbid the stack</td>
+</tr>
+<tr>
+<td>Razor's Kiss: Improved Critical on manufactured weapons</td>
+<td>The critical threat range is doubled for every weapon that is neither natural nor an unarmed strike, while a dance runs</td>
+<td></td>
+</tr>
+<tr>
+<td>Dance of Fury: a full attack with a single move, attacking at any point, at least 5 feet between attacks</td>
+<td>A move and then a full attack, while a dance runs (the game's rule through the marker "Full Attack After a Move", see the fighter sheet). One move only, not a double move, run or charge, and no 5-foot step in the same round. The attacks come after the move, and none is forgone (the SRD gives Dance of Fury no such limit, unlike Rapid Attack)</td>
+<td>Game: no attacking along the way. The marker needs the Harmony patch the user approved</td>
+</tr>
+<tr>
+<td>Leaf on the Wind: a standard action to start and again each round</td>
+<td>A toggle started with a standard action. The game's per round action component spends a standard action again at the start of each round it stays on. +6 dodge to AC and Reflex. It heals 1 hit point per bard level at the start of each round. The dancing features run with it</td>
+<td>Game: the action is spent for the player at the start of the round; turn it off to stop</td>
+</tr>
+<tr>
+<td>Battle Fury: a full-round action with a move, an attack at the highest bonus on every target in reach along the move, up to the character level</td>
+<td>A full-round ability aimed at a point, while a battle dance runs. The dancer runs toward it, at most one move, and attacks each enemy that comes within reach once at the highest bonus, up to the character level (the primary weapon, melee only). The run is the game's forced path, so it provokes attacks of opportunity</td>
+<td>Game: the run is straight toward the point, not a chosen path; reach is checked once a frame along the run. Needs a scene to verify in the real game</td>
+</tr>
+<tr>
+<td>Battle dancing is treated as a bardic performance for feats and effects</td>
+<td>The toggles are in the game's bardic performance group, so effects that look for it see them</td>
+<td></td>
+</tr>
+<tr>
+<td>Deity or alignment</td>
+<td>None</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+
+</main>
+</div>
+<footer class="colophon">
+  <p>Kitchen Sink is a mod for Pathfinder: Wrath of the Righteous. Its tabletop rules text comes from the Pathfinder Roleplaying Game SRD.</p>
+  <p><a href="https://github.com/halgari/kitchen-sink/releases">Releases and downloads</a> &middot; <a href="../../tabletop/">Tabletop differences</a></p>
+</footer>
+<script src="../../assets/search.js" defer></script>
+</body>
+</html>

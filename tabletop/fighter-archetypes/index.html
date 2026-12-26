@@ -70,9 +70,8 @@ unclear rule one way.</p>
 <li>Weapon mastery for the dragoon: spear group weapons, as the game has no lance.</li>
 <li>Left out: Dirty Fighter (its only built feature, Sidestep, would never trigger), Brawler's Stand Still (no Stand
       Still feat in the game), and every maybe or reject feature of these archetypes.</li>
-<li>Partial archetypes again: Ground Breaker, Hammer Master, Interference, Reversal, Rapid Attack, Whirlwind
-      Blitz, Underhanded and the opportunist's other edges are not built. The free hand fighter keeps weapon training 3
-      (his first group, at 13th) and armor mastery; the mobile fighter keeps armor training 3 and weapon mastery; the
+<li>Partial archetypes again: Ground Breaker, Hammer Master, Interference, Reversal, Underhanded and the opportunist's other edges are not built. The free hand fighter keeps weapon training 3
+      (his first group, at 13th) and armor mastery; the
       opportunist keeps bravery and every bonus feat except the 4th.</li>
 <li>Timely Tip: a success lasts 1 round, for the free hand fighter's next attack on that foe. Its disarm check is our
       own (the game's maneuver rule would also disarm); it writes its own game log line. Each free hand fighter keeps his
@@ -768,11 +767,46 @@ no in-game check yet.</p>
 <td>No taking 10 or 20.</td>
 </tr>
 <tr>
-<td>Rapid Attack, Whirlwind Blitz</td>
-<td>11th and 20th level features</td>
-<td>Not built</td>
-<td>Our choice</td>
-<td>Maybe rows.</td>
+<td>Rapid Attack</td>
+<td>Full attack combined with one move, forgoing the attack at the highest bonus, attacks at any point of the move</td>
+<td>The full attack comes after one move, and the attack at the highest bonus is forgone (a second patch, approved by the user, 2026-12-25, on UnitAttack.CreateFullAttack: a unit with Rapid Attack that moved this round loses the first attack of the highest bonus from its attack list)</td>
+<td>Game</td>
+<td>The attacks come after the move, not at points along it. Turn-based: moved means a move action used; real time: the 3 seconds after a move-type command. The cursor's attack count estimate still counts the forgone attack.</td>
+</tr>
+<tr>
+<td>Rapid Attack, what counts as one move</td>
+<td>A single move</td>
+<td>Turn-based: one move action (3 seconds of movement) and no 5-foot step that turn; a double move, a run or a charge without Pounce still allows one attack only</td>
+<td>SRD</td>
+<td>The attack mode must be full attack, as for a unit that has not moved. Real time: the game never restricts a full attack after walking.</td>
+</tr>
+<tr>
+<td>Rapid Attack, armor training</td>
+<td>Replaces armor training 3</td>
+<td>Replaces armor training 3 at 11th level, and Fleet Footed replaces armor training 4</td>
+<td>SRD</td>
+<td></td>
+</tr>
+<tr>
+<td>Rapid Attack, game rule</td>
+<td></td>
+<td>The first patch (approved by the user, 2026-12-25) on UnitCombatState.IsFullAttackRestrictedBecauseOfMoveAction lifts the game's rule for units with the Full Attack After a Move marker fact (src/KitchenSink/Combat/MoveAndFullAttack.cs)</td>
+<td>Game</td>
+<td>The attack command, the action bar and the AI all read that one rule.</td>
+</tr>
+<tr>
+<td>Whirlwind Blitz, full attack</td>
+<td>A full attack as a standard action</td>
+<td>The ability Blitz Full Attack: every attack of the full attack at one creature, as a standard action</td>
+<td>Game</td>
+<td>Melee weapons only. It is made through the rules, not the game's attack command, so it has no weapon swing animation.</td>
+</tr>
+<tr>
+<td>Whirlwind Blitz, Whirlwind Attack</td>
+<td>The feat as a standard action</td>
+<td>The ability Blitz Whirlwind Attack, usable only with the Whirlwind Attack feat</td>
+<td>SRD</td>
+<td>The same attacks as the feat's ability, which is a full-round action.</td>
 </tr>
 </tbody>
 </table></div>
