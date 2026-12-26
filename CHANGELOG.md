@@ -2,6 +2,32 @@
 
 Every Kitchen Sink release, newest first. Downloads are on the [Releases](https://github.com/halgari/kitchen-sink/releases) page. Pre-releases were for testing on GitHub only; 0.4.0 was never released on its own, and its content came out in 0.5.0.
 
+## 0.8.0, 2026-12-26
+
+Adds the Dervish Dancer, Dwarven Scholar, Seducer, Herbalist and Mnemostiller archetypes, Monstrous Physique I to IV, Rapid Attack and Whirlwind Blitz, and new Summon Monster creatures.
+
+What is new
+
+- Dervish Dancer (bard): scimitar and kukri proficiency, Battle Dance in place of the performances that affect others (inspire courage, then greatness at 9th level and heroics at 15th, as a swift action from 10th level), Fleet, Versatile Dance, Rain of Blows, Razor's Kiss, Dance of Fury, Leaf on the Wind and Battle Fury.
+- Dwarven Scholar (bard): a Wisdom bard with one dwarven weapon, no shields, Studied Insight, Dwarven Training, Deadly Performance and War Chant, which lends allies combat feats while the performance lasts.
+- Seducer (witch): a Charisma witch with Otherworldly Allure, Fey Charm, Seducer's Kiss and Garden of Delight, and the Enchantment patron.
+- Herbalist (alchemist): a Wisdom alchemist who throws seedpods (deafen, then dazzle, entangle, sicken and blind) in place of bombs and adds two druid spells of each new level to his extracts.
+- Mnemostiller (alchemist): a Charisma alchemist with Mental Ambix, the rasugen in place of the mutagen, anguish bombs, Natural Empath and Brewed Memories.
+- Monstrous Physique I to IV: wizard, magus, alchemist and bloodrager spells that turn the caster into a monstrous humanoid. Monstrous Physique I gives the gargoyle form, and II, III and IV also offer the minotaur, the manticore, the sphinx and the annis hag. The forms keep the caster's gear and spellcasting.
+- Mobile Fighter: Rapid Attack at 11th level lets him make a full attack after one move, forgoing the attack at his highest bonus, and Whirlwind Blitz at 20th level lets him make a full attack or a Whirlwind Attack as a standard action.
+- The Synthesist's fused form now fights with the form's own claws, hooves or pincers when its hands are empty, and no longer provokes attacks of opportunity for doing so.
+- New Summon Monster creatures on the game's own models: the eagle and the poisonous frog (Summon Monster I) and the megaloceros (Summon Monster IV). They are 7 new choices for the game's Summon Monster spells and are also on the Summoner's own list.
+- The icons of the new content were drawn for the mod.
+
+What changes for existing characters
+
+- Synthesists: the fused form attacks with its claws, hooves or pincers instead of bare fists when the summoner's hands are empty. The attack and damage numbers come from the form's own natural attacks.
+- Mobile Fighters: the archetype now replaces armor training 3 with Rapid Attack at 11th level and weapon mastery with Whirlwind Blitz at 20th level, as the SRD has it. A Mobile Fighter who already has 11 or more fighter levels may need a respec to get the change.
+
+Everything in 0.7.0 is included. Saves from earlier versions load as before.
+
+Install it with Unity Mod Manager (drag the zip onto its Mods tab) or with the game's own mod manager (extract it into the Modifications folder and enable it), not both. If both are installed the game shows a message at the main menu and uses the first copy that starts.
+
 ## 0.7.0, 2026-12-24
 
 Adds the Devil Binder, Soulbound Summoner, Devil Impostor, Ashiftah, Bouda and Graveslinger archetypes, Manifold Stare and Mental Potency, new Summon Monster creatures, and Unity Mod Manager support.
