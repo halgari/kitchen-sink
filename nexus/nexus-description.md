@@ -1,13 +1,13 @@
 # Kitchen Sink
 
-Kitchen Sink adds tabletop Pathfinder options to Pathfinder: Wrath of the Righteous: 4 playable races, 5 classes and the Bloatmage prestige class, 91 archetypes, 10 psychic disciplines, 95 evolutions, 55 new spells, 183 new creature choices for the game's Summon Monster II to IX, 78 feats, 19 rage powers, 20 hexes, the butchering axe, 5 early firearms and 881 icons made for the mod.
+Kitchen Sink adds tabletop Pathfinder options to Pathfinder: Wrath of the Righteous: 5 playable races, 5 classes and the Bloatmage prestige class, 91 archetypes, 10 psychic disciplines, 95 evolutions, 55 new spells, 183 new creature choices for the game's Summon Monster II to IX, 78 feats, 19 rage powers, 20 hexes, the butchering axe, 5 early firearms and 881 icons made for the mod.
 
 - Psionics from Occult Adventures: the Psychic, with ten disciplines, phrenic amplifications and four archetypes, 37 psychic spells, and the Mesmerist, with stares, tricks and ten archetypes.
 - Options for the classes the game already has: the Oracle's curses, mysteries and archetypes, archetypes for the cleric, druid, fighter and rogue, the missing features of the Stonelord paladin, witch hexes, wizard focused schools, bloodrager bloodlines, alchemist discoveries and variant channeling. The Bloatmage is a new arcane prestige class.
 - Necromancy: raise skeletons and zombies and command them, make juju zombies, take over undead with Control Undead, possess a creature with Magic Jar, and cast Desecrate. The Undead Lord cleric and the Gravewalker witch are built around it.
 - The Summoner, in two versions, with a full evolution list and a Shape Eidolon page in the level up screen where you spend the eidolon's points. Four archetypes change how it plays: Synthesist, Master Summoner, Evolutionist and Naturalist.
 - The Synthesist fuses with the eidolon and wears its form, using its ability scores and natural attacks.
-- Four new races, each with its own look in the game and on the character creation doll: the Ogre, a Large race that grows to Huge with Enlarge Person; the Wyrwood, a wooden construct that is repaired with Make Whole; the stone skinned Svirfneblin; and the Munavri, with spell resistance and light blindness.
+- Five new races, each with its own look in the game and on the character creation doll: the Ogre, a Large race that grows to Huge with Enlarge Person; the Wyrwood, a wooden construct that is repaired with Make Whole; the stone skinned Svirfneblin; the Munavri, with spell resistance and light blindness; and the winged Gargoyle, with a bite, a gore and claws.
 
 Owlcat brought a huge amount of Pathfinder into the game, but some options never made it in. I started this mod because there are things I like to do at the tabletop, such as raising undead servants or playing a summoner, that the game does not support. Everything here comes from the Pathfinder rules (the SRD), so it is about as balanced as anything in Pathfinder is. The goal is more ways to play, not more power.
 
@@ -89,7 +89,7 @@ An exotic family of ranged weapons from Ultimate Combat: the pistol, musket, dou
 
 ### Playable races
 
-Four playable races, on the character creation race page with their own looks (also on the character creation doll). The Ogre (Advanced Race Guide) is Large, with a broad body and a tusked head of its own, 10 feet of reach and 12 skin colors. Enlarge Person makes it Huge and Reduce Person makes it Medium. The Wyrwood is a Small construct with a wood look and no Constitution score. Positive energy does not heal it, Make Whole and Greater Make Whole repair it, resting heals it, and it is destroyed at 0 hit points. The Svirfneblin has stone skin, spell resistance 11 + its level, and Blur and Blindness once a day. The Munavri is albino, with spell resistance 8 + its class levels, light blindness, and Advanced Object Reading to borrow a proficiency group for a short time. Make Whole and Greater Make Whole are new spells.
+Five playable races, on the character creation race page with their own looks (also on the character creation doll). The Ogre (Advanced Race Guide) is Large, with a broad body and a tusked head of its own (the male body is made from the game's hill giant art), 10 feet of reach and 12 skin colors. Enlarge Person makes it Huge and Reduce Person makes it Medium. The Wyrwood is a Small construct with a wood look and no Constitution score. Positive energy does not heal it, Make Whole and Greater Make Whole repair it, resting heals it, and it is destroyed at 0 hit points. The Svirfneblin has stone skin, spell resistance 11 + its level, and Blur and Blindness once a day. The Munavri is albino, with spell resistance 8 + its class levels, light blindness, and Advanced Object Reading to borrow a proficiency group for a short time. The Gargoyle (Bestiary) is a winged stone creature built on the game's own gargoyle model, with horns, a tail and digitigrade legs. It has a base speed of 40 feet, flight, +4 natural armor, damage reduction 10/magic, darkvision, two claws, a bite and a gore, and it wears armor. Make Whole and Greater Make Whole are new spells.
 
 ### The Summoner
 
@@ -143,7 +143,7 @@ Before you remove the mod, read the notes below. Some saves need the mod to load
 
 ## Compatibility and saves
 
-This is version 0.8.0. Later releases keep the same mod ID, so saves carry over as the mod grows. Install only one Kitchen Sink at a time, through one mod manager.
+This is version 0.9.0. Later releases keep the same mod ID, so saves carry over as the mod grows. Install only one Kitchen Sink at a time, through one mod manager.
 
 Kitchen Sink works alongside TabletopTweaks-Base and TabletopTweaks-Core (tested with 2.6.18 and 0.7.17). When another mod changes game data that Kitchen Sink builds on, the affected Kitchen Sink content may be left out, and each case is logged to Player.log on a line marked [KitchenSink].
 

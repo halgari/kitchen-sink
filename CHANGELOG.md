@@ -2,6 +2,25 @@
 
 Every Kitchen Sink release, newest first. Downloads are on the [Releases](https://github.com/halgari/kitchen-sink/releases) page. Pre-releases were for testing on GitHub only; 0.4.0 was never released on its own, and its content came out in 0.5.0.
 
+## 0.9.0, 2026-12-27
+
+Adds the playable Gargoyle race, built on the game's own gargoyle model, and gives male Ogres a new body made from the game's hill giant art.
+
+What is new
+
+- Gargoyle (playable race): the Bestiary's gargoyle, a plain race on the character creation race page. It has the game's gargoyle model as its own body, with wings, a tail, horns and digitigrade legs, and armor shows on it. The character creation doll shows the real preview, and the appearance page offers the game gargoyle's dark stone skin, a pale sandstone and five stone greys. A gargoyle has a base speed of 40 feet, flight, +4 natural armor, damage reduction 10/magic, darkvision, +2 on Stealth, two claws, a bite and a gore. The gargoyle's and the male Ogre's appearance pages show only the choices that apply to them. It is not a polymorph form, so wild shape and other polymorph effects work on it as on any race.
+- Male Ogre: a new body and head of its own, made from the game's hill giant art, in character creation and in the game, with the Fat and Thin body types. The female Ogre is unchanged.
+- Fixed an error on the Ogre doll that was logged on every rebuild of the character creation preview.
+
+What changes for existing characters
+
+- Male Ogres get the new body automatically. There is nothing to redo, and no respec is needed.
+- Gargoyles are new, so no existing character is affected. Monstrous Physique I to IV and their gargoyle form work as before.
+
+Everything in 0.8.0 is included. Saves from earlier versions load as before.
+
+Install it with Unity Mod Manager (drag the zip onto its Mods tab) or with the game's own mod manager (extract it into the Modifications folder and enable it), not both. If both are installed the game shows a message at the main menu and uses the first copy that starts.
+
 ## 0.8.0, 2026-12-26
 
 Adds the Dervish Dancer, Dwarven Scholar, Seducer, Herbalist and Mnemostiller archetypes, Monstrous Physique I to IV, Rapid Attack and Whirlwind Blitz, and new Summon Monster creatures.
